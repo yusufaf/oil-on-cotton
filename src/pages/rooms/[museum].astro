@@ -34,6 +34,7 @@ export async function getStaticPaths() {
 		rooms.map((m) => m.id),
 		[...ledes.keys()],
 		removedMuseums(readRemovals()),
+		new Set(museums.filter((m) => m.automation === 'auto').map((m) => m.id)),
 	);
 
 	return rooms.map((museum) => ({
