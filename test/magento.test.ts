@@ -1,7 +1,11 @@
 import { readFileSync } from 'node:fs';
+import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
+import { PRODUCT_TOKEN } from '../ingest/crawler';
 import { magento, ParseError, parseCategoryPage, parseProductPage } from '../ingest/magento';
+import { parseRobots } from '../ingest/robots';
 import { sizesOf } from '../ingest/sizes';
+import { museumSchema } from '../src/lib/museums';
 
 const fixture = (name: string) => readFileSync(`test/fixtures/${name}.html`, 'utf8');
 const lf = (html: string) => html.replace(/\r\n/g, '\n');
@@ -212,6 +216,25 @@ describe('parseProductPage', () => {
 		}
 		const category = lf(fixture('met-category'));
 		expect(parseCategoryPage(category.replace(/\n/g, '\r\n'), ALL)).toEqual(parseCategoryPage(category, ALL));
+	});
+});
+
+describe("the Met's robots.txt", () => {
+	it('allows every path the reader fetches', () => {
+		const robots = parseRobots(readFileSync('test/fixtures/met-robots.txt', 'utf8'), PRODUCT_TOKEN);
+		const met = museumSchema
+			.array()
+			.parse(parse(readFileSync('data/museums.yaml', 'utf8')))
+			.find((m) => m.id === 'met')!;
+		expect(met.apparelCollections.length).toBeGreaterThan(0);
+		for (const collection of met.apparelCollections) {
+			const path = new URL(magento.listingUrl(STORE, collection)).pathname;
+			for (const query of ['', '?p=2', '?p=4']) expect(robots.isAllowed(path + query), path + query).toBe(true);
+		}
+		expect(robots.isAllowed('/celestial-beaded-scarf-80054250')).toBe(true);
+		expect(robots.isAllowed('/checkout/')).toBe(false);
+		expect(robots.isAllowed('/catalogsearch/result/?q=tee')).toBe(false);
+		expect(robots.isAllowed('/clothing-accessories/all-clothing-accessories?product_list_limit=36')).toBe(false);
 	});
 });
 

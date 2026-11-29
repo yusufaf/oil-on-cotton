@@ -1,5 +1,6 @@
 # One entry per museum shop. Terms verdicts come from reading each shop's terms
 # and its museum's site terms; quote the clause that decided the verdict.
+# apparelCollections are Shopify collection handles, or Magento category paths without parameters.
 # Wall colours are Ridgway (1912) names. Each hex is Hamly's 1949 Munsell notation for
 # that name (data/ridgway.yaml) converted to sRGB; deltaE is CIEDE2000 between the two.
 # node scripts/walls-report.ts prints these lines.
@@ -56,8 +57,9 @@
   museum: The Metropolitan Museum of Art
   storeUrl: https://store.metmuseum.org
   platform: magento
-  automation: manual
+  automation: auto
   affiliate: never
+  apparelCollections: [clothing-accessories/all-clothing-accessories]
   terms:
     mainUrl: https://www.metmuseum.org/policies/terms-and-conditions
     reviewedAt: "2026-11-28"
