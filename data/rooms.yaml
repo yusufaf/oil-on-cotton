@@ -13,3 +13,6 @@
 
 - id: lacma
   lede: None of the {count} pieces here costs more than {max}, and the cheapest is {min}.
+
+- id: met
+  lede: Scarves outnumber every other kind of piece among the {count} here, which are priced from {min} to {max}.
