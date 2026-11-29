@@ -107,16 +107,15 @@ function meta(html: string, property: string): string | undefined {
 	return tag && attribute(tag, 'content');
 }
 
+// The page title first: the store writes og:title without escaping, so a name holding a double
+// quote (Renaissance "M" Unisex Tee) is cut short there.
 function productName(html: string, provider: Json | undefined): string {
-	let name = meta(html, 'og:title');
-	if (!name) {
-		const heading = tags(html, 'h1').find(({ tag }) => classes(tag).includes('page-title'));
-		const span = heading && block(html, heading.index, '</h1>').match(/<span\b[^>]*class="base"[^>]*>([^<]*)<\/span>/i)?.[1];
-		name = span ? decodeEntities(span) : undefined;
-	}
-	if (!name && typeof provider?.name === 'string') name = provider.name;
-	if (!name?.trim()) throw new ParseError('no product name');
-	return name.trim();
+	const heading = tags(html, 'h1').find(({ tag }) => classes(tag).includes('page-title'));
+	const span = heading && block(html, heading.index, '</h1>').match(/<span\b[^>]*class="base"[^>]*>([^<]*)<\/span>/i)?.[1];
+	const names = [span && decodeEntities(span), typeof provider?.name === 'string' ? provider.name : undefined, meta(html, 'og:title')];
+	const name = names.map((n) => n?.trim()).find(Boolean);
+	if (!name) throw new ParseError('no product name');
+	return name;
 }
 
 function pageAvailable(html: string, provider: Json | undefined): boolean {

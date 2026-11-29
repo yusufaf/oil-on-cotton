@@ -157,6 +157,21 @@ describe('parseProductPage', () => {
 		expect(parseProductPage(simple.replace('<h1', `${otherProvider}<h1`), 'scarf')).toEqual(parseProductPage(simple, 'scarf'));
 	});
 
+	it('reads a name holding double quotes, which og:title cuts short (derived)', () => {
+		// As the store writes it: og:title unescaped, the page title and provider data escaped.
+		const html = fixture('met-product-simple')
+			.replace('content="Celestial Beaded Scarf"', 'content="Renaissance "M" Unisex Tee"')
+			.replace('>Celestial Beaded Scarf</span>', '>Renaissance &quot;M&quot; Unisex Tee</span>')
+			.replace('"name": "Celestial Beaded Scarf"', '"name": "Renaissance \\"M\\" Unisex Tee"');
+		expect(parseProductPage(html, 'x').name).toBe('Renaissance "M" Unisex Tee');
+		const providerOnly = html.replace(/<h1[\s\S]*?<\/h1>/, '');
+		expect(parseProductPage(providerOnly, 'x').name).toBe('Renaissance "M" Unisex Tee');
+		const ogOnly = fixture('met-product-simple')
+			.replace(/<h1[\s\S]*?<\/h1>/, '')
+			.replace('"name": "Celestial Beaded Scarf", ', '');
+		expect(parseProductPage(ogOnly, 'x').name).toBe('Celestial Beaded Scarf');
+	});
+
 	it('refuses a category page as a product', () => {
 		expect(() => parseProductPage(fixture('met-category'), 'x')).toThrow(new ParseError('not a product page'));
 	});
