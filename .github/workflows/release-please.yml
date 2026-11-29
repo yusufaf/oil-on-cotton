@@ -18,7 +18,14 @@ jobs:
           app-id: ${{ vars.RELEASE_APP_ID }}
           private-key: ${{ secrets.RELEASE_APP_KEY }}
       - uses: googleapis/release-please-action@v4
+        id: release
         with:
           token: ${{ steps.app-token.outputs.token }}
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
+      - uses: yusufaf/release-credits@18bb10f170071ca718f3bf7b392289738fe204e9 # v1.0.0
+        continue-on-error: true
+        if: steps.release.outputs.releases_created == 'true'
+        with:
+          release-outputs: ${{ toJSON(steps.release.outputs) }}
+          token: ${{ steps.app-token.outputs.token }}
