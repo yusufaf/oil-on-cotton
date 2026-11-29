@@ -67,3 +67,8 @@ export function relativeLuminance(hex: string): number {
 export function isOpen(m: Museum): boolean {
 	return m.automation === 'auto' || m.automation === 'manual';
 }
+
+// A shop or museum name after "the" in running text, for names that already start with it (The Met Store).
+export function theName(name: string): string {
+	return /^the\s/i.test(name) ? name : `the ${name}`;
+}

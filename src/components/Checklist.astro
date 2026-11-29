@@ -1,4 +1,5 @@
 ---
+import { theName } from '../lib/museums';
 import type { Price } from '../lib/room';
 import Figures from './Figures.astro';
 
@@ -95,7 +96,7 @@ const sorts = [
 		}
 	</ul>
 	<p class="note">
-		Names and prices as listed by the {shop}. Sizes and stock change between checks, and the shop has the final word on
+		Names and prices as listed by {theName(shop)}. Sizes and stock change between checks, and the shop has the final word on
 		both.
 	</p>
 </section>

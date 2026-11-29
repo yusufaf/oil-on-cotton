@@ -2,12 +2,21 @@ import { readFileSync } from 'node:fs';
 import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
 import { ciede2000, hexToLab, round1, wallDeltaE, wallFromMunsell } from '../src/lib/colour';
-import { museumSchema, relativeLuminance, ridgwaySchema } from '../src/lib/museums';
+import { museumSchema, relativeLuminance, ridgwaySchema, theName } from '../src/lib/museums';
 import { SLOTS } from '../src/lib/plan';
 import { READERS } from '../ingest/catalog';
 
 const museums = museumSchema.array().parse(parse(readFileSync('data/museums.yaml', 'utf8')));
 const ridgway = ridgwaySchema.array().parse(parse(readFileSync('data/ridgway.yaml', 'utf8')));
+
+describe('theName', () => {
+	it('puts "the" before a name only when the name lacks it', () => {
+		expect(theName('Getty Museum Store')).toBe('the Getty Museum Store');
+		expect(theName('The Met Store')).toBe('The Met Store');
+		expect(theName('The Metropolitan Museum of Art')).toBe('The Metropolitan Museum of Art');
+		expect(theName('Theatre Shop')).toBe('the Theatre Shop');
+	});
+});
 
 describe('museums.yaml', () => {
 	it('has unique ids', () => {
