@@ -59,9 +59,10 @@
   automation: manual
   affiliate: never
   terms:
-    mainUrl: https://www.metmuseum.org/information/terms-and-conditions
-    reviewedAt: "2026-10-25"
-    verdict: unread
+    mainUrl: https://www.metmuseum.org/policies/terms-and-conditions
+    reviewedAt: "2026-11-28"
+    verdict: listed-noncommercial
+    clause: "Downloading, printing, copying, distributing or otherwise using Materials for commercial purposes, including commercial publication or personal gain, is expressly prohibited."
   wall: { name: Bottle Green, hex: "#3A5847", source: munsell-hamly-1949, munsell: "3.5G 3.4/3.0", deltaE: 0.3 }
 
 - id: moma
