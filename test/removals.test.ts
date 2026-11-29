@@ -68,7 +68,7 @@ describe('visible', () => {
 });
 
 describe('crawlMuseum with removals', () => {
-	const museum = { id: 'whitney', storeUrl: 'https://shop.example', apparelCollections: ['apparel'] } as Museum;
+	const museum = { id: 'whitney', storeUrl: 'https://shop.example', platform: 'shopify', apparelCollections: ['apparel'] } as Museum;
 	const productHtml = readFileSync('test/fixtures/product-ld-offers.html', 'utf8');
 	const NOW = '2026-11-01T12:00:00.000Z';
 

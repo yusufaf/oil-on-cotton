@@ -4,8 +4,9 @@ import { CHILDRENS } from '../src/lib/kids.ts';
 import type { Museum } from '../src/lib/museums.ts';
 import { garmentOf } from './classify.ts';
 import { HostBlockedError, type Crawler } from './crawler.ts';
+import { ParseError, type ProductPage, type Reader } from './reader.ts';
+import { shopify } from './shopify.ts';
 import { sizesOf } from './sizes.ts';
-import { ParseError, parseCollectionPage, parseProductPage, type ProductPage } from './shopify.ts';
 
 const MAX_COLLECTION_PAGES = 40;
 // A crawl that finds fewer than this share of last week's items is treated as broken.
@@ -14,10 +15,18 @@ const MIN_COUNT_RATIO = 0.8;
 // changed. Catalog pieces are reread every run; pages found not to be clothing wait this long.
 const RECHECK_SKIPPED_MS = 28 * 24 * 60 * 60 * 1000;
 
+export const READERS: Partial<Record<Museum['platform'], Reader>> = { shopify };
+
+export function readerFor(museum: Pick<Museum, 'id' | 'platform'>): Reader {
+	const reader = READERS[museum.platform];
+	if (!reader) throw new Error(`no page reader for platform ${museum.platform}`);
+	return reader;
+}
+
 export function toItem(
 	museum: string,
-	origin: string,
 	handle: string,
+	url: string,
 	page: ProductPage,
 	previous: CatalogItem | undefined,
 	now: string,
@@ -31,7 +40,7 @@ export function toItem(
 		id: `${museum}:${page.id}`,
 		museum,
 		handle,
-		url: `${origin}/products/${handle}`,
+		url,
 		name: page.name,
 		garment,
 		price: { min: Math.min(...prices), max: Math.max(...prices), compareAt: compareAt || undefined },
@@ -44,14 +53,19 @@ export function toItem(
 	});
 }
 
-async function readCollections(crawler: Crawler, origin: string, collections: string[]): Promise<string[]> {
+async function readCollections(
+	crawler: Crawler,
+	reader: Reader,
+	origin: string,
+	collections: string[],
+): Promise<string[]> {
 	const handles = new Set<string>();
 	for (const collection of collections) {
-		let next: string | undefined = `${origin}/collections/${collection}`;
+		let next: string | undefined = reader.listingUrl(origin, collection);
 		for (let page = 0; next && page < MAX_COLLECTION_PAGES; page++) {
 			const response = await crawler.get(next);
 			if (response.status !== 200) throw new Error(`${next} answered ${response.status}`);
-			const parsed = parseCollectionPage(response.body, next);
+			const parsed = reader.parseListing(response.body, next);
 			parsed.handles.forEach((h) => handles.add(h));
 			next = parsed.next;
 		}
@@ -140,8 +154,9 @@ export async function crawlMuseum(
 	});
 
 	try {
+		const reader = readerFor(museum);
 		if (museum.apparelCollections.length === 0) throw new Error('no apparelCollections in museums.yaml');
-		const listed = await readCollections(crawler, origin, museum.apparelCollections);
+		const listed = await readCollections(crawler, reader, origin, museum.apparelCollections);
 		// Previously indexed pieces stay until their own product page is gone, or fails on two crawls in a
 		// row, even if they left the collection.
 		const handles = [...new Set([...listed, ...previous.map((i) => i.handle)])];
@@ -181,19 +196,20 @@ export async function crawlMuseum(
 			let item: CatalogItem | undefined;
 			let finalHandle = handle;
 			try {
-				const page = await crawler.get(`${origin}/products/${encodeURIComponent(handle)}`);
+				const page = await crawler.get(reader.productUrl(origin, handle));
 				if (page.status === 404 || page.status === 410) {
 					if (old) drop(old, `answered ${page.status}`);
 					continue;
 				}
 				if (page.status !== 200) throw new ParseError(`answered ${page.status}`);
 				// A renamed product redirects to its new handle; index it there, once.
-				finalHandle = decodeURIComponent(new URL(page.url).pathname.replace(/^\/products\//, ''));
+				finalHandle = reader.handleOf(new URL(page.url));
 				if (finalHandle !== handle && read.has(finalHandle)) {
 					if (old) drop(old, `redirects to ${finalHandle}`);
 					continue;
 				}
-				item = toItem(museum.id, origin, finalHandle, parseProductPage(page.body, finalHandle), old, options.now);
+				const url = reader.productUrl(origin, finalHandle);
+				item = toItem(museum.id, finalHandle, url, reader.parseProduct(page.body, finalHandle), old, options.now);
 			} catch (error) {
 				// Throttling ends the shop's crawl; anything wrong with one page only affects that page.
 				if (error instanceof HostBlockedError) throw error;

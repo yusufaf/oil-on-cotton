@@ -9,6 +9,7 @@ import { fakeCrawler } from './helpers';
 const museum = {
 	id: 'whitney',
 	storeUrl: 'https://shop.example',
+	platform: 'shopify',
 	apparelCollections: ['apparel'],
 } as Museum;
 
@@ -67,6 +68,17 @@ const shop = (tee5: string | number | ((r: Request) => Response)) =>
 const redirect = (to: string) => () => new Response(null, { status: 301, headers: { location: `/products/${to}` } });
 
 describe('crawlMuseum', () => {
+	it('fails a shop whose platform has no reader, keeping last week', async () => {
+		const { crawler } = await fakeCrawler(site([]));
+		const previous = five();
+		const other = { ...museum, platform: 'other' } as unknown as Museum;
+		const { items, host } = await crawlMuseum(crawler, other, previous, undefined, { now: NOW });
+		expect(host.status).toBe('error');
+		expect(host.error).toContain('no page reader');
+		expect(items).toEqual(previous);
+		expect(crawler.requests).toEqual([]);
+	});
+
 	it('reads new products, keeps facts only, and remembers non-clothing', async () => {
 		const { crawler } = await fakeCrawler(
 			site(['whitney-ny-t-shirt', 'mug'], {

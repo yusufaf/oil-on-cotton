@@ -1,4 +1,4 @@
-import type { Variant } from './shopify.ts';
+import type { Variant } from './reader.ts';
 
 const ORDER = ['XXS', 'XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL', 'One size'];
 
