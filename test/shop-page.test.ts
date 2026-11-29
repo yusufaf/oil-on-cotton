@@ -16,6 +16,7 @@ describe('isShopPage', () => {
 			'/met-logo-tee-metlogounisextee',
 			'/about-us.html',
 			'/About.HTML',
+			'/met-tote-12.5-inch.html',
 		]) {
 			expect(allowed(path), path).toBe(true);
 		}
@@ -52,6 +53,12 @@ describe('isShopPage', () => {
 			'/robots.txt?x=1',
 			'/sitemap_products_1.xml',
 			'/products/%E0%A4%A',
+			'/en/api/mcp',
+			'/default/rest/V1/store/storeViews',
+			'/store/graphql',
+			'/soap/default',
+			'/products%252Ejson',
+			'/data.json.html',
 		]) {
 			expect(allowed(path), path).toBe(false);
 		}
