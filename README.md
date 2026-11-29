@@ -46,6 +46,7 @@ The signing key is an Ed25519 seed held in two secret stores: `WEB_BOT_AUTH_KEY`
 pnpm ingest --smoke            # a few signed requests per shop
 pnpm ingest --museum getty --limit 5 --dry-run
 pnpm ingest                    # writes data/catalog.json and data/hosts.json
+node scripts/fetch-pages.ts --out <dir> <url>...   # save shop pages through the crawler, outside the repo, to trim into fixtures
 ```
 
 In Actions, the `ingest` workflow runs a full crawl weekly; run it by hand in `smoke` mode to check access, or `full` mode to crawl now (with `refresh` to also recheck pages skipped as not clothing, after classifier changes). GitHub disables the schedule after 60 days without a commit, which merging the data PRs prevents; if it lapses, re-enable it with `gh workflow enable ingest.yml`.
