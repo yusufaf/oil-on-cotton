@@ -13,6 +13,7 @@ import { parse } from 'yaml';
 import { jwkFromSeed } from '../bot/key.ts';
 import { Crawler, RobotsDisallowedError } from '../ingest/crawler.ts';
 import { museumSchema } from '../src/lib/museums.ts';
+import { isShopPage } from './shop-page.ts';
 
 const { values, positionals: urls } = parseArgs({ options: { out: { type: 'string' } }, allowPositionals: true });
 
@@ -48,8 +49,7 @@ for (const url of urls) {
 		fail(`${url}: not an absolute URL`);
 	}
 	if (!listed.has(parsed.origin)) fail(`${url}: not a shop with a listed terms verdict`);
-	// Shop pages only: never a platform API or product JSON endpoint (AGENTS.md).
-	if (/\.(json|js)$|\/api\/|graphql/i.test(parsed.pathname)) fail(`${url}: an API or JSON endpoint, not a page`);
+	if (!isShopPage(parsed)) fail(`${url}: not a storefront page (API, JSON or other machine endpoints are never fetched)`);
 }
 
 mkdirSync(out, { recursive: true });
