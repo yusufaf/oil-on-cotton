@@ -142,7 +142,7 @@ Most rooms are contemporary museums whose merchandise reproduces in-copyright wo
 |---|---|---|---|---|---|---|---|
 | wall-getty | Ox-blood Red | 5R 2.4/10.0 | #780027 | 0.1 | 0.041 | 10.27:1 (#F6F1F1) | Getty Museum Store |
 | wall-whitney | Dull Blackish Green | 2.5G 2.5/1.5 | #343F37 | 0.5 | 0.046 | 9.85:1 | Whitney Shop |
-| wall-met | Bottle Green | 3.5G 3.4/3.0 | #3A5847 | 0.3 | 0.083 | 7.07:1 | The Met Store (hand-listed) |
+| wall-met | Bottle Green | 3.5G 3.4/3.0 | #3A5847 | 0.3 | 0.083 | 7.07:1 | The Met Store |
 | wall-lacma | Dark Payne's Gray | 6.5PB 2.8/1.5 | #40424E | 0.5 | 0.055 | 8.94:1 | LACMA Store |
 | wall-moma | Bone Brown | 5YR 2.6/1.5 | #4A3B34 | 0.2 | 0.048 | 9.58:1 | MoMA Design Store (hand-listed) |
 | hall | Light Gull Gray | - | #B9B8B5 | - | 0.479 | ink 8.76:1 | Floor plan, room list |

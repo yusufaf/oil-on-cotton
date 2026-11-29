@@ -9,6 +9,7 @@ import { fakeCrawler } from './helpers';
 const museum = {
 	id: 'whitney',
 	storeUrl: 'https://shop.example',
+	platform: 'shopify',
 	apparelCollections: ['apparel'],
 } as Museum;
 
@@ -67,6 +68,17 @@ const shop = (tee5: string | number | ((r: Request) => Response)) =>
 const redirect = (to: string) => () => new Response(null, { status: 301, headers: { location: `/products/${to}` } });
 
 describe('crawlMuseum', () => {
+	it('fails a shop whose platform has no reader, keeping last week', async () => {
+		const { crawler } = await fakeCrawler(site([]));
+		const previous = five();
+		const other = { ...museum, platform: 'other' } as unknown as Museum;
+		const { items, host } = await crawlMuseum(crawler, other, previous, undefined, { now: NOW });
+		expect(host.status).toBe('error');
+		expect(host.error).toContain('no page reader');
+		expect(items).toEqual(previous);
+		expect(crawler.requests).toEqual([]);
+	});
+
 	it('reads new products, keeps facts only, and remembers non-clothing', async () => {
 		const { crawler } = await fakeCrawler(
 			site(['whitney-ny-t-shirt', 'mug'], {
@@ -302,6 +314,92 @@ describe('a page that keeps failing', () => {
 			firstSeen: '2026-10-01T00:00:00.000Z',
 		});
 		expect(gone).toEqual([]);
+	});
+});
+
+describe('crawlMuseum on Magento', () => {
+	const metMuseum = {
+		id: 'met',
+		storeUrl: 'https://store.example',
+		platform: 'magento',
+		apparelCollections: ['clothing-accessories/all-clothing-accessories'],
+	} as Museum;
+	const CATEGORY = '/clothing-accessories/all-clothing-accessories';
+	const TEE = 'met-logo-tee-metlogounisextee';
+	const SCARF = 'celestial-beaded-scarf-80054250';
+	const TOTE = 'the-met-facade-tote-80056987';
+	const fixtureHtml = (name: string) => readFileSync(`test/fixtures/${name}.html`, 'utf8');
+	// A fixture page as another product: its entity id and name swapped.
+	const metProduct = (fixture: 'met-product-sized' | 'met-product-simple', id: number, name?: string) => {
+		const [ownId, ownName] = fixture === 'met-product-sized' ? ['187629', 'Met Logo Tee'] : ['165355', 'Celestial Beaded Scarf'];
+		const html = fixtureHtml(fixture).replaceAll(ownId, String(id));
+		return name ? html.replaceAll(ownName, name) : html;
+	};
+	const category = (handles: string[], next?: string) =>
+		`<body class="page-products catalog-category-view"><ol class="products list items product-items">${handles
+			.map((h) => `<li class="item product product-item"><a href="https://store.example/${h}" class="product photo product-item-photo"></a><a class="product-item-link" href="https://store.example/${h}"></a></li>`)
+			.join('')}</ol>${next ? `<ul><li class="item pages-item-next"><a class="link  next" href="https://store.example${CATEGORY}?p=${next}">Next</a></li></ul>` : ''}`;
+	const metSite = (handles: string[], extra: Record<string, string | number | ((r: Request) => Response)> = {}) => ({
+		'/robots.txt': 'User-agent: *\nDisallow: /checkout/\nDisallow: /*product_list_order=',
+		[CATEGORY]: category(handles),
+		...extra,
+	});
+	const metItem = (handle: string, id: number): CatalogItem => ({
+		...item(handle, id),
+		id: `met:${id}`,
+		museum: 'met',
+		url: `https://store.example/${handle}`,
+	});
+	const moved = (to: string) => () => new Response(null, { status: 301, headers: { location: to } });
+
+	it('reads a paged category into facts-only rows keyed by the Magento id', async () => {
+		const { crawler } = await fakeCrawler({
+			...metSite([], {
+				[CATEGORY]: category([TEE, SCARF], '2'),
+				[`${CATEGORY}?p=2`]: category([TOTE]),
+				[`/${TEE}`]: metProduct('met-product-sized', 187629),
+				[`/${SCARF}`]: metProduct('met-product-simple', 165355),
+				[`/${TOTE}`]: metProduct('met-product-simple', 192292, 'The Met Facade Tote'),
+			}),
+		});
+		const { items, host } = await crawlMuseum(crawler, metMuseum, [], undefined, { now: NOW });
+		expect(host.status).toBe('ok');
+		expect(items.map((i) => [i.id, i.handle, i.url, i.garment])).toEqual([
+			['met:165355', SCARF, `https://store.example/${SCARF}`, 'scarf'],
+			['met:187629', TEE, `https://store.example/${TEE}`, 'tee'],
+		]);
+		expect(items[1].sizes).toEqual(['S', 'M', 'L', 'XL', '2XL'].map((label) => ({ label, available: true })));
+		expect(items[1].price).toEqual({ min: 3700, max: 3700 });
+		expect(items[0].sizes).toEqual([{ label: 'One size', available: true }]);
+		expect(items[0].price).toEqual({ min: 17500, max: 17500 });
+		expect(host.skipped).toEqual({ [TOTE]: NOW });
+		const paths = crawler.requests.map((r) => new URL(r.url).pathname + new URL(r.url).search);
+		expect(paths).toEqual(['/robots.txt', CATEGORY, `${CATEGORY}?p=2`, `/${TEE}`, `/${SCARF}`, `/${TOTE}`]);
+	});
+
+	it('drops a Magento piece only once its page answers 404', async () => {
+		const { crawler } = await fakeCrawler(metSite([TEE], { [`/${TEE}`]: metProduct('met-product-sized', 187629), [`/${SCARF}`]: 404 }));
+		const previous = [metItem(SCARF, 165355)];
+		const { items, gone } = await crawlMuseum(crawler, metMuseum, previous, undefined, { now: NOW });
+		expect(items.map((i) => i.id)).toEqual(['met:187629']);
+		expect(gone).toEqual([{ id: 'met:165355', handle: SCARF, reason: 'answered 404' }]);
+	});
+
+	it('follows a renamed url key without duplicating the piece', async () => {
+		const { crawler } = await fakeCrawler(
+			metSite(['old-tee', TEE], { '/old-tee': moved(`/${TEE}`), [`/${TEE}`]: metProduct('met-product-sized', 187629) }),
+		);
+		const { items } = await crawlMuseum(crawler, metMuseum, [], undefined, { now: NOW });
+		expect(items.map((i) => [i.id, i.handle])).toEqual([['met:187629', TEE]]);
+	});
+
+	it('adds no row when a Magento product redirects to its category', async () => {
+		const { crawler } = await fakeCrawler(
+			metSite(['retired-tee', TEE], { '/retired-tee': moved(CATEGORY), [`/${TEE}`]: metProduct('met-product-sized', 187629) }),
+		);
+		const { items, host } = await crawlMuseum(crawler, metMuseum, [], undefined, { now: NOW });
+		expect(items.map((i) => i.handle)).toEqual([TEE]);
+		expect(host.skipped).toEqual({});
 	});
 });
 

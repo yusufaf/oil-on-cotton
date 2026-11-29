@@ -185,13 +185,18 @@ describe('rooms and ledes', () => {
 		expect(roomMuseums(museums, items.slice(1))).toEqual([]);
 	});
 
-	it('needs a lede for every room, and refuses one for a shop with no room unless it was taken down', () => {
+	it('needs a lede for every room, and refuses one for a shop with no room unless it was taken down or awaits its first crawl', () => {
 		expect(() => checkLedes(['whitney', 'getty'], ['whitney'], new Set())).toThrow('data/rooms.yaml has no lede for: getty');
 		expect(() => checkLedes(['whitney'], ['whitney', 'getty'], new Set())).toThrow(
 			"data/rooms.yaml has ledes for rooms that don't exist: getty",
 		);
 		expect(() => checkLedes(['whitney'], ['whitney', 'getty'], new Set(['getty']))).not.toThrow();
 		expect(() => checkLedes(['whitney'], ['whitney', 'getty', 'nowhere'], new Set(['getty']))).toThrow(
+			"data/rooms.yaml has ledes for rooms that don't exist: nowhere",
+		);
+		// An automated shop's lede waits for its first crawl to give it a room.
+		expect(() => checkLedes(['whitney'], ['whitney', 'met'], new Set(), new Set(['whitney', 'met']))).not.toThrow();
+		expect(() => checkLedes(['whitney'], ['whitney', 'nowhere'], new Set(), new Set(['whitney', 'met']))).toThrow(
 			"data/rooms.yaml has ledes for rooms that don't exist: nowhere",
 		);
 	});

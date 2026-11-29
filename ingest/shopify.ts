@@ -1,72 +1,12 @@
 // Parsers for public Shopify storefront HTML. They read facts only; descriptions and
 // images may be present in the parsed JSON but are never copied out of these functions.
 
-export class ParseError extends Error {}
+import { attribute, scripts, tryDecode, tryUrl } from './html.ts';
+import { ParseError, type Listing, type ProductPage, type Reader, type Variant } from './reader.ts';
 
-export interface Variant {
-	id: number;
-	options: string[];
-	price: number;
-	compareAt?: number;
-	available?: boolean;
-}
+export { ParseError };
 
-export interface ProductPage {
-	id: number;
-	name: string;
-	productType?: string;
-	tags?: string[];
-	variants: Variant[];
-}
-
-const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
-
-export function decodeEntities(text: string): string {
-	return text.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (match, entity: string) => {
-		if (entity[0] === '#') {
-			const code = entity[1] === 'x' || entity[1] === 'X' ? parseInt(entity.slice(2), 16) : Number(entity.slice(1));
-			return Number.isInteger(code) && code <= 0x10ffff ? String.fromCodePoint(code) : match;
-		}
-		return ENTITIES[entity.toLowerCase()] ?? match;
-	});
-}
-
-function attribute(tag: string, name: string): string | undefined {
-	const match = tag.match(new RegExp(`\\s${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`, 'i'));
-	return match ? decodeEntities(match[1] ?? match[2] ?? '') : undefined;
-}
-
-function scripts(html: string, type: string): unknown[] {
-	const found: unknown[] = [];
-	for (const [, attrs, body] of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
-		if (attribute(`<script${attrs}>`, 'type')?.toLowerCase() !== type) continue;
-		try {
-			found.push(JSON.parse(body));
-		} catch {
-			// Themes sometimes ship broken JSON; skip it.
-		}
-	}
-	return found;
-}
-
-// Pages can carry malformed links; one bad link should cost that link, not the crawl.
-function tryUrl(href: string, base: string): URL | undefined {
-	try {
-		return new URL(href, base);
-	} catch {
-		return undefined;
-	}
-}
-
-function tryDecode(component: string): string | undefined {
-	try {
-		return decodeURIComponent(component);
-	} catch {
-		return undefined;
-	}
-}
-
-export function parseCollectionPage(html: string, pageUrl: string): { handles: string[]; next?: string } {
+export function parseCollectionPage(html: string, pageUrl: string): Listing {
 	const handles = new Set<string>();
 	for (const [tag] of html.matchAll(/<a\b[^>]*>/gi)) {
 		const href = attribute(tag, 'href');
@@ -206,3 +146,11 @@ export function parseProductPage(html: string, handle: string): ProductPage {
 		variants,
 	};
 }
+
+export const shopify: Reader = {
+	listingUrl: (origin, collection) => `${origin}/collections/${collection}`,
+	parseListing: parseCollectionPage,
+	productUrl: (origin, handle) => `${origin}/products/${encodeURIComponent(handle)}`,
+	handleOf: (url) => decodeURIComponent(url.pathname.replace(/^\/products\//, '')),
+	parseProduct: parseProductPage,
+};

@@ -5,7 +5,7 @@ import Hang from '../../components/Hang.astro';
 import Base from '../../layouts/Base.astro';
 import { matchArtists } from '../../lib/artists';
 import { hangsFor, readCuration } from '../../lib/curation';
-import type { Museum } from '../../lib/museums';
+import { theName, type Museum } from '../../lib/museums';
 import { readRemovals, removedMuseums } from '../../lib/removals';
 import {
 	checkLedes,
@@ -34,6 +34,7 @@ export async function getStaticPaths() {
 		rooms.map((m) => m.id),
 		[...ledes.keys()],
 		removedMuseums(readRemovals()),
+		new Set(museums.filter((m) => m.automation === 'auto').map((m) => m.id)),
 	);
 
 	return rooms.map((museum) => ({
@@ -80,15 +81,15 @@ const hangs = hangsFor(museum.id, readCuration(), items);
 const storeHost = new URL(museum.storeUrl).hostname.replace(/^www\./, '');
 ---
 
-<Base title={`Apparel from the ${museum.shop} · Oil on Cotton`} description={ledeText} wall={museum.wall}>
+<Base title={`Apparel from ${theName(museum.shop)} · Oil on Cotton`} description={ledeText} wall={museum.wall}>
 	<main>
 		<section class="wall">
 			<div class="title">
-				<h1>Apparel from the {museum.shop}</h1>
+				<h1>Apparel from {theName(museum.shop)}</h1>
 				<p class="lede">{ledeText}</p>
 				<p class="meta">
 					Prices checked {day(facts.oldestCheck)} at {storeHost}. This index is independent and is not affiliated with
-					or endorsed by the {museum.museum}. Every piece links to the shop, where it is sold.
+					or endorsed by {theName(museum.museum)}. Every piece links to the shop, where it is sold.
 				</p>
 			</div>
 			<p class="paint">Wall: {museum.wall.name}<br />after Ridgway, 1912</p>
