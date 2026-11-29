@@ -41,7 +41,15 @@ const listed = new Set(
 		.map((m) => new URL(m.storeUrl).origin),
 );
 for (const url of urls) {
-	if (!listed.has(new URL(url).origin)) fail(`${url}: not a shop with a listed terms verdict`);
+	let parsed: URL;
+	try {
+		parsed = new URL(url);
+	} catch {
+		fail(`${url}: not an absolute URL`);
+	}
+	if (!listed.has(parsed.origin)) fail(`${url}: not a shop with a listed terms verdict`);
+	// Shop pages only: never a platform API or product JSON endpoint (AGENTS.md).
+	if (/\.(json|js)$|\/api\/|graphql/i.test(parsed.pathname)) fail(`${url}: an API or JSON endpoint, not a page`);
 }
 
 mkdirSync(out, { recursive: true });
