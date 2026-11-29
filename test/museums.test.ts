@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { ciede2000, hexToLab, round1, wallDeltaE, wallFromMunsell } from '../src/lib/colour';
 import { museumSchema, relativeLuminance, ridgwaySchema } from '../src/lib/museums';
 import { SLOTS } from '../src/lib/plan';
+import { READERS } from '../ingest/catalog';
 
 const museums = museumSchema.array().parse(parse(readFileSync('data/museums.yaml', 'utf8')));
 const ridgway = ridgwaySchema.array().parse(parse(readFileSync('data/ridgway.yaml', 'utf8')));
@@ -23,6 +24,12 @@ describe('museums.yaml', () => {
 	it('names the clothing collections of every automated shop', () => {
 		for (const m of museums.filter((m) => m.automation === 'auto')) {
 			expect(m.apparelCollections.length, m.id).toBeGreaterThan(0);
+		}
+	});
+
+	it('has a page reader for every automated shop', () => {
+		for (const m of museums.filter((m) => m.automation === 'auto')) {
+			expect(READERS[m.platform], m.id).toBeDefined();
 		}
 	});
 

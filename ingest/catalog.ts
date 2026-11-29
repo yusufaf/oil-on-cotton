@@ -4,6 +4,7 @@ import { CHILDRENS } from '../src/lib/kids.ts';
 import type { Museum } from '../src/lib/museums.ts';
 import { garmentOf } from './classify.ts';
 import { HostBlockedError, type Crawler } from './crawler.ts';
+import { magento } from './magento.ts';
 import { ParseError, type ProductPage, type Reader } from './reader.ts';
 import { shopify } from './shopify.ts';
 import { sizesOf } from './sizes.ts';
@@ -15,7 +16,7 @@ const MIN_COUNT_RATIO = 0.8;
 // changed. Catalog pieces are reread every run; pages found not to be clothing wait this long.
 const RECHECK_SKIPPED_MS = 28 * 24 * 60 * 60 * 1000;
 
-export const READERS: Partial<Record<Museum['platform'], Reader>> = { shopify };
+export const READERS: Partial<Record<Museum['platform'], Reader>> = { shopify, magento };
 
 export function readerFor(museum: Pick<Museum, 'id' | 'platform'>): Reader {
 	const reader = READERS[museum.platform];

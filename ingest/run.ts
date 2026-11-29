@@ -2,6 +2,7 @@
 //   node ingest/run.ts [--museum <id>]... [--limit <n>] [--refresh] [--dry-run] [--smoke]
 //     [--report <file>] [--base <catalog.json>]
 // --report writes the rows that left the catalog since --base (default: the stored catalog).
+// --dry-run writes nothing and prints the crawled shops' rows.
 // Needs WEB_BOT_AUTH_KEY (base64url Ed25519 seed); BOT_SIGNATURE_AGENT overrides the key directory origin.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
@@ -12,7 +13,7 @@ import { catalogSchema, hostsSchema, type CatalogItem } from '../src/lib/catalog
 import { readCuration } from '../src/lib/curation.ts';
 import { museumSchema } from '../src/lib/museums.ts';
 import { readRemovals, removedHandles, removedIds, removedMuseums, visible } from '../src/lib/removals.ts';
-import { crawlMuseum, goneReport, hostsFile, leftSince, type Gone } from './catalog.ts';
+import { crawlMuseum, goneReport, hostsFile, leftSince, readerFor, type Gone } from './catalog.ts';
 import { Crawler } from './crawler.ts';
 
 const CATALOG = 'data/catalog.json';
@@ -50,7 +51,7 @@ for (const id of values.museum ?? []) {
 const museums = museumSchema
 	.array()
 	.parse(parse(readFileSync('data/museums.yaml', 'utf8')))
-	.filter((m) => m.automation === 'auto' && m.platform === 'shopify')
+	.filter((m) => m.automation === 'auto')
 	.filter((m) => !excluded.has(m.id))
 	.filter((m) => !values.museum || values.museum.includes(m.id));
 
@@ -68,9 +69,9 @@ if (values.smoke) {
 			failed = true;
 			console.error(`  ${museum.id}: no apparelCollections in museums.yaml`);
 		}
-		for (const path of museum.apparelCollections.slice(0, 1).map((c) => `/collections/${c}`)) {
+		for (const collection of museum.apparelCollections.slice(0, 1)) {
 			try {
-				const page = await crawler.get(origin + path);
+				const page = await crawler.get(readerFor(museum).listingUrl(origin, collection));
 				if (page.status !== 200) failed = true;
 			} catch (error) {
 				failed = true;
@@ -134,5 +135,8 @@ save();
 // Written in --dry-run too: it is not data. Before the exit code, so a failed shop still gets one.
 if (values.report) writeFileSync(values.report, goneReport(leftSince(base, next, gone, takenDown), readCuration()));
 
-if (values['dry-run']) console.log(JSON.stringify({ items: next.length, hosts }, null, 2));
+if (values['dry-run']) {
+	const rows = next.filter((i) => museums.some((m) => m.id === i.museum));
+	console.log(JSON.stringify({ items: next.length, hosts, rows }, null, 2));
+}
 if (museums.some((m) => hosts[m.id]?.status !== 'ok')) process.exitCode = 1;
