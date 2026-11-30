@@ -1,4 +1,4 @@
-// Checks the built site in dist/ after `pnpm build`:
+// Checks the built site in dist/ after `bun run build`:
 // - every room page exists with one row per visible catalog piece, and one counted shop link per
 //   row (place checklist) and per hung piece (place hang), each naming its museum and piece and
 //   opening that piece's shop page in a new tab

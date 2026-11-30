@@ -41,5 +41,6 @@
 	"description": "An independent index of clothing sold by museum shops, hung by room.",
 	"private": true,
 	"license": "MIT",
-	"packageManager": "pnpm@10.34.5"
+	"packageManager": "bun@1.4.5",
+	"trustedDependencies": []
 }

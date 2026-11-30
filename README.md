@@ -7,10 +7,10 @@ Oil on Cotton is not affiliated with or endorsed by any museum. Shop and museum 
 ## Develop
 
 ```sh
-pnpm install
-pnpm dev       # http://localhost:4321
-pnpm test      # astro check + vitest
-pnpm build
+bun install
+bun run dev       # http://localhost:4321
+bun run test      # astro check + vitest
+bun run build
 ```
 
 The design language is in [DESIGN.md](DESIGN.md). The museum list, and the terms review behind each entry, is in [data/museums.yaml](data/museums.yaml).
@@ -36,16 +36,16 @@ Questions about the crawler go to bot@oiloncotton.com. To ask for a listing to b
 
 ### Takedowns
 
-A takedown is one line in [data/removals.yaml](data/removals.yaml): `{ id: "getty:123", handle: <its handle in data/catalog.json>, removedAt, reason }` for a piece, or `{ museum: getty, removedAt, reason }` for a whole shop. The build leaves removed pieces out, the crawler never requests their handle again, and the next crawl drops them from `data/catalog.json`. A shop takedown takes its room down too. Its lede in `data/rooms.yaml` can stay, and `pnpm check:dist` warns about each of its works in `data/curation.yaml`, which can be removed later. The file is public, so record what was removed and why, never who asked. If a `data/catalog` PR is open when the takedown merges, re-run the full ingest so the PR is rebuilt without the piece.
+A takedown is one line in [data/removals.yaml](data/removals.yaml): `{ id: "getty:123", handle: <its handle in data/catalog.json>, removedAt, reason }` for a piece, or `{ museum: getty, removedAt, reason }` for a whole shop. The build leaves removed pieces out, the crawler never requests their handle again, and the next crawl drops them from `data/catalog.json`. A shop takedown takes its room down too. Its lede in `data/rooms.yaml` can stay, and `bun run check:dist` warns about each of its works in `data/curation.yaml`, which can be removed later. The file is public, so record what was removed and why, never who asked. If a `data/catalog` PR is open when the takedown merges, re-run the full ingest so the PR is rebuilt without the piece.
 
 ### Running it
 
-The signing key is an Ed25519 seed held in two secret stores: `WEB_BOT_AUTH_KEY` on this repository for the crawler, and on the `oil-on-cotton-bot` Fly app for the key directory (`bot/`). `pnpm keygen` prints a new seed on stdout, to be piped into both.
+The signing key is an Ed25519 seed held in two secret stores: `WEB_BOT_AUTH_KEY` on this repository for the crawler, and on the `oil-on-cotton-bot` Fly app for the key directory (`bot/`). `bun run keygen` prints a new seed on stdout, to be piped into both.
 
 ```sh
-pnpm ingest --smoke            # a few signed requests per shop
-pnpm ingest --museum getty --limit 5 --dry-run
-pnpm ingest                    # writes data/catalog.json and data/hosts.json
+bun run ingest --smoke            # a few signed requests per shop
+bun run ingest --museum getty --limit 5 --dry-run
+bun run ingest                    # writes data/catalog.json and data/hosts.json
 node scripts/fetch-pages.ts --out <dir> <url>...   # save shop pages through the crawler, outside the repo, to trim into fixtures
 ```
 

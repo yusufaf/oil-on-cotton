@@ -1,6 +1,6 @@
 // Plans this deploy's IndexNow submission. IndexNow tells Bing and the other engines that share it
 // which pages changed, so they recrawl them soon instead of whenever they next read the sitemap;
-// Google ignores it. Runs in deploy-pages.yml after `pnpm build` and `pnpm check:dist`:
+// Google ignores it. Runs in deploy-pages.yml after `bun run build` and `bun run check:dist`:
 // - hashes each sitemap page (src/lib/indexnow.ts) into dist/indexnow-pages.json, which deploys
 //   with the site
 // - writes the changed, new and removed pages, against the copy the live site still serves, to
