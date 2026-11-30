@@ -30,7 +30,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:10228117864640",
@@ -62,7 +62,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:10228224098496",
@@ -94,7 +94,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:10271032574144",
@@ -122,7 +122,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:10271032705216",
@@ -150,7 +150,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:10271032770752",
@@ -178,7 +178,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:10284295684288",
@@ -207,7 +207,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:10295005085888",
@@ -235,7 +235,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-11-02T19:28:24.401Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:10313637232832",
@@ -263,7 +263,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-11-09T19:46:29.075Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:10313647194304",
@@ -279,10 +279,10 @@
 		"sizes": [
 			{
 				"label": "One size",
-				"available": true
+				"available": false
 			}
 		],
-		"available": true,
+		"available": false,
 		"productType": "APPAREL",
 		"tags": [
 			"holiday 2026",
@@ -291,7 +291,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-11-09T19:46:29.075Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:10317110542528",
@@ -319,7 +319,35 @@
 			"style makers"
 		],
 		"firstSeen": "2026-11-23T21:16:37.535Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
+	},
+	{
+		"id": "getty:10365157769408",
+		"museum": "getty",
+		"handle": "cap-navy-all-for-art-adult",
+		"url": "https://shop.getty.edu/products/cap-navy-all-for-art-adult",
+		"name": "ALL FOR ART Adjustable Baseball Cap - Navy",
+		"garment": "hat",
+		"price": {
+			"min": 5000,
+			"max": 5000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "ACCESSORIES",
+		"tags": [
+			"holiday 2026",
+			"Logo Collection",
+			"new arrivals apparel",
+			"style makers"
+		],
+		"firstSeen": "2026-11-30T22:28:37.907Z",
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:2411138154573",
@@ -364,7 +392,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:295259617",
@@ -380,10 +408,10 @@
 		"sizes": [
 			{
 				"label": "One size",
-				"available": true
+				"available": false
 			}
 		],
-		"available": true,
+		"available": false,
 		"productType": "ACTIVITIES GAMES",
 		"tags": [
 			"11-12",
@@ -404,7 +432,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:4848987013197",
@@ -443,7 +471,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:4850117574733",
@@ -489,7 +517,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:595797764",
@@ -505,10 +533,10 @@
 		"sizes": [
 			{
 				"label": "One size",
-				"available": true
+				"available": false
 			}
 		],
-		"available": true,
+		"available": false,
 		"productType": "APPAREL",
 		"tags": [
 			"2021 ALL HOLIDAY",
@@ -541,7 +569,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:5969697702080",
@@ -616,7 +644,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:7385184043200",
@@ -675,7 +703,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8032247283904",
@@ -730,7 +758,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8032247480512",
@@ -787,7 +815,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8107359862976",
@@ -825,7 +853,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-11-02T19:28:24.401Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8107365400768",
@@ -863,7 +891,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-11-02T19:28:24.401Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8133588156608",
@@ -915,7 +943,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8197705957568",
@@ -959,7 +987,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8252278538432",
@@ -1015,7 +1043,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8273829691584",
@@ -1051,7 +1079,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8286350999744",
@@ -1100,7 +1128,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8306839879872",
@@ -1135,7 +1163,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8309393948864",
@@ -1145,8 +1173,9 @@
 		"name": "Hand Painted Hollywood T-Shirt by Scooter LaForge",
 		"garment": "tee",
 		"price": {
-			"min": 14000,
-			"max": 14000
+			"min": 10500,
+			"max": 10500,
+			"compareAt": 14000
 		},
 		"sizes": [
 			{
@@ -1181,11 +1210,12 @@
 			"Patricia Fields",
 			"Pride",
 			"Queer Lens",
+			"Sale Apparel",
 			"Scooter LaForge",
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8349216374976",
@@ -1201,24 +1231,12 @@
 		},
 		"sizes": [
 			{
-				"label": "S",
-				"available": false
-			},
-			{
 				"label": "M",
 				"available": true
 			},
 			{
 				"label": "L",
 				"available": true
-			},
-			{
-				"label": "XL",
-				"available": false
-			},
-			{
-				"label": "2XL",
-				"available": false
 			}
 		],
 		"available": true,
@@ -1241,7 +1259,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8349224894656",
@@ -1289,7 +1307,7 @@
 			"pirate"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8349224927424",
@@ -1309,10 +1327,6 @@
 			},
 			{
 				"label": "M",
-				"available": true
-			},
-			{
-				"label": "L",
 				"available": true
 			},
 			{
@@ -1336,7 +1350,7 @@
 			"pirate"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8349224960192",
@@ -1386,7 +1400,7 @@
 			"Sale Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8349224992960",
@@ -1444,7 +1458,7 @@
 			"woodland"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8349225091264",
@@ -1495,7 +1509,7 @@
 			"Valentine 2026"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8349271032000",
@@ -1550,7 +1564,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8349271064768",
@@ -1602,7 +1616,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8363624366272",
@@ -1637,7 +1651,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8363628462272",
@@ -1707,7 +1721,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-11-02T19:28:24.401Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8367026733248",
@@ -1742,7 +1756,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:83855278089",
@@ -1816,7 +1830,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8388538597568",
@@ -1864,7 +1878,7 @@
 			"Wholesale"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8389266342080",
@@ -1908,7 +1922,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8398712963264",
@@ -1944,7 +1958,7 @@
 			"van huysum"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8398830239936",
@@ -1970,7 +1984,7 @@
 			"poetcore"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8398830305472",
@@ -2002,7 +2016,7 @@
 			"woodland"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8399598977216",
@@ -2032,7 +2046,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8399599009984",
@@ -2061,7 +2075,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8399599075520",
@@ -2098,8 +2112,9 @@
 		"name": "Entwine Scarf",
 		"garment": "scarf",
 		"price": {
-			"min": 3500,
-			"max": 3500
+			"min": 2625,
+			"max": 2625,
+			"compareAt": 3500
 		},
 		"sizes": [
 			{
@@ -2117,10 +2132,11 @@
 			"MD26",
 			"modern muse",
 			"mother nature",
+			"Sale Apparel",
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8399599141056",
@@ -2147,7 +2163,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8399649734848",
@@ -2217,7 +2233,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8408897061056",
@@ -2248,7 +2264,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8417059635392",
@@ -2258,8 +2274,9 @@
 		"name": "Marinière Silk Skinny Scarf",
 		"garment": "scarf",
 		"price": {
-			"min": 4800,
-			"max": 4800
+			"min": 3600,
+			"max": 3600,
+			"compareAt": 4800
 		},
 		"sizes": [
 			{
@@ -2274,12 +2291,13 @@
 			"artistic adornments",
 			"hawke",
 			"holiday 2026",
+			"Sale Apparel",
 			"style makers",
 			"Valentine 2026",
 			"vday sale 2026"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8497704698048",
@@ -2311,7 +2329,7 @@
 			"socks"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8497728323776",
@@ -2347,7 +2365,7 @@
 			"van gogh"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8498675941568",
@@ -2380,7 +2398,7 @@
 			"museum devotee"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8498678956224",
@@ -2411,7 +2429,7 @@
 			"museum devotee"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8498679120064",
@@ -2441,7 +2459,7 @@
 			"museum devotee"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8498679251136",
@@ -2472,7 +2490,7 @@
 			"museum devotee"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8498679513280",
@@ -2503,7 +2521,7 @@
 			"mythology"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8536555749568",
@@ -2549,7 +2567,7 @@
 			"Villa"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8544001622208",
@@ -2584,7 +2602,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8544001654976",
@@ -2619,7 +2637,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8587813355712",
@@ -2648,7 +2666,7 @@
 			"holiday 2026"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8598372450496",
@@ -2676,7 +2694,7 @@
 			"Pride"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8617257631936",
@@ -2706,7 +2724,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8617257697472",
@@ -2737,7 +2755,7 @@
 			"repurposed"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8617257763008",
@@ -2770,7 +2788,7 @@
 			"repurposed"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8617257992384",
@@ -2802,7 +2820,7 @@
 			"repurposed"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8617258221760",
@@ -2835,7 +2853,7 @@
 			"Sale Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8617258254528",
@@ -2869,7 +2887,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8617258287296",
@@ -2898,7 +2916,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8648627519680",
@@ -2929,7 +2947,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8648627683520",
@@ -2961,7 +2979,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8648635089088",
@@ -2993,7 +3011,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8648635121856",
@@ -3027,7 +3045,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8648635154624",
@@ -3059,7 +3077,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8648637808832",
@@ -3114,7 +3132,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8648637841600",
@@ -3142,7 +3160,7 @@
 			},
 			{
 				"label": "L",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "XL",
@@ -3169,7 +3187,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8648637972672",
@@ -3225,7 +3243,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8648638038208",
@@ -3272,7 +3290,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8648638070976",
@@ -3328,7 +3346,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8659393937600",
@@ -3360,7 +3378,7 @@
 			"new arrivals apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8663206428864",
@@ -3404,7 +3422,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8714436477120",
@@ -3433,7 +3451,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8730741571776",
@@ -3462,7 +3480,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8748546130112",
@@ -3478,10 +3496,10 @@
 		"sizes": [
 			{
 				"label": "One size",
-				"available": true
+				"available": false
 			}
 		],
-		"available": true,
+		"available": false,
 		"productType": "APPAREL",
 		"tags": [
 			"california dreamers",
@@ -3492,7 +3510,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "getty:8748546162880",
@@ -3522,7 +3540,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:1435281752167",
@@ -3546,7 +3564,7 @@
 			},
 			{
 				"label": "M",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "L",
@@ -3564,7 +3582,29 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
+	},
+	{
+		"id": "lacma:15554343534777",
+		"museum": "lacma",
+		"handle": "la-hat-seashore-with-scarlet-embroidery",
+		"url": "https://www.thelacmastore.org/products/la-hat-seashore-with-scarlet-embroidery",
+		"name": "LA Hat Blue with Scarlet Embroidery",
+		"garment": "hat",
+		"price": {
+			"min": 4000,
+			"max": 4000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Apparel",
+		"firstSeen": "2026-11-30T22:28:37.907Z",
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:2120389099623",
@@ -3606,7 +3646,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:6281932996793",
@@ -3628,7 +3668,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7423051497657",
@@ -3666,7 +3706,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7468016763065",
@@ -3712,14 +3752,14 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7592085422265",
 		"museum": "lacma",
 		"handle": "lacma-logo-hat-stone-with-stone",
 		"url": "https://www.thelacmastore.org/products/lacma-logo-hat-stone-with-stone",
-		"name": "LACMA Logo Hat Stone with Stone",
+		"name": "LACMA Logo Hat Stone with Stone Embroidery",
 		"garment": "hat",
 		"price": {
 			"min": 4000,
@@ -3734,14 +3774,14 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7592085520569",
 		"museum": "lacma",
 		"handle": "lacma-logo-hat-black-with-black",
 		"url": "https://www.thelacmastore.org/products/lacma-logo-hat-black-with-black",
-		"name": "LACMA Logo Hat Black with Black",
+		"name": "LACMA Logo Hat Black with Black Embroidery",
 		"garment": "hat",
 		"price": {
 			"min": 4000,
@@ -3756,7 +3796,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7610344538297",
@@ -3798,7 +3838,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7630427717817",
@@ -3840,7 +3880,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7743876137145",
@@ -3878,7 +3918,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7866709639353",
@@ -3916,14 +3956,14 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7952091316409",
 		"museum": "lacma",
 		"handle": "lacma-logo-hat-dark-royal-with-white",
 		"url": "https://www.thelacmastore.org/products/lacma-logo-hat-dark-royal-with-white",
-		"name": "LACMA Logo Hat Dark Royal with White",
+		"name": "LACMA Logo Hat Dark Royal with White Embroidery",
 		"garment": "hat",
 		"price": {
 			"min": 4000,
@@ -3938,7 +3978,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7967186059449",
@@ -3960,7 +4000,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7967187534009",
@@ -3982,7 +4022,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:7969658011833",
@@ -4024,7 +4064,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:8027374583993",
@@ -4046,7 +4086,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:8027374780601",
@@ -4068,7 +4108,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:8057791152313",
@@ -4110,14 +4150,14 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:8068127326393",
 		"museum": "lacma",
 		"handle": "lacma-logo-hat-pink-with-pink",
 		"url": "https://www.thelacmastore.org/products/lacma-logo-hat-pink-with-pink",
-		"name": "LACMA Logo Hat Pink with Pink",
+		"name": "LACMA Logo Hat Pink with Pink Embroidery",
 		"garment": "hat",
 		"price": {
 			"min": 4000,
@@ -4132,7 +4172,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:8085580415161",
@@ -4164,7 +4204,7 @@
 			},
 			{
 				"label": "XL",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "2XL",
@@ -4178,7 +4218,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:8085581267129",
@@ -4216,7 +4256,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:8222287855801",
@@ -4246,7 +4286,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:8222324031673",
@@ -4268,14 +4308,14 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:8237341933753",
 		"museum": "lacma",
 		"handle": "lacma-logo-hat-white-pinstripe-with-red",
 		"url": "https://www.thelacmastore.org/products/lacma-logo-hat-white-pinstripe-with-red",
-		"name": "LACMA Logo Hat White Pinstripe with Red",
+		"name": "LACMA Logo Hat White Pinstripe with Red Emroidery",
 		"garment": "hat",
 		"price": {
 			"min": 4000,
@@ -4290,7 +4330,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-11-09T19:46:29.075Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:8237343178937",
@@ -4312,7 +4352,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "lacma:8533817865",
@@ -4354,7 +4394,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:11224",
@@ -4370,12 +4410,12 @@
 		"sizes": [
 			{
 				"label": "One size",
-				"available": true
+				"available": false
 			}
 		],
-		"available": true,
+		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:11239",
@@ -4396,7 +4436,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:11257",
@@ -4417,7 +4457,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:11461",
@@ -4433,12 +4473,12 @@
 		"sizes": [
 			{
 				"label": "One size",
-				"available": true
+				"available": false
 			}
 		],
-		"available": true,
+		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:13003",
@@ -4459,7 +4499,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:16492",
@@ -4496,7 +4536,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:165115",
@@ -4517,7 +4557,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:165133",
@@ -4538,7 +4578,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:165355",
@@ -4559,7 +4599,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:184960",
@@ -4580,7 +4620,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:185527",
@@ -4601,7 +4641,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:186496",
@@ -4638,7 +4678,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:187629",
@@ -4675,7 +4715,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:187635",
@@ -4708,7 +4748,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:187638",
@@ -4741,7 +4781,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:188769",
@@ -4762,7 +4802,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:189602",
@@ -4783,7 +4823,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:189608",
@@ -4804,7 +4844,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:190085",
@@ -4825,7 +4865,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:190703",
@@ -4858,7 +4898,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:190706",
@@ -4891,7 +4931,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:192238",
@@ -4912,7 +4952,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:192247",
@@ -4933,7 +4973,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:192877",
@@ -4954,7 +4994,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:194050",
@@ -4975,7 +5015,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:194329",
@@ -4996,7 +5036,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:194353",
@@ -5017,7 +5057,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:19534",
@@ -5054,7 +5094,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:195718",
@@ -5075,7 +5115,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:196152",
@@ -5096,7 +5136,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:196650",
@@ -5117,7 +5157,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:196653",
@@ -5138,7 +5178,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:196662",
@@ -5159,7 +5199,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:197688",
@@ -5180,7 +5220,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:197796",
@@ -5201,7 +5241,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:198012",
@@ -5222,7 +5262,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:198021",
@@ -5243,7 +5283,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:198024",
@@ -5264,7 +5304,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:198183",
@@ -5285,7 +5325,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:199933",
@@ -5306,7 +5346,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:202315",
@@ -5327,7 +5367,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:202318",
@@ -5348,7 +5388,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:202354",
@@ -5369,7 +5409,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:202561",
@@ -5390,7 +5430,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:202591",
@@ -5411,7 +5451,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:202762",
@@ -5432,7 +5472,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:202861",
@@ -5453,7 +5493,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:202930",
@@ -5474,7 +5514,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:203909",
@@ -5511,7 +5551,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:203912",
@@ -5536,7 +5576,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:204137",
@@ -5557,7 +5597,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:204584",
@@ -5590,7 +5630,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:204587",
@@ -5627,7 +5667,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:204856",
@@ -5660,7 +5700,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:205171",
@@ -5689,7 +5729,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:205348",
@@ -5710,7 +5750,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:205351",
@@ -5731,7 +5771,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:205780",
@@ -5752,7 +5792,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:206089",
@@ -5773,7 +5813,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:206904",
@@ -5806,7 +5846,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:206907",
@@ -5839,7 +5879,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:207756",
@@ -5860,7 +5900,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:207771",
@@ -5881,7 +5921,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:207804",
@@ -5902,7 +5942,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:207807",
@@ -5923,7 +5963,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:208047",
@@ -5944,7 +5984,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:208050",
@@ -5960,12 +6000,12 @@
 		"sizes": [
 			{
 				"label": "One size",
-				"available": true
+				"available": false
 			}
 		],
-		"available": true,
+		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:208053",
@@ -5986,7 +6026,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:208062",
@@ -6007,7 +6047,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:208065",
@@ -6028,7 +6068,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:208497",
@@ -6049,7 +6089,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:208500",
@@ -6070,7 +6110,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:208656",
@@ -6091,7 +6131,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:209100",
@@ -6112,7 +6152,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:209103",
@@ -6133,7 +6173,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:209106",
@@ -6154,7 +6194,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:209127",
@@ -6175,7 +6215,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:209157",
@@ -6208,7 +6248,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:209163",
@@ -6237,7 +6277,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:209166",
@@ -6270,7 +6310,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:209361",
@@ -6291,7 +6331,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210134",
@@ -6312,7 +6352,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210137",
@@ -6333,7 +6373,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210191",
@@ -6354,7 +6394,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210197",
@@ -6375,7 +6415,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210251",
@@ -6396,7 +6436,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210254",
@@ -6417,7 +6457,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210272",
@@ -6438,7 +6478,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210413",
@@ -6459,7 +6499,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210485",
@@ -6480,7 +6520,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210623",
@@ -6501,7 +6541,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210671",
@@ -6522,7 +6562,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:210977",
@@ -6559,7 +6599,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:211277",
@@ -6580,7 +6620,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:211280",
@@ -6601,7 +6641,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:211283",
@@ -6622,7 +6662,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:211455",
@@ -6643,7 +6683,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:211548",
@@ -6664,7 +6704,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:212346",
@@ -6697,7 +6737,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:46575",
@@ -6734,7 +6774,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "met:46635",
@@ -6771,7 +6811,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-11-29T21:33:32.002Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10027587928354",
@@ -6797,7 +6837,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-11-23T21:16:37.535Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10027595104546",
@@ -6817,13 +6857,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10027602182434",
@@ -6859,7 +6899,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -6867,7 +6907,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10027614273826",
@@ -6915,20 +6955,20 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"For Emerging Artists"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10027630821666",
 		"museum": "whitney",
 		"handle": "basquiat-untitled-skull-bandana",
 		"url": "https://shop.whitney.org/products/basquiat-untitled-skull-bandana",
-		"name": "Basquiat \"Untitled (Skull)\" Bandana",
+		"name": "\"Untitled (Skull)\" Bandana",
 		"garment": "scarf",
 		"price": {
 			"min": 2200,
@@ -6941,7 +6981,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"$25 and Under",
 			"Apparel & Accessories",
@@ -6949,14 +6989,14 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10027647729954",
 		"museum": "whitney",
 		"handle": "basquiat-untitled-devil-bandana",
 		"url": "https://shop.whitney.org/products/basquiat-untitled-devil-bandana",
-		"name": "Basquiat \"Untitled (Devil)\" Bandana",
+		"name": "\"Untitled (Devil)\" Bandana",
 		"garment": "scarf",
 		"price": {
 			"min": 2200,
@@ -6969,7 +7009,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"$25 and Under",
 			"Apparel & Accessories",
@@ -6977,7 +7017,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10027678466338",
@@ -7013,13 +7053,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10027684167970",
@@ -7055,13 +7095,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10027688296738",
@@ -7097,13 +7137,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10027714609442",
@@ -7135,13 +7175,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10027722604834",
@@ -7173,17 +7213,17 @@
 			},
 			{
 				"label": "XL",
-				"available": true
+				"available": false
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10034527797538",
@@ -7223,13 +7263,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-11-16T19:33:25.460Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10034598936866",
@@ -7277,14 +7317,14 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"For Emerging Artists",
 			"Gifts"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10039829168418",
@@ -7324,7 +7364,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -7333,7 +7373,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10039918657826",
@@ -7373,7 +7413,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -7382,7 +7422,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10042574012706",
@@ -7422,7 +7462,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -7431,14 +7471,14 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10043263385890",
 		"museum": "whitney",
 		"handle": "green-whitney-cap",
 		"url": "https://shop.whitney.org/products/green-whitney-cap",
-		"name": "Green Whitney Cap",
+		"name": "Green Whitney Hat",
 		"garment": "hat",
 		"price": {
 			"min": 3500,
@@ -7451,7 +7491,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Gifts",
@@ -7459,14 +7499,14 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10043267088674",
 		"museum": "whitney",
 		"handle": "blue-whitney-cap",
 		"url": "https://shop.whitney.org/products/blue-whitney-cap",
-		"name": "Blue Whitney Cap",
+		"name": "Blue Whitney Hat",
 		"garment": "hat",
 		"price": {
 			"min": 3500,
@@ -7479,7 +7519,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Gifts",
@@ -7487,14 +7527,14 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10043270594850",
 		"museum": "whitney",
 		"handle": "whitney-museum-of-american-art-acid-wash-hat",
 		"url": "https://shop.whitney.org/products/whitney-museum-of-american-art-acid-wash-hat",
-		"name": "Whitney Museum of American Art Acid Wash Hat",
+		"name": "WMAA Acid Wash Hat",
 		"garment": "hat",
 		"price": {
 			"min": 3500,
@@ -7507,7 +7547,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Gifts",
@@ -7515,7 +7555,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10073043206434",
@@ -7547,7 +7587,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -7556,7 +7596,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10092448252194",
@@ -7592,13 +7632,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10092495667490",
@@ -7634,13 +7674,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10092543082786",
@@ -7680,14 +7720,14 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"For Emerging Artists",
 			"Gifts"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10132961231138",
@@ -7715,7 +7755,7 @@
 			},
 			{
 				"label": "XL",
-				"available": false
+				"available": true
 			},
 			{
 				"label": "2XL",
@@ -7723,13 +7763,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10389464252706",
@@ -7765,20 +7805,20 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10389491482914",
 		"museum": "whitney",
 		"handle": "keith-haring-angel-cap",
 		"url": "https://shop.whitney.org/products/keith-haring-angel-cap",
-		"name": "Keith Haring Angel Cap",
+		"name": "Angel Hat",
 		"garment": "hat",
 		"price": {
 			"min": 4400,
@@ -7791,13 +7831,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10391324655906",
@@ -7821,7 +7861,7 @@
 			},
 			{
 				"label": "L",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "XL",
@@ -7833,13 +7873,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10391342481698",
@@ -7875,13 +7915,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:10426789527842",
@@ -7949,13 +7989,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:15326649712930",
@@ -7979,21 +8019,21 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"For Emerging Artists",
 			"Gifts"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:15327219155234",
 		"museum": "whitney",
 		"handle": "ohhh-alright-baseball-hat",
 		"url": "https://shop.whitney.org/products/ohhh-alright-baseball-hat",
-		"name": "Ohhh... Alright... Baseball Hat",
+		"name": "Oh Alright Baseball Hat",
 		"garment": "hat",
 		"price": {
 			"min": 3400,
@@ -8006,20 +8046,20 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:15327226396962",
 		"museum": "whitney",
 		"handle": "knock-knock-baseball-hat",
 		"url": "https://shop.whitney.org/products/knock-knock-baseball-hat",
-		"name": "Knock! Knock! Baseball Hat",
+		"name": "Knock Knock Baseball Hat",
 		"garment": "hat",
 		"price": {
 			"min": 3400,
@@ -8032,20 +8072,20 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:15327252906274",
 		"museum": "whitney",
 		"handle": "sweet-dreams-baby-baseball-hat",
 		"url": "https://shop.whitney.org/products/sweet-dreams-baby-baseball-hat",
-		"name": "Sweet Dreams, Baby! Baseball Hat",
+		"name": "Sweet Dreams Baseball Hat",
 		"garment": "hat",
 		"price": {
 			"min": 3400,
@@ -8058,13 +8098,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:15327438504226",
@@ -8100,13 +8140,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:15327633768738",
@@ -8121,39 +8161,9 @@
 		},
 		"sizes": [
 			{
-				"label": "M",
+				"label": "XS",
 				"available": true
 			},
-			{
-				"label": "L",
-				"available": true
-			},
-			{
-				"label": "XL",
-				"available": true
-			}
-		],
-		"available": true,
-		"productType": "Apparel & Accessories",
-		"tags": [
-			"Apparel & Accessories",
-			"Tops"
-		],
-		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
-	},
-	{
-		"id": "whitney:15327863046434",
-		"museum": "whitney",
-		"handle": "crying-girl-graphic-t-shirt",
-		"url": "https://shop.whitney.org/products/crying-girl-graphic-t-shirt",
-		"name": "Crying Girl Graphic T-shirt",
-		"garment": "tee",
-		"price": {
-			"min": 5400,
-			"max": 5400
-		},
-		"sizes": [
 			{
 				"label": "S",
 				"available": true
@@ -8172,13 +8182,55 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
+	},
+	{
+		"id": "whitney:15327863046434",
+		"museum": "whitney",
+		"handle": "crying-girl-graphic-t-shirt",
+		"url": "https://shop.whitney.org/products/crying-girl-graphic-t-shirt",
+		"name": "Crying Girl Graphic T-shirt",
+		"garment": "tee",
+		"price": {
+			"min": 5400,
+			"max": 5400
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": false
+			},
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Apparel",
+		"tags": [
+			"Apparel & Accessories",
+			"Tops"
+		],
+		"firstSeen": "2026-10-25T23:17:32.710Z",
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:15327897420066",
@@ -8207,16 +8259,20 @@
 			{
 				"label": "L",
 				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:15328061817122",
@@ -8230,6 +8286,10 @@
 			"max": 5400
 		},
 		"sizes": [
+			{
+				"label": "XS",
+				"available": true
+			},
 			{
 				"label": "S",
 				"available": true
@@ -8248,13 +8308,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:15328090456354",
@@ -8283,42 +8343,20 @@
 			{
 				"label": "L",
 				"available": true
-			}
-		],
-		"available": true,
-		"productType": "Apparel & Accessories",
-		"tags": [
-			"Apparel & Accessories",
-			"Tops"
-		],
-		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
-	},
-	{
-		"id": "whitney:15328138756386",
-		"museum": "whitney",
-		"handle": "real-estate-graphic-t-shirt",
-		"url": "https://shop.whitney.org/products/real-estate-graphic-t-shirt",
-		"name": "Real Estate Graphic T-shirt",
-		"garment": "tee",
-		"price": {
-			"min": 5400,
-			"max": 5400
-		},
-		"sizes": [
+			},
 			{
 				"label": "XL",
 				"available": true
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:15338914677026",
@@ -8354,26 +8392,34 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
-		"id": "whitney:15338990272802",
+		"id": "whitney:15457402880290",
 		"museum": "whitney",
-		"handle": "cathedral-2-graphic-t-shirt",
-		"url": "https://shop.whitney.org/products/cathedral-2-graphic-t-shirt",
-		"name": "Cathedral #2 Graphic T-shirt",
-		"garment": "tee",
+		"handle": "laughing-cat-sweater",
+		"url": "https://shop.whitney.org/products/laughing-cat-sweater",
+		"name": "Laughing Cat Sweater",
+		"garment": "sweater",
 		"price": {
-			"min": 5800,
-			"max": 5800
+			"min": 11800,
+			"max": 11800
 		},
 		"sizes": [
+			{
+				"label": "XXS",
+				"available": false
+			},
+			{
+				"label": "XS",
+				"available": false
+			},
 			{
 				"label": "M",
 				"available": true
@@ -8388,43 +8434,93 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
-		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"firstSeen": "2026-11-30T22:28:37.907Z",
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
-		"id": "whitney:15388232843554",
+		"id": "whitney:15457473724706",
 		"museum": "whitney",
-		"handle": "cathedral-2-quarter-zip-sherpa-pullover",
-		"url": "https://shop.whitney.org/products/cathedral-2-quarter-zip-sherpa-pullover",
-		"name": "Cathedral #2 Quarter-Zip Sherpa Pullover",
-		"garment": "sweatshirt",
+		"handle": "real-estate-graphic-t-shirt",
+		"url": "https://shop.whitney.org/products/real-estate-graphic-t-shirt",
+		"name": "Real Estate Graphic T-shirt",
+		"garment": "tee",
 		"price": {
-			"min": 11800,
-			"max": 11800
+			"min": 5400,
+			"max": 5400
 		},
 		"sizes": [
 			{
-				"label": "S/M",
-				"available": false
+				"label": "S",
+				"available": true
 			},
 			{
-				"label": "L/XL",
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
 				"available": true
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-16T19:33:25.460Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
+	},
+	{
+		"id": "whitney:15467241767202",
+		"museum": "whitney",
+		"handle": "cathedral-2-graphic-t-shirt",
+		"url": "https://shop.whitney.org/products/cathedral-2-graphic-t-shirt",
+		"name": "Cathedral #2 Grey Graphic T-shirt",
+		"garment": "tee",
+		"price": {
+			"min": 5800,
+			"max": 5800
+		},
+		"sizes": [
+			{
+				"label": "XXS",
+				"available": false
+			},
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Apparel",
+		"tags": [
+			"Apparel & Accessories",
+			"Tops"
+		],
+		"firstSeen": "2026-10-25T23:17:32.710Z",
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8383098126626",
@@ -8444,13 +8540,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8383098159394",
@@ -8470,7 +8566,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"For Art Enthusiasts",
@@ -8478,7 +8574,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8383098224930",
@@ -8498,7 +8594,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"For Art Enthusiasts",
@@ -8507,7 +8603,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8383098290466",
@@ -8527,13 +8623,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8383099306274",
@@ -8553,13 +8649,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8383100584226",
@@ -8579,14 +8675,14 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"New",
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8383104123170",
@@ -8626,14 +8722,14 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Artists Among Us",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8544157729058",
@@ -8673,7 +8769,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Artists Among Us",
@@ -8682,7 +8778,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8819473776930",
@@ -8722,7 +8818,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Apparel",
 		"tags": [
 			"$50 and Under",
 			"Apparel & Accessories",
@@ -8732,7 +8828,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8851795640610",
@@ -8752,13 +8848,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8890665369890",
@@ -8778,7 +8874,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -8786,7 +8882,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8894015144226",
@@ -8826,21 +8922,21 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Artists Among Us",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8921913819426",
 		"museum": "whitney",
 		"handle": "edward-hopper-queensborough-bridge-silk-scarf",
 		"url": "https://shop.whitney.org/products/edward-hopper-queensborough-bridge-silk-scarf",
-		"name": "Edward Hopper Queensborough Bridge Silk Scarf",
+		"name": "Queensborough Bridge Silk Scarf",
 		"garment": "scarf",
 		"price": {
 			"min": 14000,
@@ -8853,7 +8949,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -8863,7 +8959,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8937201729826",
@@ -8891,7 +8987,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-11-23T21:16:37.535Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8937205596450",
@@ -8927,7 +9023,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Gifts",
@@ -8935,7 +9031,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8937211101474",
@@ -8955,7 +9051,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Gifts",
@@ -8963,7 +9059,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8938971988258",
@@ -8995,7 +9091,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Gifts",
@@ -9004,7 +9100,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8958510858530",
@@ -9040,7 +9136,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9050,7 +9146,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8958513578274",
@@ -9086,7 +9182,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9096,7 +9192,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:8967404388642",
@@ -9136,7 +9232,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9145,7 +9241,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9193329492258",
@@ -9173,7 +9269,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"For Emerging Artists",
@@ -9181,7 +9277,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9215968936226",
@@ -9201,7 +9297,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9209,7 +9305,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9417109274914",
@@ -9249,7 +9345,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9258,7 +9354,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9417118974242",
@@ -9298,7 +9394,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9307,7 +9403,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9419578343714",
@@ -9339,7 +9435,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Apparel",
 		"tags": [
 			"$50 and Under",
 			"Apparel & Accessories",
@@ -9347,7 +9443,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9480857387298",
@@ -9383,7 +9479,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9391,7 +9487,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9494766059810",
@@ -9423,7 +9519,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9431,7 +9527,7 @@
 			"For Emerging Artists"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9497275760930",
@@ -9471,7 +9567,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9480,7 +9576,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9545101508898",
@@ -9516,7 +9612,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9524,7 +9620,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9545201254690",
@@ -9564,7 +9660,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9572,14 +9668,14 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9602193654050",
 		"museum": "whitney",
 		"handle": "basquiat-new-york-new-wave-cap",
 		"url": "https://shop.whitney.org/products/basquiat-new-york-new-wave-cap",
-		"name": "Basquiat \"New York/New Wave\" Cap",
+		"name": "Basquiat \"New York/New Wave\" Hat",
 		"garment": "hat",
 		"price": {
 			"min": 5500,
@@ -9592,7 +9688,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9600,7 +9696,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9701223203106",
@@ -9640,13 +9736,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9726177870114",
@@ -9670,7 +9766,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Gifts",
@@ -9678,7 +9774,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9831663894818",
@@ -9718,13 +9814,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9858276720930",
@@ -9760,7 +9856,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -9768,14 +9864,14 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9859596058914",
 		"museum": "whitney",
 		"handle": "robert-indiana-love-patch-dad-cap",
 		"url": "https://shop.whitney.org/products/robert-indiana-love-patch-dad-cap",
-		"name": "Robert Indiana \"Love\" Patch Dad Cap",
+		"name": "\"Love\" Hat",
 		"garment": "hat",
 		"price": {
 			"min": 5500,
@@ -9788,13 +9884,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9868835848482",
@@ -9810,7 +9906,7 @@
 		"sizes": [
 			{
 				"label": "Kids 2",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "Kids 4",
@@ -9818,7 +9914,7 @@
 			},
 			{
 				"label": "Kids 6",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "Kids 8",
@@ -9834,20 +9930,20 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"For Emerging Artists"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9868839780642",
 		"museum": "whitney",
 		"handle": "calder-spider-icon-dad-cap",
 		"url": "https://shop.whitney.org/products/calder-spider-icon-dad-cap",
-		"name": "Calder \"Spider Icon\" Dad Cap",
+		"name": "\"Spider Icon\" Hat",
 		"garment": "hat",
 		"price": {
 			"min": 4800,
@@ -9860,13 +9956,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9868843286818",
@@ -9915,7 +10011,7 @@
 		"museum": "whitney",
 		"handle": "calder-eye-icon-dad-cap",
 		"url": "https://shop.whitney.org/products/calder-eye-icon-dad-cap",
-		"name": "Calder \"Eye Icon\" Dad Cap",
+		"name": "\"Eye Icon\" Hat",
 		"garment": "hat",
 		"price": {
 			"min": 4800,
@@ -9928,13 +10024,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9868853903650",
@@ -9970,13 +10066,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9887499747618",
@@ -10012,7 +10108,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Gifts",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Gifts",
@@ -10020,7 +10116,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9887507480866",
@@ -10060,13 +10156,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9887513215266",
@@ -10102,13 +10198,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9887522193698",
@@ -10148,7 +10244,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Art & Artists",
@@ -10157,7 +10253,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9887527534882",
@@ -10197,13 +10293,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9889637269794",
@@ -10231,7 +10327,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-11-16T19:33:25.460Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9900650430754",
@@ -10251,7 +10347,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Gifts",
@@ -10259,7 +10355,7 @@
 			"Our NYC Home"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9924394615074",
@@ -10279,13 +10375,13 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9946733019426",
@@ -10317,20 +10413,20 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Apparel",
 		"tags": [
 			"Apparel & Accessories",
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9949553721634",
 		"museum": "whitney",
 		"handle": "pink-whitney-cap",
 		"url": "https://shop.whitney.org/products/pink-whitney-cap",
-		"name": "Pink Whitney Cap",
+		"name": "Pink Whitney Hat",
 		"garment": "hat",
 		"price": {
 			"min": 3500,
@@ -10343,7 +10439,7 @@
 			}
 		],
 		"available": true,
-		"productType": "Apparel & Accessories",
+		"productType": "Accessories",
 		"tags": [
 			"Apparel & Accessories",
 			"Gifts",
@@ -10351,7 +10447,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9950069391650",
@@ -10399,7 +10495,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
 		"id": "whitney:9950077387042",
