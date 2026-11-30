@@ -4357,6 +4357,2423 @@
 		"checkedAt": "2026-11-23T21:16:37.535Z"
 	},
 	{
+		"id": "met:11224",
+		"museum": "met",
+		"handle": "louis-c-tiffany-irises-oblong-silk-scarf-80007692",
+		"url": "https://store.metmuseum.org/louis-c-tiffany-irises-oblong-silk-scarf-80007692",
+		"name": "Louis C. Tiffany Irises Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 7200,
+			"max": 7200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:11239",
+		"museum": "met",
+		"handle": "louis-c-tiffany-white-magnolia-oblong-silk-scarf-80013623",
+		"url": "https://store.metmuseum.org/louis-c-tiffany-white-magnolia-oblong-silk-scarf-80013623",
+		"name": "Louis C. Tiffany White Magnolia Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 7200,
+			"max": 7200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:11257",
+		"museum": "met",
+		"handle": "monet-garden-at-argenteuil-oblong-silk-scarf-80016333",
+		"url": "https://store.metmuseum.org/monet-garden-at-argenteuil-oblong-silk-scarf-80016333",
+		"name": "Monet Garden at Argenteuil Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 7200,
+			"max": 7200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:11461",
+		"museum": "met",
+		"handle": "louis-c-tiffany-peacock-feather-wool-blend-shawl-80040661",
+		"url": "https://store.metmuseum.org/louis-c-tiffany-peacock-feather-wool-blend-shawl-80040661",
+		"name": "Louis C. Tiffany Peacock Feather Wool-Blend Shawl",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:13003",
+		"museum": "met",
+		"handle": "met-logo-adjustable-cap-metlogocap",
+		"url": "https://store.metmuseum.org/met-logo-adjustable-cap-metlogocap",
+		"name": "Met Logo Baseball Cap",
+		"garment": "hat",
+		"price": {
+			"min": 3200,
+			"max": 3200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:16492",
+		"museum": "met",
+		"handle": "hokusai-great-wave-tee-hokusaitee",
+		"url": "https://store.metmuseum.org/hokusai-great-wave-tee-hokusaitee",
+		"name": "Hokusai Great Wave Tee",
+		"garment": "tee",
+		"price": {
+			"min": 3500,
+			"max": 3500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:165115",
+		"museum": "met",
+		"handle": "persian-garden-oversize-square-wool-scarf-80054186",
+		"url": "https://store.metmuseum.org/persian-garden-oversize-square-wool-scarf-80054186",
+		"name": "Persian Garden Oversize Square Wool Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 12500,
+			"max": 12500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:165133",
+		"museum": "met",
+		"handle": "louis-c-tiffany-gladioli-wool-blend-shawl-80054192",
+		"url": "https://store.metmuseum.org/louis-c-tiffany-gladioli-wool-blend-shawl-80054192",
+		"name": "Louis C. Tiffany Gladioli Wool-Blend Shawl",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:165355",
+		"museum": "met",
+		"handle": "celestial-beaded-scarf-80054250",
+		"url": "https://store.metmuseum.org/celestial-beaded-scarf-80054250",
+		"name": "Celestial Beaded Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 17500,
+			"max": 17500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:184960",
+		"museum": "met",
+		"handle": "byzantine-tesserae-oblong-silk-scarf-80054878",
+		"url": "https://store.metmuseum.org/byzantine-tesserae-oblong-silk-scarf-80054878",
+		"name": "Byzantine Tesserae Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:185527",
+		"museum": "met",
+		"handle": "gee-s-bend-pettway-quilt-design-oblong-silk-scarf-80055042",
+		"url": "https://store.metmuseum.org/gee-s-bend-pettway-quilt-design-oblong-silk-scarf-80055042",
+		"name": "Gee's Bend Pettway Quilt Design Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 9800,
+			"max": 9800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:186496",
+		"museum": "met",
+		"handle": "hokusai-views-of-mount-fuji-hoodie-hokusaiadulthoodie",
+		"url": "https://store.metmuseum.org/hokusai-views-of-mount-fuji-hoodie-hokusaiadulthoodie",
+		"name": "Hokusai Views of Mount Fuji Hoodie",
+		"garment": "hoodie",
+		"price": {
+			"min": 7500,
+			"max": 7500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:187629",
+		"museum": "met",
+		"handle": "met-logo-tee-metlogounisextee",
+		"url": "https://store.metmuseum.org/met-logo-tee-metlogounisextee",
+		"name": "Met Logo Tee",
+		"garment": "tee",
+		"price": {
+			"min": 3700,
+			"max": 3700
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:187635",
+		"museum": "met",
+		"handle": "unicorn-in-a-garden-tee-unicornadulttee",
+		"url": "https://store.metmuseum.org/unicorn-in-a-garden-tee-unicornadulttee",
+		"name": "Unicorn in a Garden Tee",
+		"garment": "tee",
+		"price": {
+			"min": 3500,
+			"max": 3500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:187638",
+		"museum": "met",
+		"handle": "van-gogh-wheat-field-with-cypresses-unisex-tee-vangoghadulttee",
+		"url": "https://store.metmuseum.org/van-gogh-wheat-field-with-cypresses-unisex-tee-vangoghadulttee",
+		"name": "Van Gogh Wheat Field With Cypresses Unisex Tee",
+		"garment": "tee",
+		"price": {
+			"min": 3500,
+			"max": 3500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:188769",
+		"museum": "met",
+		"handle": "monet-bridge-and-water-lilies-shawl-80055952",
+		"url": "https://store.metmuseum.org/monet-bridge-and-water-lilies-shawl-80055952",
+		"name": "Monet Bridge and Water Lilies Shawl",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:189602",
+		"museum": "met",
+		"handle": "van-gogh-irises-oblong-silk-scarf-80056184",
+		"url": "https://store.metmuseum.org/van-gogh-irises-oblong-silk-scarf-80056184",
+		"name": "Van Gogh Irises Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 7200,
+			"max": 7200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:189608",
+		"museum": "met",
+		"handle": "monet-sunflowers-oblong-silk-scarf-80056186",
+		"url": "https://store.metmuseum.org/monet-sunflowers-oblong-silk-scarf-80056186",
+		"name": "Monet Sunflowers Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 7200,
+			"max": 7200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:190085",
+		"museum": "met",
+		"handle": "persian-pictorial-textile-oversize-oblong-scarf-80056321",
+		"url": "https://store.metmuseum.org/persian-pictorial-textile-oversize-oblong-scarf-80056321",
+		"name": "Persian Pictorial Textile Oversize Oblong Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 12500,
+			"max": 12500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:190703",
+		"museum": "met",
+		"handle": "met-logo-crew-neck-sweatshirt-metlogoadultsweatshirt",
+		"url": "https://store.metmuseum.org/met-logo-crew-neck-sweatshirt-metlogoadultsweatshirt",
+		"name": "Met Logo Crew Neck Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 7500,
+			"max": 7500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:190706",
+		"museum": "met",
+		"handle": "monet-impressions-zip-up-hoodie-monetadulthoodie",
+		"url": "https://store.metmuseum.org/monet-impressions-zip-up-hoodie-monetadulthoodie",
+		"name": "Monet Impressions Zip-Up Hoodie",
+		"garment": "hoodie",
+		"price": {
+			"min": 7500,
+			"max": 7500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:192238",
+		"museum": "met",
+		"handle": "van-gogh-roses-oblong-silk-scarf-80056968",
+		"url": "https://store.metmuseum.org/van-gogh-roses-oblong-silk-scarf-80056968",
+		"name": "Van Gogh Roses Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 7200,
+			"max": 7200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:192247",
+		"museum": "met",
+		"handle": "the-met-cloisters-garden-square-silk-scarf-80056971",
+		"url": "https://store.metmuseum.org/the-met-cloisters-garden-square-silk-scarf-80056971",
+		"name": "The Met Cloisters Garden Square Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 9800,
+			"max": 9800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:192877",
+		"museum": "met",
+		"handle": "qing-embroidered-butterflies-oblong-scarf-80057169",
+		"url": "https://store.metmuseum.org/qing-embroidered-butterflies-oblong-scarf-80057169",
+		"name": "Qing Embroidered Butterflies Oblong Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 11500,
+			"max": 11500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:194050",
+		"museum": "met",
+		"handle": "van-gogh-irises-unisex-tee-irisesadulttee",
+		"url": "https://store.metmuseum.org/van-gogh-irises-unisex-tee-irisesadulttee",
+		"name": "Van Gogh Irises Unisex Tee",
+		"garment": "tee",
+		"price": {
+			"min": 3500,
+			"max": 3500
+		},
+		"sizes": [
+			{
+				"label": "L",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:194329",
+		"museum": "met",
+		"handle": "egyptian-swirled-glass-unisex-oblong-jacquard-scarf-80057601",
+		"url": "https://store.metmuseum.org/egyptian-swirled-glass-unisex-oblong-jacquard-scarf-80057601",
+		"name": "Egyptian Swirled Glass Unisex Oblong Jacquard Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 9800,
+			"max": 9800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:194353",
+		"museum": "met",
+		"handle": "bearden-the-block-oblong-silk-scarf-80057609",
+		"url": "https://store.metmuseum.org/bearden-the-block-oblong-silk-scarf-80057609",
+		"name": "Bearden The Block Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 9800,
+			"max": 9800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:19534",
+		"museum": "met",
+		"handle": "met-campus-championr-sweatshirt-metcampussweatshirt",
+		"url": "https://store.metmuseum.org/met-campus-championr-sweatshirt-metcampussweatshirt",
+		"name": "Met Campus Champion® Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 7500,
+			"max": 7500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:195718",
+		"museum": "met",
+		"handle": "british-flowering-vines-embroidered-oblong-scarf-80058052",
+		"url": "https://store.metmuseum.org/british-flowering-vines-embroidered-oblong-scarf-80058052",
+		"name": "British Flowering Vines Embroidered Oblong Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 15000,
+			"max": 15000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:196152",
+		"museum": "met",
+		"handle": "met-florals-embroidered-50th-anniversary-shawl-80058199",
+		"url": "https://store.metmuseum.org/met-florals-embroidered-50th-anniversary-shawl-80058199",
+		"name": "Met Florals Embroidered 50th Anniversary Shawl",
+		"garment": "scarf",
+		"price": {
+			"min": 18500,
+			"max": 18500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:196650",
+		"museum": "met",
+		"handle": "hokusai-great-wave-men-s-socks-80058352",
+		"url": "https://store.metmuseum.org/hokusai-great-wave-men-s-socks-80058352",
+		"name": "Hokusai Great Wave Men's Socks",
+		"garment": "socks",
+		"price": {
+			"min": 1800,
+			"max": 1800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:196653",
+		"museum": "met",
+		"handle": "william-morris-strawberry-thief-women-s-socks-80058353",
+		"url": "https://store.metmuseum.org/william-morris-strawberry-thief-women-s-socks-80058353",
+		"name": "William Morris Strawberry Thief Women's Socks",
+		"garment": "socks",
+		"price": {
+			"min": 1800,
+			"max": 1800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:196662",
+		"museum": "met",
+		"handle": "van-gogh-irises-women-s-socks-80058356",
+		"url": "https://store.metmuseum.org/van-gogh-irises-women-s-socks-80058356",
+		"name": "Van Gogh Irises Women's Socks",
+		"garment": "socks",
+		"price": {
+			"min": 1800,
+			"max": 1800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:197688",
+		"museum": "met",
+		"handle": "chinese-phoenixes-and-peonies-oblong-velvet-burnout-scarf-peonyscarf",
+		"url": "https://store.metmuseum.org/chinese-phoenixes-and-peonies-oblong-velvet-burnout-scarf-peonyscarf",
+		"name": "Chinese Phoenixes and Peonies Oblong Velvet Burnout Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 12500,
+			"max": 12500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:197796",
+		"museum": "met",
+		"handle": "durer-apocalypse-unisex-oblong-scarf-80058720",
+		"url": "https://store.metmuseum.org/durer-apocalypse-unisex-oblong-scarf-80058720",
+		"name": "Dürer Apocalypse Unisex Oblong Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 11500,
+			"max": 11500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:198012",
+		"museum": "met",
+		"handle": "studies-of-magnolias-oblong-silk-scarf-80058790",
+		"url": "https://store.metmuseum.org/studies-of-magnolias-oblong-silk-scarf-80058790",
+		"name": "Studies of Magnolias Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 9500,
+			"max": 9500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:198021",
+		"museum": "met",
+		"handle": "american-vines-embroidered-shawl-80058793",
+		"url": "https://store.metmuseum.org/american-vines-embroidered-shawl-80058793",
+		"name": "American Vines Embroidered Shawl",
+		"garment": "scarf",
+		"price": {
+			"min": 15000,
+			"max": 15000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:198024",
+		"museum": "met",
+		"handle": "monet-blooms-double-sided-square-silk-scarf-80058794",
+		"url": "https://store.metmuseum.org/monet-blooms-double-sided-square-silk-scarf-80058794",
+		"name": "Monet Blooms Double-Sided Square Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 11500,
+			"max": 11500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:198183",
+		"museum": "met",
+		"handle": "unicorn-in-a-garden-socks-unicornsocks",
+		"url": "https://store.metmuseum.org/unicorn-in-a-garden-socks-unicornsocks",
+		"name": "Unicorn in a Garden Socks",
+		"garment": "socks",
+		"price": {
+			"min": 1800,
+			"max": 1800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:199933",
+		"museum": "met",
+		"handle": "william-morris-blackthorn-silk-necktie-80059348",
+		"url": "https://store.metmuseum.org/william-morris-blackthorn-silk-necktie-80059348",
+		"name": "William Morris Blackthorn Silk Necktie",
+		"garment": "tie",
+		"price": {
+			"min": 6500,
+			"max": 6500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:202315",
+		"museum": "met",
+		"handle": "four-seasons-paisley-square-wool-scarf-80059683",
+		"url": "https://store.metmuseum.org/four-seasons-paisley-square-wool-scarf-80059683",
+		"name": "Four Seasons Paisley Square Wool Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 12500,
+			"max": 12500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:202318",
+		"museum": "met",
+		"handle": "concourse-of-the-birds-oblong-scarf-80059684",
+		"url": "https://store.metmuseum.org/concourse-of-the-birds-oblong-scarf-80059684",
+		"name": "Concourse of the Birds Oblong Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:202354",
+		"museum": "met",
+		"handle": "momoyama-cranes-and-flowers-oversize-silk-shawl-80059696",
+		"url": "https://store.metmuseum.org/momoyama-cranes-and-flowers-oversize-silk-shawl-80059696",
+		"name": "Momoyama Cranes and Flowers Oversize Silk Shawl",
+		"garment": "scarf",
+		"price": {
+			"min": 15000,
+			"max": 15000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:202561",
+		"museum": "met",
+		"handle": "museum-favorites-men-s-sock-gift-set-80059766",
+		"url": "https://store.metmuseum.org/museum-favorites-men-s-sock-gift-set-80059766",
+		"name": "Museum Favorites Men's Gift-Boxed Sock Set",
+		"garment": "socks",
+		"price": {
+			"min": 5000,
+			"max": 5000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:202591",
+		"museum": "met",
+		"handle": "edo-blossoms-and-butterflies-embroidered-shawl-80059776",
+		"url": "https://store.metmuseum.org/edo-blossoms-and-butterflies-embroidered-shawl-80059776",
+		"name": "Edo Blossoms and Butterflies Embroidered Shawl",
+		"garment": "scarf",
+		"price": {
+			"min": 15000,
+			"max": 15000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:202762",
+		"museum": "met",
+		"handle": "william-morris-compton-oblong-silk-scarf-80059069",
+		"url": "https://store.metmuseum.org/william-morris-compton-oblong-silk-scarf-80059069",
+		"name": "William Morris Compton Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 7200,
+			"max": 7200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:202861",
+		"museum": "met",
+		"handle": "unicorn-in-a-garden-silk-necktie-unicornnecktie",
+		"url": "https://store.metmuseum.org/unicorn-in-a-garden-silk-necktie-unicornnecktie",
+		"name": "Unicorn in a Garden Silk Necktie",
+		"garment": "tie",
+		"price": {
+			"min": 6500,
+			"max": 6500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:202930",
+		"museum": "met",
+		"handle": "victorian-foliate-jacquard-shawl-80059838",
+		"url": "https://store.metmuseum.org/victorian-foliate-jacquard-shawl-80059838",
+		"name": "Victorian Foliate Jacquard Shawl",
+		"garment": "scarf",
+		"price": {
+			"min": 17500,
+			"max": 17500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:203909",
+		"museum": "met",
+		"handle": "championr-appliqued-met-logo-unisex-crew-neck-sweatshirt-logoadultsweatshirt",
+		"url": "https://store.metmuseum.org/championr-appliqued-met-logo-unisex-crew-neck-sweatshirt-logoadultsweatshirt",
+		"name": "Met Logo Appliquéd Unisex Champion® Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 8500,
+			"max": 8500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:203912",
+		"museum": "met",
+		"handle": "renaissance-m-unisex-tee-renaissancemlogotee",
+		"url": "https://store.metmuseum.org/renaissance-m-unisex-tee-renaissancemlogotee",
+		"name": "Renaissance \"M\" Unisex Tee",
+		"garment": "tee",
+		"price": {
+			"min": 4200,
+			"max": 4200
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:204137",
+		"museum": "met",
+		"handle": "mondrian-composition-socks-mondriancompositionsocks",
+		"url": "https://store.metmuseum.org/mondrian-composition-socks-mondriancompositionsocks",
+		"name": "Mondrian Composition Socks",
+		"garment": "socks",
+		"price": {
+			"min": 1800,
+			"max": 1800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:204584",
+		"museum": "met",
+		"handle": "renaissance-m-unisex-hoodie-renaissanceunisexhoodie",
+		"url": "https://store.metmuseum.org/renaissance-m-unisex-hoodie-renaissanceunisexhoodie",
+		"name": "Renaissance \"M\" Unisex Hoodie",
+		"garment": "hoodie",
+		"price": {
+			"min": 7500,
+			"max": 7500
+		},
+		"sizes": [
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:204587",
+		"museum": "met",
+		"handle": "renaissance-m-embroidered-unisex-hoodie-renaissanceembroideredhoodie",
+		"url": "https://store.metmuseum.org/renaissance-m-embroidered-unisex-hoodie-renaissanceembroideredhoodie",
+		"name": "Renaissance \"M\" Embroidered Unisex Hoodie",
+		"garment": "hoodie",
+		"price": {
+			"min": 7500,
+			"max": 7500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:204856",
+		"museum": "met",
+		"handle": "rodin-the-thinker-unisex-tee-rodinunisextee",
+		"url": "https://store.metmuseum.org/rodin-the-thinker-unisex-tee-rodinunisextee",
+		"name": "Rodin The Thinker Unisex Tee",
+		"garment": "tee",
+		"price": {
+			"min": 4500,
+			"max": 4500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:205171",
+		"museum": "met",
+		"handle": "canova-head-of-medusa-unisex-tee-medusaunisextee",
+		"url": "https://store.metmuseum.org/canova-head-of-medusa-unisex-tee-medusaunisextee",
+		"name": "Canova Head of Medusa Unisex Tee",
+		"garment": "tee",
+		"price": {
+			"min": 4500,
+			"max": 4500
+		},
+		"sizes": [
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:205348",
+		"museum": "met",
+		"handle": "the-met-cloisters-garden-embroidered-oblong-linen-scarf-80060247",
+		"url": "https://store.metmuseum.org/the-met-cloisters-garden-embroidered-oblong-linen-scarf-80060247",
+		"name": "The Met Cloisters Garden Embroidered Oblong Linen Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 11500,
+			"max": 11500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:205351",
+		"museum": "met",
+		"handle": "kuba-pattern-merino-wool-oblong-scarf-80060248",
+		"url": "https://store.metmuseum.org/kuba-pattern-merino-wool-oblong-scarf-80060248",
+		"name": "Kuba Pattern Merino Wool Oblong Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:205780",
+		"museum": "met",
+		"handle": "louis-c-tiffany-garden-landscape-oblong-silk-scarf-80060313",
+		"url": "https://store.metmuseum.org/louis-c-tiffany-garden-landscape-oblong-silk-scarf-80060313",
+		"name": "Louis C. Tiffany Garden Landscape Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 9800,
+			"max": 9800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:206089",
+		"museum": "met",
+		"handle": "mexican-medallion-embroidered-oblong-scarf-80060396",
+		"url": "https://store.metmuseum.org/mexican-medallion-embroidered-oblong-scarf-80060396",
+		"name": "Mexican Medallion Embroidered Oblong Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 12500,
+			"max": 12500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:206904",
+		"museum": "met",
+		"handle": "van-gogh-irises-womens-lambswool-sweater-vgiriseswomenssweater",
+		"url": "https://store.metmuseum.org/van-gogh-irises-womens-lambswool-sweater-vgiriseswomenssweater",
+		"name": "Van Gogh Irises Women's Lambswool Sweater",
+		"garment": "sweater",
+		"price": {
+			"min": 12500,
+			"max": 12500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:206907",
+		"museum": "met",
+		"handle": "peeters-bouquet-of-flowers-womens-lambswool-sweater-gardenwomenssweater",
+		"url": "https://store.metmuseum.org/peeters-bouquet-of-flowers-womens-lambswool-sweater-gardenwomenssweater",
+		"name": "Peeters Bouquet of Flowers Women's Lambswool Sweater",
+		"garment": "sweater",
+		"price": {
+			"min": 12500,
+			"max": 12500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:207756",
+		"museum": "met",
+		"handle": "mughal-pictorial-scarf-80060791",
+		"url": "https://store.metmuseum.org/mughal-pictorial-scarf-80060791",
+		"name": "Mughal Pictorial Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 15000,
+			"max": 15000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:207771",
+		"museum": "met",
+		"handle": "european-paisley-embroidered-cotton-scarf-80060796",
+		"url": "https://store.metmuseum.org/european-paisley-embroidered-cotton-scarf-80060796",
+		"name": "European Paisley Embroidered Cotton Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 15000,
+			"max": 15000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:207804",
+		"museum": "met",
+		"handle": "iberian-vines-embroidered-scarf-80060807",
+		"url": "https://store.metmuseum.org/iberian-vines-embroidered-scarf-80060807",
+		"name": "Iberian Vines Embroidered Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 18500,
+			"max": 18500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:207807",
+		"museum": "met",
+		"handle": "neferhotep-wool-scarf-80060808",
+		"url": "https://store.metmuseum.org/neferhotep-wool-scarf-80060808",
+		"name": "Neferhotep Wool Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 12500,
+			"max": 12500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:208047",
+		"museum": "met",
+		"handle": "tiepolo-allegory-of-the-planets-and-continents-merino-wool-scarf-80060886",
+		"url": "https://store.metmuseum.org/tiepolo-allegory-of-the-planets-and-continents-merino-wool-scarf-80060886",
+		"name": "Tiepolo Allegory of the Planets and Continents Merino Wool Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:208050",
+		"museum": "met",
+		"handle": "peeters-bouquet-of-flowers-merino-wool-scarf-80060887",
+		"url": "https://store.metmuseum.org/peeters-bouquet-of-flowers-merino-wool-scarf-80060887",
+		"name": "Peeters Bouquet of Flowers Merino Wool Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:208053",
+		"museum": "met",
+		"handle": "van-gogh-irises-merino-wool-scarf-80060888",
+		"url": "https://store.metmuseum.org/van-gogh-irises-merino-wool-scarf-80060888",
+		"name": "Van Gogh Irises Merino Wool Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:208062",
+		"museum": "met",
+		"handle": "william-morris-marigold-motifs-necktie-and-pocket-square-gift-set-black-80060891",
+		"url": "https://store.metmuseum.org/william-morris-marigold-motifs-necktie-and-pocket-square-gift-set-black-80060891",
+		"name": "William Morris Marigold Motifs Printed Silk Necktie and Pocket Square Gift Set",
+		"garment": "tie",
+		"price": {
+			"min": 7950,
+			"max": 7950
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:208065",
+		"museum": "met",
+		"handle": "william-morris-marigold-motifs-necktie-and-pocket-square-gift-set-blue-80060892",
+		"url": "https://store.metmuseum.org/william-morris-marigold-motifs-necktie-and-pocket-square-gift-set-blue-80060892",
+		"name": "William Morris Marigold Motifs Silk Jacquard Necktie and Pocket Square Gift Set",
+		"garment": "tie",
+		"price": {
+			"min": 7950,
+			"max": 7950
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:208497",
+		"museum": "met",
+		"handle": "renaissance-m-baseball-cap-80061033",
+		"url": "https://store.metmuseum.org/renaissance-m-baseball-cap-80061033",
+		"name": "Renaissance \"M\" Baseball Cap",
+		"garment": "hat",
+		"price": {
+			"min": 3200,
+			"max": 3200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:208500",
+		"museum": "met",
+		"handle": "nyc-skyline-baseball-cap-80061034",
+		"url": "https://store.metmuseum.org/nyc-skyline-baseball-cap-80061034",
+		"name": "NYC Skyline Baseball Cap",
+		"garment": "hat",
+		"price": {
+			"min": 3200,
+			"max": 3200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:208656",
+		"museum": "met",
+		"handle": "sargent-madame-x-socks-sargentsocks",
+		"url": "https://store.metmuseum.org/sargent-madame-x-socks-sargentsocks",
+		"name": "Sargent Madame X Socks",
+		"garment": "socks",
+		"price": {
+			"min": 1800,
+			"max": 1800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:209100",
+		"museum": "met",
+		"handle": "muted-florals-beaded-scarf-80061226",
+		"url": "https://store.metmuseum.org/muted-florals-beaded-scarf-80061226",
+		"name": "Muted Florals Beaded Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 17500,
+			"max": 17500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:209103",
+		"museum": "met",
+		"handle": "hungarian-folk-florals-oversize-cotton-scarf-80061227",
+		"url": "https://store.metmuseum.org/hungarian-folk-florals-oversize-cotton-scarf-80061227",
+		"name": "Hungarian Folk Florals Oversize Cotton Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 7200,
+			"max": 7200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:209106",
+		"museum": "met",
+		"handle": "asian-flora-and-fauna-oversize-cotton-scarf-80061228",
+		"url": "https://store.metmuseum.org/asian-flora-and-fauna-oversize-cotton-scarf-80061228",
+		"name": "Asian Flora and Fauna Oversize Cotton Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 11500,
+			"max": 11500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:209127",
+		"museum": "met",
+		"handle": "gujarat-diamond-pattern-merino-wool-scarf-80061235",
+		"url": "https://store.metmuseum.org/gujarat-diamond-pattern-merino-wool-scarf-80061235",
+		"name": "Gujarat Diamond-Pattern Merino Wool Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:209157",
+		"museum": "met",
+		"handle": "egyptian-cat-oversize-unisex-tee-egyptcatunisextee",
+		"url": "https://store.metmuseum.org/egyptian-cat-oversize-unisex-tee-egyptcatunisextee",
+		"name": "Egyptian Cat Oversize Unisex Tee",
+		"garment": "tee",
+		"price": {
+			"min": 4500,
+			"max": 4500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:209163",
+		"museum": "met",
+		"handle": "anubis-tee-anubisunisextee",
+		"url": "https://store.metmuseum.org/anubis-tee-anubisunisextee",
+		"name": "Anubis Tee",
+		"garment": "tee",
+		"price": {
+			"min": 4200,
+			"max": 4200
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:209166",
+		"museum": "met",
+		"handle": "tiepolo-allegory-of-the-planets-continents-womens-lambswool-sweater-allegorysweater",
+		"url": "https://store.metmuseum.org/tiepolo-allegory-of-the-planets-continents-womens-lambswool-sweater-allegorysweater",
+		"name": "Tiepolo Allegory of the Planets and Continents Women's Lambswool Sweater",
+		"garment": "sweater",
+		"price": {
+			"min": 12500,
+			"max": 12500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:209361",
+		"museum": "met",
+		"handle": "raphael-quatrefoil-pattern-scarf-80061302",
+		"url": "https://store.metmuseum.org/raphael-quatrefoil-pattern-scarf-80061302",
+		"name": "Raphael Quatrefoil-Pattern Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 12500,
+			"max": 12500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210134",
+		"museum": "met",
+		"handle": "ancient-peruvian-figures-merino-wool-scarf-80061551",
+		"url": "https://store.metmuseum.org/ancient-peruvian-figures-merino-wool-scarf-80061551",
+		"name": "Ancient Peruvian Figures Merino Wool Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210137",
+		"museum": "met",
+		"handle": "african-geometric-motifs-merino-wool-scarf-80061552",
+		"url": "https://store.metmuseum.org/african-geometric-motifs-merino-wool-scarf-80061552",
+		"name": "African Geometric Motifs Merino Wool Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210191",
+		"museum": "met",
+		"handle": "louis-c-tiffany-peonies-oblong-silk-scarf-80061570",
+		"url": "https://store.metmuseum.org/louis-c-tiffany-peonies-oblong-silk-scarf-80061570",
+		"name": "Louis C. Tiffany Peonies Oblong Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 8900,
+			"max": 8900
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210197",
+		"museum": "met",
+		"handle": "van-der-helst-the-musician-silk-scarf-80061572",
+		"url": "https://store.metmuseum.org/van-der-helst-the-musician-silk-scarf-80061572",
+		"name": "Van der Helst The Musician Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 11500,
+			"max": 11500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210251",
+		"museum": "met",
+		"handle": "pollock-number-28-1950-oversize-scarf-80061588",
+		"url": "https://store.metmuseum.org/pollock-number-28-1950-oversize-scarf-80061588",
+		"name": "Pollock Number 28, 1950 Oversize Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 16500,
+			"max": 16500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210254",
+		"museum": "met",
+		"handle": "krasner-still-life-on-a-table-oversize-scarf-80061589",
+		"url": "https://store.metmuseum.org/krasner-still-life-on-a-table-oversize-scarf-80061589",
+		"name": "Krasner Still Life on a Table Oversize Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 16500,
+			"max": 16500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210272",
+		"museum": "met",
+		"handle": "unicorn-in-a-garden-oversize-scarf-80061596",
+		"url": "https://store.metmuseum.org/unicorn-in-a-garden-oversize-scarf-80061596",
+		"name": "Unicorn in a Garden Oversize Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 11500,
+			"max": 11500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210413",
+		"museum": "met",
+		"handle": "lyon-paisley-oversize-silk-scarf-80061642",
+		"url": "https://store.metmuseum.org/lyon-paisley-oversize-silk-scarf-80061642",
+		"name": "Lyon Paisley Oversize Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 18500,
+			"max": 18500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210485",
+		"museum": "met",
+		"handle": "chinese-peacock-velvet-burnout-scarf-80061666",
+		"url": "https://store.metmuseum.org/chinese-peacock-velvet-burnout-scarf-80061666",
+		"name": "Chinese Peacock Velvet Burnout Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 15000,
+			"max": 15000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210623",
+		"museum": "met",
+		"handle": "van-gogh-wheat-field-with-cypresses-merino-wool-scarf-80061713",
+		"url": "https://store.metmuseum.org/van-gogh-wheat-field-with-cypresses-merino-wool-scarf-80061713",
+		"name": "Van Gogh Wheat Field with Cypresses Merino Wool Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 13500,
+			"max": 13500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210671",
+		"museum": "met",
+		"handle": "tory-burch-reclining-nude-silk-scarf-80061730",
+		"url": "https://store.metmuseum.org/tory-burch-reclining-nude-silk-scarf-80061730",
+		"name": "Tory Burch Reclining Nude Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 18200,
+			"max": 18200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:210977",
+		"museum": "met",
+		"handle": "michael-kors-ombre-nudes-tee-mkombretee",
+		"url": "https://store.metmuseum.org/michael-kors-ombre-nudes-tee-mkombretee",
+		"name": "Michael Kors Ombré Nudes Tee",
+		"garment": "tee",
+		"price": {
+			"min": 6950,
+			"max": 6950
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:211277",
+		"museum": "met",
+		"handle": "piano-socks-pianoadultsocks",
+		"url": "https://store.metmuseum.org/piano-socks-pianoadultsocks",
+		"name": "Piano Socks",
+		"garment": "socks",
+		"price": {
+			"min": 1800,
+			"max": 1800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:211280",
+		"museum": "met",
+		"handle": "violin-socks-violinadultsocks",
+		"url": "https://store.metmuseum.org/violin-socks-violinadultsocks",
+		"name": "Violin Socks",
+		"garment": "socks",
+		"price": {
+			"min": 1800,
+			"max": 1800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:211283",
+		"museum": "met",
+		"handle": "saxophone-socks-saxophoneadultsocks",
+		"url": "https://store.metmuseum.org/saxophone-socks-saxophoneadultsocks",
+		"name": "Saxophone Socks",
+		"garment": "socks",
+		"price": {
+			"min": 1800,
+			"max": 1800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:211455",
+		"museum": "met",
+		"handle": "durer-adam-and-eve-scarf-80061986",
+		"url": "https://store.metmuseum.org/durer-adam-and-eve-scarf-80061986",
+		"name": "Dürer Adam and Eve Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 9800,
+			"max": 9800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:211548",
+		"museum": "met",
+		"handle": "met-logo-beanie-80062015",
+		"url": "https://store.metmuseum.org/met-logo-beanie-80062015",
+		"name": "Met Logo Beanie",
+		"garment": "hat",
+		"price": {
+			"min": 1800,
+			"max": 1800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:212346",
+		"museum": "met",
+		"handle": "raimondi-adam-and-eve-oversize-tee-adamevetee",
+		"url": "https://store.metmuseum.org/raimondi-adam-and-eve-oversize-tee-adamevetee",
+		"name": "Raimondi Adam and Eve Oversize Tee",
+		"garment": "tee",
+		"price": {
+			"min": 4500,
+			"max": 4500
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": false
+			},
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:46575",
+		"museum": "met",
+		"handle": "van-gogh-wheat-field-with-cypresses-hoodie-vangoghadulthoodie",
+		"url": "https://store.metmuseum.org/van-gogh-wheat-field-with-cypresses-hoodie-vangoghadulthoodie",
+		"name": "Van Gogh Wheat Field with Cypresses Hoodie",
+		"garment": "hoodie",
+		"price": {
+			"min": 7500,
+			"max": 7500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
+		"id": "met:46635",
+		"museum": "met",
+		"handle": "met-campus-long-sleeve-tee-metlogolongsleeve",
+		"url": "https://store.metmuseum.org/met-campus-long-sleeve-tee-metlogolongsleeve",
+		"name": "Met Campus Long-Sleeve Tee",
+		"garment": "tee",
+		"price": {
+			"min": 3900,
+			"max": 3900
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-11-29T21:33:32.002Z",
+		"checkedAt": "2026-11-29T21:33:32.002Z"
+	},
+	{
 		"id": "whitney:10027587928354",
 		"museum": "whitney",
 		"handle": "basquiat-pez-dispenser-denim-bucket-hat",
