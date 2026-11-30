@@ -43,16 +43,27 @@ jobs:
       CRAWL: ${{ github.event_name == 'schedule' || inputs.mode == 'full' }}
     steps:
       - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
+      # Node still runs Astro, Vitest and the node *.ts scripts; Bun is only the
+      # package manager and script runner.
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-          cache: pnpm
-      - run: pnpm install --frozen-lockfile
+      # Reads the pinned version from package.json#packageManager.
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: package.json
+      # --frozen-lockfile alone passes when bun.lock is missing (it installs
+      # unlocked) and misses some kinds of drift, so check both first.
+      - name: Check bun.lock is committed and current
+        run: |
+          test -f bun.lock
+          bun install --lockfile-only
+          test -z "$(git status --porcelain)" || { git status --short; exit 1; }
+      - run: bun install --frozen-lockfile
 
       - name: Smoke
         if: inputs.mode == 'smoke'
-        run: pnpm ingest --smoke ${MUSEUM:+--museum "$MUSEUM"}
+        run: bun run ingest --smoke ${MUSEUM:+--museum "$MUSEUM"}
 
       # Build on last week's data PR while it is still open, so an unmerged week is not thrown
       # away and firstSeen dates survive. A closed or merged PR's branch is ignored.
@@ -79,7 +90,7 @@ jobs:
         # --base is main's catalog, so the report also names rows an earlier week of this data PR dropped.
         run: |
           git show HEAD:data/catalog.json > "$RUNNER_TEMP/main-catalog.json"
-          pnpm ingest $REFRESH ${MUSEUM:+--museum "$MUSEUM"} --base "$RUNNER_TEMP/main-catalog.json" --report "$RUNNER_TEMP/gone.md"
+          bun run ingest $REFRESH ${MUSEUM:+--museum "$MUSEUM"} --base "$RUNNER_TEMP/main-catalog.json" --report "$RUNNER_TEMP/gone.md"
 
       # The data PR names the rows that left the catalog, and why (ingest/run.ts --report).
       - name: Write the data PR body

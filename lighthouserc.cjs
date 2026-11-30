@@ -1,5 +1,5 @@
 // Lighthouse CI for DESIGN.md's performance budget, run by the lighthouse job in ci.yml after
-// `pnpm build`. It measures the hall and every room in the sitemap on Lighthouse's default
+// `bun run build`. It measures the hall and every room in the sitemap on Lighthouse's default
 // throttled mobile. check:dist enforces the JS, font and image budgets without a browser.
 const { readFileSync } = require('node:fs');
 
@@ -15,7 +15,7 @@ if (urls.length === 0) throw new Error('dist/sitemap.xml lists no hall or room p
 module.exports = {
 	ci: {
 		collect: {
-			startServerCommand: `pnpm preview --port ${PORT}`,
+			startServerCommand: `bun run preview --port ${PORT}`,
 			// astro preview moves to another port when this one is taken, and LHCI then only warns
 			// and measures whatever is listening here. Keep the port free when running this locally.
 			startServerReadyPattern: `localhost:${PORT}`,
