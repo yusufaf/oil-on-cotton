@@ -7,6 +7,7 @@ export type Garment = (typeof garments)[number];
 // `undefined` marks things that are not clothing.
 const KINDS: [Garment | undefined, RegExp][] = [
 	['hoodie', /\b(hoodie|hoody|hooded (sweatshirt|pullover))\b/gi],
+	['sleepwear', /\b((pajamas?|pyjamas?|pjs)( (set|shirt|top|tee|t-shirt|pants|shorts))?|pj (set|shirt|top|tee|t-shirt|pants|shorts))s?\b/gi],
 	['top', /\b(tank top|camisole|crop top)s?\b/gi],
 	['tee', /\b(t-?shirt|tee|long ?sleeve)s?\b/gi],
 	['sweater', /\b(sweater|cardigan|jumper|knit(ted)?\b[\w ]*?\b(crewneck|crew neck|pullover))s?\b/gi],
@@ -15,7 +16,7 @@ const KINDS: [Garment | undefined, RegExp][] = [
 	['dress', /\b(dress|dresses|skirt)s?\b/gi],
 	['shirt', /\b(shirt|button-?down|blouse|polo)s?\b/gi],
 	['hat', /\b(hat|cap|beanie|visor)s?\b/gi],
-	['scarf', /\b(scarf|scarves|bandana|shawl)s?\b/gi],
+	['scarf', /\b(scarf|scarves|bandana|shawl|neckerchief|kerchief)s?\b/gi],
 	['socks', /\b(sock|socks)\b/gi],
 	// Not hair ties, and not tie-dye.
 	['tie', /(?<!hair )\b(tie|necktie|bow tie)s?\b(?![- ]?dye)/gi],

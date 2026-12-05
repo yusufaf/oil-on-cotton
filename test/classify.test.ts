@@ -29,6 +29,16 @@ describe('garmentOf', () => {
 		['Merino Knit Pullover', 'sweater'],
 		['Basquiat "Pez Dispenser" Crewneck', 'sweatshirt'],
 		['Simple Rib Knit Beanie - Kelly/Stone Blue', 'hat'],
+		['Van Gogh Irises Silk Neckerchief', 'scarf'],
+		['Statue of Liberty Silk Neckerchiefs', 'scarf'],
+		['Cotton Kerchief', 'scarf'],
+		["William Morris Wild Tulip Women's Cotton Pajamas", 'sleepwear'],
+		['Steinlen Cats PJs', 'sleepwear'],
+		['Flannel Pyjamas', 'sleepwear'],
+		['Striped Pajama Shirt', 'sleepwear'],
+		['Kids Pajama Set', 'sleepwear'],
+		['Gingham PJ Set', 'sleepwear'],
+		['Cotton Pajama Shirt & Pants', 'sleepwear'],
 	])('%s is a %s', (name, garment) => {
 		expect(garmentOf(name)).toBe(garment);
 	});
@@ -50,6 +60,10 @@ describe('garmentOf', () => {
 		'Oven Glove',
 		'Gardening Gloves',
 		'Bodysuit',
+		'Klee May Picture Silk Pocket Square',
+		'Pocket Square Pin',
+		'Linen Handkerchief',
+		'Pajamas Tote Bag',
 	])(
 		'%s is not clothing',
 		(name) => {

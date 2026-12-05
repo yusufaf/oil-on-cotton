@@ -15,6 +15,7 @@ export const garments = [
 	'tie',
 	'gloves',
 	'onesie',
+	'sleepwear',
 ] as const;
 
 const cents = z.number().int().nonnegative();

@@ -50,6 +50,7 @@ const KIND: Record<Garment, string> = {
 	tie: 'Tie',
 	gloves: 'Gloves',
 	onesie: 'Onesie',
+	sleepwear: 'Sleepwear',
 };
 
 export function isKids(item: Pick<CatalogItem, 'name' | 'sizes'>): boolean {
@@ -76,7 +77,7 @@ export const GROUPS: {
 	{ id: 'hats', label: 'Hats', garments: ['hat'] },
 	{ id: 'scarves', label: 'Scarves and ties', garments: ['scarf', 'tie'] },
 	{ id: 'socks', label: 'Socks', garments: ['socks'] },
-	{ id: 'other', label: 'Other', garments: ['gloves', 'onesie', 'dress'] },
+	{ id: 'other', label: 'Other', garments: ['gloves', 'onesie', 'dress', 'sleepwear'] },
 ];
 
 export function groupOf(garment: Garment): string {
