@@ -46,6 +46,8 @@ describe('garmentOf', () => {
 		['Gift-Boxed Silk Scarf', 'scarf'],
 		['Flannel Pajama Shorts Set', 'sleepwear'],
 		['Pajama Top & Pants Set', 'sleepwear'],
+		['Pajama Bottoms Set', 'sleepwear'],
+		['PJs and T-shirt Set', 'sleepwear'],
 		['Packable Rain Jacket', 'jacket'],
 		['Rat Pack Tee', 'tee'],
 	])('%s is a %s', (name, garment) => {
