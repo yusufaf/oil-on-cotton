@@ -75,8 +75,10 @@
   automation: manual
   affiliate: never
   terms:
-    reviewedAt: "2026-10-25"
-    verdict: unread
+    mainUrl: https://www.moma.org/about/about-this-site/#terms-of-use
+    reviewedAt: "2026-12-01"
+    verdict: listed-noncommercial
+    clause: "Commercial use is prohibited"
   wall: { name: Bone Brown, hex: "#4A3B34", source: munsell-hamly-1949, munsell: "5YR 2.6/1.5", deltaE: 0.2 }
 
 - id: brooklyn
@@ -103,8 +105,9 @@
   affiliate: never
   terms:
     mainUrl: https://www.guggenheim.org/terms-conditions
-    reviewedAt: "2026-10-25"
-    verdict: unread
+    reviewedAt: "2026-12-01"
+    verdict: listed-noncommercial
+    clause: "limited personal, non-commercial use"
   wall: { name: Hessian Brown, hex: "#513530", source: munsell-hamly-1949, munsell: "10R 2.5/2.5", deltaE: 0.3 }
 
 - id: sfmoma

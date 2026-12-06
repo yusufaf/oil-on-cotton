@@ -307,5 +307,4 @@ None by default. No scroll-triggered animation and no fade-ups. Hover changes ar
 ## Open items
 
 - Replace the working wordmark "The Hang" with "Oil on Cotton" on the canvas and in the build.
-- Read the Guggenheim terms in a browser before its room opens.
 - Add LACMA, Met and MoMA room boards when their data is in.
