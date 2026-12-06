@@ -100,6 +100,8 @@ describe('kindLabel and groups', () => {
 
 	it('labels sleepwear and files it under Other', () => {
 		expect(kindLabel(piece({ garment: 'sleepwear', name: "Women's Cotton Pajamas" }))).toBe('Sleepwear');
+		expect(kindLabel(piece({ garment: 'sleepwear', name: 'Steinlen Cats Youth Pajama Set' }))).toBe('Sleepwear (kids)');
+		expect(kindLabel(piece({ garment: 'sleepwear', name: 'Monet Water Lilies Kids PJs' }))).toBe('Sleepwear (kids)');
 		expect(groupCounts([{ garment: 'sleepwear' }]).map((g) => [g.label, g.count])).toEqual([['Other', 1]]);
 	});
 
