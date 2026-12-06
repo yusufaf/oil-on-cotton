@@ -46,6 +46,8 @@ describe('garmentOf', () => {
 		['Gift-Boxed Silk Scarf', 'scarf'],
 		['Flannel Pajama Shorts Set', 'sleepwear'],
 		['Pajama Top & Pants Set', 'sleepwear'],
+		['Packable Rain Jacket', 'jacket'],
+		['Rat Pack Tee', 'tee'],
 	])('%s is a %s', (name, garment) => {
 		expect(garmentOf(name)).toBe(garment);
 	});
@@ -74,6 +76,12 @@ describe('garmentOf', () => {
 		'William Morris Marigold Motifs Printed Silk Necktie and Pocket Square Gift Set',
 		"Museum Favorites Men's Gift-Boxed Sock Set",
 		'Hat and Scarf Set',
+		'Socks 3-Pack',
+		'Crew Sock 3 Pack',
+		'3-Pack Crew Socks',
+		'Pack of 3 Socks',
+		'Set of 2 Bandanas',
+		'Two-Pack Tees',
 	])(
 		'%s is not clothing',
 		(name) => {

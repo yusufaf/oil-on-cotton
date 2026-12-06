@@ -27,12 +27,16 @@ const KINDS: [Garment | undefined, RegExp][] = [
 	['onesie', /\b(onesies?)\b/gi],
 	[
 		undefined,
-		/\b(key ?chain|keyring|pin|patch|magnet|ornament|tote|bag|pouch|backpack|mug|book|card|puzzle|toy|plush|crown|umbrella|wallet|earring|necklace|bracelet|brooch|sunglasses|set|clip|bar|kit)(e?s)?\b/gi,
+		/\b(key ?chain|keyring|pin|patch|magnet|ornament|tote|bag|pouch|backpack|mug|book|card|puzzle|toy|plush|crown|umbrella|wallet|earring|necklace|bracelet|brooch|sunglasses|set|pack|clip|bar|kit)(e?s)?\b/gi,
 	],
 ];
 
+// A count of pieces makes a bundle wherever it sits: "3-Pack Crew Socks", "Set of 2 Bandanas".
+const COUNTED = /\b((\d+|two|three|four|five|six)[- ]?(pack|pk)s?|(pack|set|box) of (\d+|two|three|four|five|six))\b/i;
+
 // The noun that ends a product name says what it is: "Hat Pin" is a pin, "Pin Stripe Hat" a hat.
 export function garmentOf(name: string): Garment | undefined {
+	if (COUNTED.test(name)) return undefined;
 	let best: { kind: Garment | undefined; end: number } | undefined;
 	for (const [kind, pattern] of KINDS) {
 		for (const match of name.matchAll(pattern)) {
