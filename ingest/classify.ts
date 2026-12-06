@@ -9,7 +9,7 @@ export type Garment = (typeof garments)[number];
 const KINDS: [Garment | undefined, RegExp][] = [
 	['hoodie', /\b(hoodie|hoody|hooded (sweatshirt|pullover))\b/gi],
 	// A pajama set is one garment, however it is spelt out: "Flannel Pajama Shorts Set".
-	['sleepwear', /\b(pajamas?|pyjamas?|pjs?)\b.*?\bsets?\b/gi],
+	['sleepwear', /\b(pajamas?|pyjamas?|pjs?)( ((shirt|top|tee|t-shirt|pant|short|bottom)s?|&|and))* sets?\b/gi],
 	['sleepwear', /\b((pajamas?|pyjamas?|pjs)( (set|shirt|top|tee|t-shirt|pants|shorts))?|pj (set|shirt|top|tee|t-shirt|pants|shorts))s?\b/gi],
 	['top', /\b(tank top|camisole|crop top)s?\b/gi],
 	['tee', /\b(t-?shirt|tee|long ?sleeve)s?\b/gi],

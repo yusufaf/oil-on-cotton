@@ -76,6 +76,8 @@ describe('garmentOf', () => {
 		'William Morris Marigold Motifs Printed Silk Necktie and Pocket Square Gift Set',
 		"Museum Favorites Men's Gift-Boxed Sock Set",
 		'Hat and Scarf Set',
+		'Pajama Print Silk Necktie and Pocket Square Gift Set',
+		'Pajamas Mug Set',
 		'Socks 3-Pack',
 		'Crew Sock 3 Pack',
 		'3-Pack Crew Socks',
