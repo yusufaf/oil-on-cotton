@@ -4,9 +4,12 @@ export type Garment = (typeof garments)[number];
 
 // Earlier entries win when two patterns end at the same place: "hooded sweatshirt" is a hoodie,
 // "t-shirt" is a tee, not a shirt, and a knitted crewneck is a sweater, not a sweatshirt.
-// `undefined` marks things that are not clothing.
+// `undefined` marks things that are not clothing. A set or pack that ends a name is a bundle
+// ("Necktie and Pocket Square Gift Set"), not one garment, except a pajama set.
 const KINDS: [Garment | undefined, RegExp][] = [
 	['hoodie', /\b(hoodie|hoody|hooded (sweatshirt|pullover))\b/gi],
+	// A pajama set is one garment, however it is spelt out: "Flannel Pajama Shorts Set".
+	['sleepwear', /\b(pajamas?|pyjamas?|pjs?)( ((shirt|top|tee|t-shirt|pant|short|bottom)s?|&|and))* sets?\b/gi],
 	['sleepwear', /\b((pajamas?|pyjamas?|pjs)( (set|shirt|top|tee|t-shirt|pants|shorts))?|pj (set|shirt|top|tee|t-shirt|pants|shorts))s?\b/gi],
 	['top', /\b(tank top|camisole|crop top)s?\b/gi],
 	['tee', /\b(t-?shirt|tee|long ?sleeve)s?\b/gi],
@@ -24,12 +27,16 @@ const KINDS: [Garment | undefined, RegExp][] = [
 	['onesie', /\b(onesies?)\b/gi],
 	[
 		undefined,
-		/\b(key ?chain|keyring|pin|patch|magnet|ornament|tote|bag|pouch|backpack|mug|book|card|puzzle|toy|plush|crown|umbrella|wallet|earring|necklace|bracelet|brooch|sunglasses|chess set|clip|bar|kit)(e?s)?\b/gi,
+		/\b(key ?chain|keyring|pin|patch|magnet|ornament|tote|bag|pouch|backpack|mug|book|card|puzzle|toy|plush|crown|umbrella|wallet|earring|necklace|bracelet|brooch|sunglasses|set|pack|clip|bar|kit)(e?s)?\b/gi,
 	],
 ];
 
+// A count of pieces makes a bundle wherever it sits: "3-Pack Crew Socks", "Set of 2 Bandanas".
+const COUNTED = /\b((\d+|two|three|four|five|six)[- ]?(pack|pk)s?|(pack|set|box) of (\d+|two|three|four|five|six))\b/i;
+
 // The noun that ends a product name says what it is: "Hat Pin" is a pin, "Pin Stripe Hat" a hat.
 export function garmentOf(name: string): Garment | undefined {
+	if (COUNTED.test(name)) return undefined;
 	let best: { kind: Garment | undefined; end: number } | undefined;
 	for (const [kind, pattern] of KINDS) {
 		for (const match of name.matchAll(pattern)) {

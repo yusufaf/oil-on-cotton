@@ -39,6 +39,17 @@ describe('garmentOf', () => {
 		['Kids Pajama Set', 'sleepwear'],
 		['Gingham PJ Set', 'sleepwear'],
 		['Cotton Pajama Shirt & Pants', 'sleepwear'],
+		['Sunset Tee', 'tee'],
+		['Set-in Sleeve Sweater', 'sweater'],
+		['Jet Set Tee', 'tee'],
+		['Upset Cat Hoodie', 'hoodie'],
+		['Gift-Boxed Silk Scarf', 'scarf'],
+		['Flannel Pajama Shorts Set', 'sleepwear'],
+		['Pajama Top & Pants Set', 'sleepwear'],
+		['Pajama Bottoms Set', 'sleepwear'],
+		['PJs and T-shirt Set', 'sleepwear'],
+		['Packable Rain Jacket', 'jacket'],
+		['Rat Pack Tee', 'tee'],
 	])('%s is a %s', (name, garment) => {
 		expect(garmentOf(name)).toBe(garment);
 	});
@@ -64,6 +75,17 @@ describe('garmentOf', () => {
 		'Pocket Square Pin',
 		'Linen Handkerchief',
 		'Pajamas Tote Bag',
+		'William Morris Marigold Motifs Printed Silk Necktie and Pocket Square Gift Set',
+		"Museum Favorites Men's Gift-Boxed Sock Set",
+		'Hat and Scarf Set',
+		'Pajama Print Silk Necktie and Pocket Square Gift Set',
+		'Pajamas Mug Set',
+		'Socks 3-Pack',
+		'Crew Sock 3 Pack',
+		'3-Pack Crew Socks',
+		'Pack of 3 Socks',
+		'Set of 2 Bandanas',
+		'Two-Pack Tees',
 	])(
 		'%s is not clothing',
 		(name) => {
