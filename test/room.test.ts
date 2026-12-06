@@ -1,12 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import type { Artist } from '../src/lib/artists';
-import type { CatalogItem } from '../src/lib/catalog';
+import { type CatalogItem, garments } from '../src/lib/catalog';
 import { isChildSize } from '../src/lib/kids';
 import type { Museum } from '../src/lib/museums';
 import {
 	bareStops,
 	checkLedes,
 	fillLede,
+	GROUPS,
 	groupCounts,
 	isKids,
 	kindLabel,
@@ -95,6 +96,19 @@ describe('kindLabel and groups', () => {
 		expect(kindLabel(piece({ garment: 'top', name: 'Getty Pride Tank top' }))).toBe('Top');
 		const camisole = piece({ garment: 'top', name: 'Youth Camisole', sizes: [{ label: 'One size', available: true }] });
 		expect(kindLabel(camisole)).toBe('Top (kids)');
+	});
+
+	it('labels sleepwear and files it under Other', () => {
+		expect(kindLabel(piece({ garment: 'sleepwear', name: "Women's Cotton Pajamas" }))).toBe('Sleepwear');
+		expect(kindLabel(piece({ garment: 'sleepwear', name: 'Steinlen Cats Youth Pajama Set' }))).toBe('Sleepwear (kids)');
+		expect(kindLabel(piece({ garment: 'sleepwear', name: 'Monet Water Lilies Kids PJs' }))).toBe('Sleepwear (kids)');
+		expect(groupCounts([{ garment: 'sleepwear' }]).map((g) => [g.label, g.count])).toEqual([['Other', 1]]);
+	});
+
+	it('puts every kind in exactly one group', () => {
+		for (const garment of garments) {
+			expect(GROUPS.filter((g) => g.garments.includes(garment)), garment).toHaveLength(1);
+		}
 	});
 });
 
