@@ -84,12 +84,14 @@
   museum: Brooklyn Museum
   storeUrl: https://shop.brooklynmuseum.org
   platform: shopify
-  automation: pending
+  automation: excluded
   affiliate: never
   terms:
+    mainUrl: https://www.brooklynmuseum.org/terms
     shopUrl: https://shop.brooklynmuseum.org/policies/terms-of-service
-    reviewedAt: "2026-10-25"
-    verdict: unread
+    reviewedAt: "2026-12-01"
+    verdict: excluded
+    clause: "the use of webcrawler, spidering, or other automated means to access, copy, index, process, and/or store any Content"
   wall: { name: Blackish Slate, hex: "#3E3E3E", source: munsell-hamly-1949, munsell: "N2.6/", deltaE: 0 }
 
 - id: guggenheim
