@@ -53,6 +53,7 @@ describe('garmentOf', () => {
 		['Egyptian Cat Oversize Unisex Tee', 'tee'],
 		['Purrquoise Cat Silk Scarf', 'scarf'],
 		['Pet Sounds Tee', 'tee'],
+		['Pajama  Set', 'sleepwear'],
 	])('%s is a %s', (name, garment) => {
 		expect(garmentOf(name)).toBe(garment);
 	});
