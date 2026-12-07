@@ -3543,6 +3543,2718 @@
 		"checkedAt": "2026-11-30T22:28:37.907Z"
 	},
 	{
+		"id": "guggenheim:10018221916409",
+		"museum": "guggenheim",
+		"handle": "the-guggenheim-museum-puff-logo-infant-onesie",
+		"url": "https://guggenheimstore.org/products/the-guggenheim-museum-puff-logo-infant-onesie",
+		"name": "The Guggenheim Museum Puff Logo Infant Onesie",
+		"garment": "onesie",
+		"price": {
+			"min": 2700,
+			"max": 2700
+		},
+		"sizes": [
+			{
+				"label": "6 months",
+				"available": true
+			},
+			{
+				"label": "12 months",
+				"available": true
+			},
+			{
+				"label": "18 months",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:10039540613369",
+		"museum": "guggenheim",
+		"handle": "the-guggenheim-museum-world-cup-scarf",
+		"url": "https://guggenheimstore.org/products/the-guggenheim-museum-world-cup-scarf",
+		"name": "The Guggenheim Museum World Cup Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 3500,
+			"max": 3500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:10055290454265",
+		"museum": "guggenheim",
+		"handle": "yellow-pop-art-socks",
+		"url": "https://guggenheimstore.org/products/yellow-pop-art-socks",
+		"name": "Yellow Pop Art Socks",
+		"garment": "socks",
+		"price": {
+			"min": 2000,
+			"max": 2000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:10055290519801",
+		"museum": "guggenheim",
+		"handle": "turquoise-pop-art-socks",
+		"url": "https://guggenheimstore.org/products/turquoise-pop-art-socks",
+		"name": "Turquoise Pop Art Socks",
+		"garment": "socks",
+		"price": {
+			"min": 2000,
+			"max": 2000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:10055317258489",
+		"museum": "guggenheim",
+		"handle": "guggenheim-museum-logo-ringer-t-shirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-museum-logo-ringer-t-shirt",
+		"name": "Guggenheim Museum Logo Ringer T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 4000,
+			"max": 4000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			},
+			{
+				"label": "3XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261244260601",
+		"museum": "guggenheim",
+		"handle": "multicolor-touch-screen-gloves",
+		"url": "https://guggenheimstore.org/products/multicolor-touch-screen-gloves",
+		"name": "Multicolor Touch Screen Gloves",
+		"garment": "gloves",
+		"price": {
+			"min": 4400,
+			"max": 4400
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261244358905",
+		"museum": "guggenheim",
+		"handle": "lilac-colorblock-knit-touchscreen-gloves",
+		"url": "https://guggenheimstore.org/products/lilac-colorblock-knit-touchscreen-gloves",
+		"name": "Lilac Colorblock Knit Touchscreen Gloves",
+		"garment": "gloves",
+		"price": {
+			"min": 4800,
+			"max": 4800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261244457209",
+		"museum": "guggenheim",
+		"handle": "color-patch-fingerless-gloves",
+		"url": "https://guggenheimstore.org/products/color-patch-fingerless-gloves",
+		"name": "Color Patch Fingerless Gloves",
+		"garment": "gloves",
+		"price": {
+			"min": 4800,
+			"max": 4800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261244588281",
+		"museum": "guggenheim",
+		"handle": "color-patch-knit-beanie",
+		"url": "https://guggenheimstore.org/products/color-patch-knit-beanie",
+		"name": "Color Patch Knit Beanie",
+		"garment": "hat",
+		"price": {
+			"min": 4800,
+			"max": 4800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261244686585",
+		"museum": "guggenheim",
+		"handle": "color-patch-big-scarf",
+		"url": "https://guggenheimstore.org/products/color-patch-big-scarf",
+		"name": "Color Patch Big Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 11400,
+			"max": 11400
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261244817657",
+		"museum": "guggenheim",
+		"handle": "simple-rib-knit-beanie",
+		"url": "https://guggenheimstore.org/products/simple-rib-knit-beanie",
+		"name": "Simple Rib Knit Beanie",
+		"garment": "hat",
+		"price": {
+			"min": 4000,
+			"max": 4000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261244915961",
+		"museum": "guggenheim",
+		"handle": "simple-stripe-triangle-scarf",
+		"url": "https://guggenheimstore.org/products/simple-stripe-triangle-scarf",
+		"name": "Simple Stripe Triangle Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 8200,
+			"max": 8200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261245014265",
+		"museum": "guggenheim",
+		"handle": "circle-design-reversible-puffer-jacket",
+		"url": "https://guggenheimstore.org/products/circle-design-reversible-puffer-jacket",
+		"name": "Circle Design Reversible Puffer Jacket",
+		"garment": "jacket",
+		"price": {
+			"min": 35800,
+			"max": 35800
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261245079801",
+		"museum": "guggenheim",
+		"handle": "abstract-cubism-reversible-rain-jacket",
+		"url": "https://guggenheimstore.org/products/abstract-cubism-reversible-rain-jacket",
+		"name": "Abstract Cubism Reversible Rain Jacket",
+		"garment": "jacket",
+		"price": {
+			"min": 22800,
+			"max": 22800
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261245243641",
+		"museum": "guggenheim",
+		"handle": "wassily-kandinsky-crew-sweater",
+		"url": "https://guggenheimstore.org/products/wassily-kandinsky-crew-sweater",
+		"name": "Wassily Kandinsky Crew Sweater",
+		"garment": "sweater",
+		"price": {
+			"min": 15000,
+			"max": 15000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261245341945",
+		"museum": "guggenheim",
+		"handle": "abstract-multi-circle-jacket",
+		"url": "https://guggenheimstore.org/products/abstract-multi-circle-jacket",
+		"name": "Abstract Multi Circle Jacket",
+		"garment": "jacket",
+		"price": {
+			"min": 21400,
+			"max": 21400
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261245440249",
+		"museum": "guggenheim",
+		"handle": "guggenheim-museum-richard-hamilton-t-shirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-museum-richard-hamilton-t-shirt",
+		"name": "Guggenheim Museum Richard Hamilton T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 3000,
+			"max": 3000
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": true
+			},
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15261249667321",
+		"museum": "guggenheim",
+		"handle": "vincent-van-gogh-crew-sweater",
+		"url": "https://guggenheimstore.org/products/vincent-van-gogh-crew-sweater",
+		"name": "Vincent Van Gogh Crew Sweater",
+		"garment": "sweater",
+		"price": {
+			"min": 15000,
+			"max": 15000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15291644772601",
+		"museum": "guggenheim",
+		"handle": "guggenheim-museum-taryn-simon-t-shirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-museum-taryn-simon-t-shirt",
+		"name": "Guggenheim Museum Taryn Simon T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 4000,
+			"max": 4000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:15291644903673",
+		"museum": "guggenheim",
+		"handle": "guggenheim-museum-taryn-simon-crew-sweatshirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-museum-taryn-simon-crew-sweatshirt",
+		"name": "Guggenheim Museum Taryn Simon Crew Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 9800,
+			"max": 9800
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:8944903291129",
+		"museum": "guggenheim",
+		"handle": "guggenheim-going-dark-crewneck-sweatshirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-going-dark-crewneck-sweatshirt",
+		"name": "Guggenheim Going Dark Crewneck Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 3597,
+			"max": 3597
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:8944903356665",
+		"museum": "guggenheim",
+		"handle": "delaunay-window-reversible-jacket",
+		"url": "https://guggenheimstore.org/products/delaunay-window-reversible-jacket",
+		"name": "Delaunay Window Reversible Jacket",
+		"garment": "jacket",
+		"price": {
+			"min": 23000,
+			"max": 23000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:8944905355513",
+		"museum": "guggenheim",
+		"handle": "guggenheim-white-beanie",
+		"url": "https://guggenheimstore.org/products/guggenheim-white-beanie",
+		"name": "Guggenheim White Beanie",
+		"garment": "hat",
+		"price": {
+			"min": 3300,
+			"max": 3300
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:8944905519353",
+		"museum": "guggenheim",
+		"handle": "guggenheim-g-white-cap",
+		"url": "https://guggenheimstore.org/products/guggenheim-g-white-cap",
+		"name": "Guggenheim ''G'' White Cap",
+		"garment": "hat",
+		"price": {
+			"min": 2500,
+			"max": 2500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091291939065",
+		"museum": "guggenheim",
+		"handle": "countryside-exhibition-long-sleeve-shirt-unisex",
+		"url": "https://guggenheimstore.org/products/countryside-exhibition-long-sleeve-shirt-unisex",
+		"name": "Countryside Exhibition Long-Sleeve Shirt, Unisex",
+		"garment": "shirt",
+		"price": {
+			"min": 2397,
+			"max": 2397
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091292561657",
+		"museum": "guggenheim",
+		"handle": "kandinsky-long-sleeve-shirt-yellow-painting",
+		"url": "https://guggenheimstore.org/products/kandinsky-long-sleeve-shirt-yellow-painting",
+		"name": "Kandinsky Long-Sleeve Shirt, Yellow Painting",
+		"garment": "shirt",
+		"price": {
+			"min": 4500,
+			"max": 4500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091292725497",
+		"museum": "guggenheim",
+		"handle": "guggenheim-new-york-onesie",
+		"url": "https://guggenheimstore.org/products/guggenheim-new-york-onesie",
+		"name": "Guggenheim New York Onesie",
+		"garment": "onesie",
+		"price": {
+			"min": 2200,
+			"max": 2200
+		},
+		"sizes": [
+			{
+				"label": "0-6M",
+				"available": false
+			},
+			{
+				"label": "6M",
+				"available": false
+			},
+			{
+				"label": "12M",
+				"available": false
+			},
+			{
+				"label": "18M",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091293184249",
+		"museum": "guggenheim",
+		"handle": "guggenheim-rotunda-tee",
+		"url": "https://guggenheimstore.org/products/guggenheim-rotunda-tee",
+		"name": "Guggenheim Rotunda Tee",
+		"garment": "tee",
+		"price": {
+			"min": 2900,
+			"max": 2900
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": false
+			},
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091293315321",
+		"museum": "guggenheim",
+		"handle": "gego-measuring-infinity-logo-t-shirt-unisex",
+		"url": "https://guggenheimstore.org/products/gego-measuring-infinity-logo-t-shirt-unisex",
+		"name": "Gego: Measuring Infinity Logo T-Shirt, Unisex",
+		"garment": "tee",
+		"price": {
+			"min": 1797,
+			"max": 1797
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": false
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091293348089",
+		"museum": "guggenheim",
+		"handle": "guggenheim-rotunda-sweatshirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-rotunda-sweatshirt",
+		"name": "Guggenheim Rotunda Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 5000,
+			"max": 5000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": false
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091293380857",
+		"museum": "guggenheim",
+		"handle": "gego-hoodie-unisex-gegohoodie",
+		"url": "https://guggenheimstore.org/products/gego-hoodie-unisex-gegohoodie",
+		"name": "Gego Hoodie, Unisex",
+		"garment": "hoodie",
+		"price": {
+			"min": 5097,
+			"max": 5097
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": false
+			},
+			{
+				"label": "2XL",
+				"available": false
+			},
+			{
+				"label": "3XL",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091293413625",
+		"museum": "guggenheim",
+		"handle": "sarah-sze-timelapse-exhibition-t-shirt-unisex",
+		"url": "https://guggenheimstore.org/products/sarah-sze-timelapse-exhibition-t-shirt-unisex",
+		"name": "Sarah Sze: Timelapse Exhibition T-Shirt, Unisex",
+		"garment": "tee",
+		"price": {
+			"min": 2697,
+			"max": 2697
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091293577465",
+		"museum": "guggenheim",
+		"handle": "frank-lloyd-wright-black-white-t-shirt",
+		"url": "https://guggenheimstore.org/products/frank-lloyd-wright-black-white-t-shirt",
+		"name": "Frank Lloyd Wright Black & White T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 3800,
+			"max": 3800
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091293610233",
+		"museum": "guggenheim",
+		"handle": "only-the-young-experimental-art-in-korea-1960s-1970s-long-sleeve-t-shirt",
+		"url": "https://guggenheimstore.org/products/only-the-young-experimental-art-in-korea-1960s-1970s-long-sleeve-t-shirt",
+		"name": "Only the Young: Experimental Art in Korea, 1960s-1970s, Long sleeve T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 2697,
+			"max": 2697
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091293643001",
+		"museum": "guggenheim",
+		"handle": "guggenheim-going-dark-logo-long-sleeve-t-shirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-going-dark-logo-long-sleeve-t-shirt",
+		"name": "Guggenheim Going Dark Logo Long Sleeve T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 2697,
+			"max": 2697
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091293675769",
+		"museum": "guggenheim",
+		"handle": "frank-lloyd-wright-black-t-shirt",
+		"url": "https://guggenheimstore.org/products/frank-lloyd-wright-black-t-shirt",
+		"name": "Frank Lloyd Wright Black T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 3800,
+			"max": 3800
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091293839609",
+		"museum": "guggenheim",
+		"handle": "guggenheim-richard-hamilton-youth-t-shirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-richard-hamilton-youth-t-shirt",
+		"name": "Guggenheim Richard Hamilton Youth T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 3600,
+			"max": 3600
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091293970681",
+		"museum": "guggenheim",
+		"handle": "guggenheim-going-dark-rotunda-sweatshirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-going-dark-rotunda-sweatshirt",
+		"name": "Guggenheim Going Dark Rotunda Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 5500,
+			"max": 5500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294068985",
+		"museum": "guggenheim",
+		"handle": "art-lover-embroidered-crewneck-sweatshirt",
+		"url": "https://guggenheimstore.org/products/art-lover-embroidered-crewneck-sweatshirt",
+		"name": "Art Lover Embroidered Crewneck Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 6300,
+			"max": 6300
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": false
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294167289",
+		"museum": "guggenheim",
+		"handle": "art-is-life-crewneck-sweatshirt",
+		"url": "https://guggenheimstore.org/products/art-is-life-crewneck-sweatshirt",
+		"name": "Art is Life Crewneck Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 7400,
+			"max": 7400
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294200057",
+		"museum": "guggenheim",
+		"handle": "art-lover-youth-hooded-sweatshirt",
+		"url": "https://guggenheimstore.org/products/art-lover-youth-hooded-sweatshirt",
+		"name": "Art Lover Youth Hooded Sweatshirt",
+		"garment": "hoodie",
+		"price": {
+			"min": 4700,
+			"max": 4700
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": false
+			},
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294232825",
+		"museum": "guggenheim",
+		"handle": "art-is-life-youth-t-shirt",
+		"url": "https://guggenheimstore.org/products/art-is-life-youth-t-shirt",
+		"name": "Art Is Life Youth T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 3800,
+			"max": 3800
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": false
+			},
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294265593",
+		"museum": "guggenheim",
+		"handle": "art-lover-infant-onesie-bodysuit",
+		"url": "https://guggenheimstore.org/products/art-lover-infant-onesie-bodysuit",
+		"name": "Art Lover Infant Onesie Bodysuit",
+		"garment": "onesie",
+		"price": {
+			"min": 3700,
+			"max": 3700
+		},
+		"sizes": [
+			{
+				"label": "6M",
+				"available": false
+			},
+			{
+				"label": "12M",
+				"available": false
+			},
+			{
+				"label": "18M",
+				"available": true
+			},
+			{
+				"label": "24M",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294331129",
+		"museum": "guggenheim",
+		"handle": "guggenheim-new-york-t-shirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-new-york-t-shirt",
+		"name": "Guggenheim New York T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 2100,
+			"max": 2100
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": false
+			},
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": false
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294429433",
+		"museum": "guggenheim",
+		"handle": "guggenheim-new-york-hooded-sweatshirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-new-york-hooded-sweatshirt",
+		"name": "Guggenheim New York Hooded Sweatshirt",
+		"garment": "hoodie",
+		"price": {
+			"min": 4760,
+			"max": 4760
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": false
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294560505",
+		"museum": "guggenheim",
+		"handle": "guggenheim-constellation-crewneck-sweatshirt-new-york-black",
+		"url": "https://guggenheimstore.org/products/guggenheim-constellation-crewneck-sweatshirt-new-york-black",
+		"name": "Guggenheim Constellation Crewneck Sweatshirt, New York Black",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 10000,
+			"max": 10000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": false
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294593273",
+		"museum": "guggenheim",
+		"handle": "guggenheim-constellation-t-shirt-new-york-black",
+		"url": "https://guggenheimstore.org/products/guggenheim-constellation-t-shirt-new-york-black",
+		"name": "Guggenheim Constellation T-Shirt, New York Black",
+		"garment": "tee",
+		"price": {
+			"min": 5500,
+			"max": 5500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294626041",
+		"museum": "guggenheim",
+		"handle": "guggenheim-constellation-crewneck-sweatshirt-new-york-natural",
+		"url": "https://guggenheimstore.org/products/guggenheim-constellation-crewneck-sweatshirt-new-york-natural",
+		"name": "Guggenheim Constellation T-Shirt, New York Natural",
+		"garment": "tee",
+		"price": {
+			"min": 5500,
+			"max": 5500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294658809",
+		"museum": "guggenheim",
+		"handle": "guggenheim-constellation-cap-new-york",
+		"url": "https://guggenheimstore.org/products/guggenheim-constellation-cap-new-york",
+		"name": "Guggenheim Constellation Cap New York",
+		"garment": "hat",
+		"price": {
+			"min": 3600,
+			"max": 3600
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294691577",
+		"museum": "guggenheim",
+		"handle": "guggenheim-constellation-t-shirt-new-york-yellow",
+		"url": "https://guggenheimstore.org/products/guggenheim-constellation-t-shirt-new-york-yellow",
+		"name": "Guggenheim Constellation Crewneck Sweatshirt, New York Yellow",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 10000,
+			"max": 10000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294724345",
+		"museum": "guggenheim",
+		"handle": "guggenheim-constellation-t-shirt-new-york-natural",
+		"url": "https://guggenheimstore.org/products/guggenheim-constellation-t-shirt-new-york-natural",
+		"name": "Guggenheim Constellation Crewneck Sweatshirt, New York Natural",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 10000,
+			"max": 10000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": false
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294789881",
+		"museum": "guggenheim",
+		"handle": "guggenheim-constellation-crewneck-sweatshirt-new-york-yellow",
+		"url": "https://guggenheimstore.org/products/guggenheim-constellation-crewneck-sweatshirt-new-york-yellow",
+		"name": "Guggenheim Constellation T-Shirt, New York Yellow",
+		"garment": "tee",
+		"price": {
+			"min": 5500,
+			"max": 5500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294822649",
+		"museum": "guggenheim",
+		"handle": "grrrrrrrrrrr-zip-up-sweatshirt",
+		"url": "https://guggenheimstore.org/products/grrrrrrrrrrr-zip-up-sweatshirt",
+		"name": "GRRRRRRRRRRR!! Zip-up Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 9000,
+			"max": 9000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294855417",
+		"museum": "guggenheim",
+		"handle": "grrrrrrrrrrr-t-shirt",
+		"url": "https://guggenheimstore.org/products/grrrrrrrrrrr-t-shirt",
+		"name": "GRRRRRRRRRRR!! T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 3700,
+			"max": 3700
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294888185",
+		"museum": "guggenheim",
+		"handle": "grrrrrrrrrrr-youth-t-shirt",
+		"url": "https://guggenheimstore.org/products/grrrrrrrrrrr-youth-t-shirt",
+		"name": "GRRRRRRRRRRR!! Youth T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 3600,
+			"max": 3600
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": true
+			},
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294920953",
+		"museum": "guggenheim",
+		"handle": "grrrrrrrrrrr-pet-t-shirt",
+		"url": "https://guggenheimstore.org/products/grrrrrrrrrrr-pet-t-shirt",
+		"name": "GRRRRRRRRRRR!! Pet T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 3800,
+			"max": 3800
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": false
+			},
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091294986489",
+		"museum": "guggenheim",
+		"handle": "guggenheim-beatriz-milhazes-rigor-and-beauty-t-shirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-beatriz-milhazes-rigor-and-beauty-t-shirt",
+		"name": "Guggenheim Beatriz Milhazes \"Rigor and Beauty\" T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 4500,
+			"max": 4500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": false
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091295019257",
+		"museum": "guggenheim",
+		"handle": "guggenheim-rashid-johnson-anxious-man-embroidered-sweatshirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-rashid-johnson-anxious-man-embroidered-sweatshirt",
+		"name": "Guggenheim Rashid Johnson Anxious Man Embroidered Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 8800,
+			"max": 8800
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091295084793",
+		"museum": "guggenheim",
+		"handle": "guggenheim-icon-t-shirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-icon-t-shirt",
+		"name": "Guggenheim Icon T-Shirt, Black",
+		"garment": "tee",
+		"price": {
+			"min": 3800,
+			"max": 3800
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091295150329",
+		"museum": "guggenheim",
+		"handle": "frank-lloyd-wright-robie-window-socks",
+		"url": "https://guggenheimstore.org/products/frank-lloyd-wright-robie-window-socks",
+		"name": "Frank Lloyd Wright, Robie Window Socks",
+		"garment": "socks",
+		"price": {
+			"min": 2600,
+			"max": 2600
+		},
+		"sizes": [
+			{
+				"label": "S/M",
+				"available": true
+			},
+			{
+				"label": "L/XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091295183097",
+		"museum": "guggenheim",
+		"handle": "vasily-kandinsky-lyrical-socks",
+		"url": "https://guggenheimstore.org/products/vasily-kandinsky-lyrical-socks",
+		"name": "Vasily Kandinsky, Lyrical Socks",
+		"garment": "socks",
+		"price": {
+			"min": 2400,
+			"max": 2400
+		},
+		"sizes": [
+			{
+				"label": "S/M",
+				"available": true
+			},
+			{
+				"label": "L/XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091295215865",
+		"museum": "guggenheim",
+		"handle": "guggenheim-icon-t-shirt-white",
+		"url": "https://guggenheimstore.org/products/guggenheim-icon-t-shirt-white",
+		"name": "Guggenheim Icon T-Shirt, Natural",
+		"garment": "tee",
+		"price": {
+			"min": 3800,
+			"max": 3800
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091295248633",
+		"museum": "guggenheim",
+		"handle": "robert-delaunay-the-eiffel-tower-socks",
+		"url": "https://guggenheimstore.org/products/robert-delaunay-the-eiffel-tower-socks",
+		"name": "Robert Delaunay, The Eiffel Tower Socks",
+		"garment": "socks",
+		"price": {
+			"min": 2400,
+			"max": 2400
+		},
+		"sizes": [
+			{
+				"label": "S/M",
+				"available": true
+			},
+			{
+				"label": "L/XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091295281401",
+		"museum": "guggenheim",
+		"handle": "guggenheim-embroidered-striped-collegiate-sweatshirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-embroidered-striped-collegiate-sweatshirt",
+		"name": "Guggenheim x Champion Embroidered Striped Collegiate Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 12000,
+			"max": 12000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091295314169",
+		"museum": "guggenheim",
+		"handle": "guggenheim-embroidered-collegiate-sweatshirt-black",
+		"url": "https://guggenheimstore.org/products/guggenheim-embroidered-collegiate-sweatshirt-black",
+		"name": "Guggenheim x Champion Embroidered Collegiate Sweatshirt, Black",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 9000,
+			"max": 9000
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091295346937",
+		"museum": "guggenheim",
+		"handle": "paul-klee-new-harmony-socks",
+		"url": "https://guggenheimstore.org/products/paul-klee-new-harmony-socks",
+		"name": "Paul Klee, New Harmony Socks",
+		"garment": "socks",
+		"price": {
+			"min": 2400,
+			"max": 2400
+		},
+		"sizes": [
+			{
+				"label": "S/M",
+				"available": true
+			},
+			{
+				"label": "L/XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091295379705",
+		"museum": "guggenheim",
+		"handle": "guggenheim-women-s-triumph-tri-blend-crew-sweatshirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-women-s-triumph-tri-blend-crew-sweatshirt",
+		"name": "Guggenheim x Champion Women's Triumph Tri Blend Crew Sweatshirt",
+		"garment": "sweatshirt",
+		"price": {
+			"min": 7500,
+			"max": 7500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091295412473",
+		"museum": "guggenheim",
+		"handle": "guggenheim-women-s-boxy-crop-t-shirt",
+		"url": "https://guggenheimstore.org/products/guggenheim-women-s-boxy-crop-t-shirt",
+		"name": "Guggenheim x Champion Women's Boxy Crop T-Shirt",
+		"garment": "tee",
+		"price": {
+			"min": 3500,
+			"max": 3500
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091301310713",
+		"museum": "guggenheim",
+		"handle": "gugg-gugg-gugg-scarf",
+		"url": "https://guggenheimstore.org/products/gugg-gugg-gugg-scarf",
+		"name": "Gugg Gugg Gugg Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 10500,
+			"max": 10500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091310813433",
+		"museum": "guggenheim",
+		"handle": "kandinsky-scarf-yellow-painting",
+		"url": "https://guggenheimstore.org/products/kandinsky-scarf-yellow-painting",
+		"name": "Kandinsky Scarf, Yellow Painting",
+		"garment": "scarf",
+		"price": {
+			"min": 7500,
+			"max": 7500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091314123001",
+		"museum": "guggenheim",
+		"handle": "kandinsky-silk-scarf-several-circles",
+		"url": "https://guggenheimstore.org/products/kandinsky-silk-scarf-several-circles",
+		"name": "Kandinsky Silk Scarf, Several Circles",
+		"garment": "scarf",
+		"price": {
+			"min": 7500,
+			"max": 7500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091314352377",
+		"museum": "guggenheim",
+		"handle": "alex-katz-scarf-sunrise-capsule-collection",
+		"url": "https://guggenheimstore.org/products/alex-katz-scarf-sunrise-capsule-collection",
+		"name": "Scarf Sunrise - Alex Katz Inspired Capsule Collection",
+		"garment": "scarf",
+		"price": {
+			"min": 12500,
+			"max": 12500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091314385145",
+		"museum": "guggenheim",
+		"handle": "alex-katz-dogwood-silk-scarf",
+		"url": "https://guggenheimstore.org/products/alex-katz-dogwood-silk-scarf",
+		"name": "Alex Katz Dogwood Silk Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 13000,
+			"max": 13000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091316809977",
+		"museum": "guggenheim",
+		"handle": "gego-scarf-cotton-oblong",
+		"url": "https://guggenheimstore.org/products/gego-scarf-cotton-oblong",
+		"name": "Gego Scarf, Cotton Oblong",
+		"garment": "scarf",
+		"price": {
+			"min": 6500,
+			"max": 6500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091319300345",
+		"museum": "guggenheim",
+		"handle": "frank-lloyd-wright-shapes-hat",
+		"url": "https://guggenheimstore.org/products/frank-lloyd-wright-shapes-hat",
+		"name": "Frank Lloyd Wright Shapes Hat",
+		"garment": "hat",
+		"price": {
+			"min": 2500,
+			"max": 2500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091319726329",
+		"museum": "guggenheim",
+		"handle": "guggenheim-going-dark-beanie",
+		"url": "https://guggenheimstore.org/products/guggenheim-going-dark-beanie",
+		"name": "Guggenheim Going Dark Beanie",
+		"garment": "hat",
+		"price": {
+			"min": 3000,
+			"max": 3000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091319791865",
+		"museum": "guggenheim",
+		"handle": "guggenheim-going-dark-logo-cap",
+		"url": "https://guggenheimstore.org/products/guggenheim-going-dark-logo-cap",
+		"name": "Guggenheim Going Dark Logo Cap",
+		"garment": "hat",
+		"price": {
+			"min": 3000,
+			"max": 3000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091320054009",
+		"museum": "guggenheim",
+		"handle": "guggenheim-black-beanie",
+		"url": "https://guggenheimstore.org/products/guggenheim-black-beanie",
+		"name": "Guggenheim Black Beanie",
+		"garment": "hat",
+		"price": {
+			"min": 3300,
+			"max": 3300
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091321364729",
+		"museum": "guggenheim",
+		"handle": "alex-katz-limited-edition-tie",
+		"url": "https://guggenheimstore.org/products/alex-katz-limited-edition-tie",
+		"name": "Alex Katz Limited-Edition Tie",
+		"garment": "tie",
+		"price": {
+			"min": 8397,
+			"max": 8397
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091326050553",
+		"museum": "guggenheim",
+		"handle": "mondrian-composition-socks",
+		"url": "https://guggenheimstore.org/products/mondrian-composition-socks",
+		"name": "Mondrian Composition Socks",
+		"garment": "socks",
+		"price": {
+			"min": 2400,
+			"max": 2400
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091326181625",
+		"museum": "guggenheim",
+		"handle": "pre-order-guggenheim-beatriz-milhazes-silk-scarf-in-albis",
+		"url": "https://guggenheimstore.org/products/pre-order-guggenheim-beatriz-milhazes-silk-scarf-in-albis",
+		"name": "Guggenheim Beatriz Milhazes Silk Scarf, In Albis",
+		"garment": "scarf",
+		"price": {
+			"min": 23000,
+			"max": 23000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091326214393",
+		"museum": "guggenheim",
+		"handle": "pre-order-guggenheim-beatriz-milhazes-silk-scarf-mistura-sagrada",
+		"url": "https://guggenheimstore.org/products/pre-order-guggenheim-beatriz-milhazes-silk-scarf-mistura-sagrada",
+		"name": "Guggenheim Beatriz Milhazes Silk Scarf, Mistura Sagrada",
+		"garment": "scarf",
+		"price": {
+			"min": 23000,
+			"max": 23000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091326640377",
+		"museum": "guggenheim",
+		"handle": "rashid-johnson-beanie-untitled-anxious-men",
+		"url": "https://guggenheimstore.org/products/rashid-johnson-beanie-untitled-anxious-men",
+		"name": "Rashid Johnson Beanie, Untitled Anxious Men",
+		"garment": "hat",
+		"price": {
+			"min": 3200,
+			"max": 3200
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091326705913",
+		"museum": "guggenheim",
+		"handle": "rashid-johnson-scarf-seascape",
+		"url": "https://guggenheimstore.org/products/rashid-johnson-scarf-seascape",
+		"name": "Rashid Johnson Scarf, \"Seascape\"",
+		"garment": "scarf",
+		"price": {
+			"min": 11000,
+			"max": 11000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091326902521",
+		"museum": "guggenheim",
+		"handle": "rashid-johnson-bucket-cap-untitled-anxious-men",
+		"url": "https://guggenheimstore.org/products/rashid-johnson-bucket-cap-untitled-anxious-men",
+		"name": "Rashid Johnson Bucket Cap, Untitled Anxious Men",
+		"garment": "hat",
+		"price": {
+			"min": 4000,
+			"max": 4000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091327033593",
+		"museum": "guggenheim",
+		"handle": "rashid-johnson-scarf-god-painting-what-s-happenin",
+		"url": "https://guggenheimstore.org/products/rashid-johnson-scarf-god-painting-what-s-happenin",
+		"name": "Rashid Johnson Scarf, God Painting \"What's Happenin\"",
+		"garment": "scarf",
+		"price": {
+			"min": 11000,
+			"max": 11000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091328049401",
+		"museum": "guggenheim",
+		"handle": "guggenheim-new-york-icon-cap",
+		"url": "https://guggenheimstore.org/products/guggenheim-new-york-icon-cap",
+		"name": "Guggenheim New York Icon Cap",
+		"garment": "hat",
+		"price": {
+			"min": 2500,
+			"max": 2500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091328180473",
+		"museum": "guggenheim",
+		"handle": "vasily-kandinsky-painting-with-white-border-scarf",
+		"url": "https://guggenheimstore.org/products/vasily-kandinsky-painting-with-white-border-scarf",
+		"name": "Vasily Kandinsky Painting with White Border Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 5500,
+			"max": 5500
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091328737529",
+		"museum": "guggenheim",
+		"handle": "colorblock-knit-touchscreen-gloves-cobalt-sand",
+		"url": "https://guggenheimstore.org/products/colorblock-knit-touchscreen-gloves-cobalt-sand",
+		"name": "Colorblock Knit Touchscreen Gloves, Cobalt/Sand",
+		"garment": "gloves",
+		"price": {
+			"min": 4800,
+			"max": 4800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091328901369",
+		"museum": "guggenheim",
+		"handle": "simple-rib-knit-beanie-cobalt",
+		"url": "https://guggenheimstore.org/products/simple-rib-knit-beanie-cobalt",
+		"name": "Simple Rib Knit Beanie, Cobalt",
+		"garment": "hat",
+		"price": {
+			"min": 4000,
+			"max": 4000
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091328934137",
+		"museum": "guggenheim",
+		"handle": "colorado-alpaca-beanie-ivory",
+		"url": "https://guggenheimstore.org/products/colorado-alpaca-beanie-ivory",
+		"name": "Colorado Alpaca Beanie, Ivory",
+		"garment": "hat",
+		"price": {
+			"min": 7800,
+			"max": 7800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
+		"id": "guggenheim:9091328966905",
+		"museum": "guggenheim",
+		"handle": "colorado-alpaca-beanie-charcoal",
+		"url": "https://guggenheimstore.org/products/colorado-alpaca-beanie-charcoal",
+		"name": "Colorado Alpaca Beanie, Charcoal",
+		"garment": "hat",
+		"price": {
+			"min": 7800,
+			"max": 7800
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"firstSeen": "2026-12-07T01:20:06.595Z",
+		"checkedAt": "2026-12-07T01:20:06.595Z"
+	},
+	{
 		"id": "lacma:1435281752167",
 		"museum": "lacma",
 		"handle": "alexander-calder-lacma-t-shirt",
