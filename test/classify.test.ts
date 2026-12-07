@@ -50,6 +50,9 @@ describe('garmentOf', () => {
 		['PJs and T-shirt Set', 'sleepwear'],
 		['Packable Rain Jacket', 'jacket'],
 		['Rat Pack Tee', 'tee'],
+		['Egyptian Cat Oversize Unisex Tee', 'tee'],
+		['Purrquoise Cat Silk Scarf', 'scarf'],
+		['Pet Sounds Tee', 'tee'],
 	])('%s is a %s', (name, garment) => {
 		expect(garmentOf(name)).toBe(garment);
 	});
@@ -86,6 +89,12 @@ describe('garmentOf', () => {
 		'Pack of 3 Socks',
 		'Set of 2 Bandanas',
 		'Two-Pack Tees',
+		'GRRRRRRRRRRR!! Pet T-Shirt',
+		'Pet T-Shirt',
+		'Pet Hooded Sweatshirt',
+		'Pet Scarves',
+		'Pet Pajama Set',
+		'Dog Bandana',
 	])(
 		'%s is not clothing',
 		(name) => {
