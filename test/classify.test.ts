@@ -95,6 +95,8 @@ describe('garmentOf', () => {
 		'Pet Scarves',
 		'Pet Pajama Set',
 		'Dog Bandana',
+		'Pet Tee',
+		'Dog  Bandana',
 	])(
 		'%s is not clothing',
 		(name) => {

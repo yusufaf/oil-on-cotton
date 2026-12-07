@@ -37,7 +37,7 @@ const COUNTED = /\b((\d+|two|three|four|five|six)[- ]?(pack|pk)s?|(pack|set|box)
 // Clothing for pets is not clothing: "Pet T-Shirt", "Dog Bandana". Only a word right before the
 // garment makes it a pet's; a dog or cat elsewhere is a print ("Keith Haring Dog T-shirt").
 function forPets(before: string, noun: string): boolean {
-	return /\bpet $/i.test(before) || (/\bdog $/i.test(before) && /^bandanas?$/i.test(noun));
+	return /\bpet\s+$/i.test(before) || (/\bdog\s+$/i.test(before) && /^bandanas?$/i.test(noun));
 }
 
 // The noun that ends a product name says what it is: "Hat Pin" is a pin, "Pin Stripe Hat" a hat.
