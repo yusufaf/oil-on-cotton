@@ -101,8 +101,9 @@
   museum: Solomon R. Guggenheim Museum
   storeUrl: https://guggenheimstore.org
   platform: shopify
-  automation: pending
+  automation: auto
   affiliate: never
+  apparelCollections: [shop-by-category-apparel-accessories]
   terms:
     mainUrl: https://www.guggenheim.org/terms-conditions
     reviewedAt: "2026-12-01"

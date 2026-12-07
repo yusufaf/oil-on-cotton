@@ -8,12 +8,12 @@ colors:
   wall-met: "#3A5847"
   wall-lacma: "#40424E"
   wall-moma: "#4A3B34"
+  wall-guggenheim: "#513530"
   hall: "#B9B8B5"
   label: "#E9ECEB"
   label-hover: "#DEE3E1"
   ink: "#171B1A"
   plan-ink: "#22262A"
-  hatch: "#A6A5A2"
   rule: "#C9D0CE"
   on-wall: "#F1F3F2"
   on-wall-warm: "#F6F1F1"
@@ -145,6 +145,7 @@ Most rooms are contemporary museums whose merchandise reproduces in-copyright wo
 | wall-met | Bottle Green | 3.5G 3.4/3.0 | #3A5847 | 0.3 | 0.083 | 7.07:1 | The Met Store |
 | wall-lacma | Dark Payne's Gray | 6.5PB 2.8/1.5 | #40424E | 0.5 | 0.055 | 8.94:1 | LACMA Store |
 | wall-moma | Bone Brown | 5YR 2.6/1.5 | #4A3B34 | 0.2 | 0.048 | 9.58:1 | MoMA Design Store (hand-listed) |
+| wall-guggenheim | Hessian Brown | 10R 2.5/2.5 | #513530 | 0.3 | 0.045 | 9.91:1 | Guggenheim Store |
 | hall | Light Gull Gray | - | #B9B8B5 | - | 0.479 | ink 8.76:1 | Floor plan, room list |
 
 **Rules:**
@@ -152,7 +153,6 @@ Most rooms are contemporary museums whose merchandise reproduces in-copyright wo
 - **No brand colours.** No room uses its museum's own brand colour. Getty Blue, SFMOMA red and the Met's red are excluded.
 - **Label stock** (#E9ECEB) is a cool foam-board white. It is deliberately not a Ridgway colour, and **never cream**.
 - **Ink.** Ink (#171B1A) on label stock is 14.62:1. Plan walls use plan-ink (#22262A).
-- **Hatch** (#A6A5A2) draws the hatch lines of a closed room on the plan. Decorative only.
 - **Rules** (#C9D0CE) on label stock are decorative separators only (1.32:1). Never use them to carry meaning.
 - **Text colour.** No grey text on coloured walls. Text on a wall is on-wall at full strength, or on-wall-warm for red walls.
 
@@ -186,7 +186,7 @@ Pairing A won against B (Brygada 1918 + Familjen Grotesk) and C (Sofia Sans Extr
   - **Fixed layout, not data-driven.** Rooms come in three size classes: L (518 × 318), M (452 × 318) and S (about 240 × 232). Counts are shown as text.
   - **Shell.** The outer wall is 14px poché and the inner walls are 6px.
   - **Doorways.** A doorway is a gap in the wall. **No door-swing arcs**; they read as clip art.
-  - **Closed rooms.** A shop under terms review is a hatched "Closed" room.
+  - **Shops under terms review.** A shop under terms review is not drawn.
   - **Removed shops.** A shop taken down through `data/removals.yaml` leaves its room drawn empty, and is never named.
   - **Phones and tablets.** Wherever the page has less than 1100px of content width (the drawn plan's width), the rooms stack as a vertical corridor (enfilade) in plan order, at most 560px wide, with 6px walls between them. Each wall has one doorway on a single axis 32px in from the left, and the entrance is a gap in the top wall on the same axis. L, M and S rooms keep their class as heights of 208, 184 and 144px. The hall labels and empty rooms are not drawn.
   - **Home page.** The plan is the home page. The task test meant to gate it (5 people, timed, mobile first) was waived on 2026-11-05, so it has not been measured against the plain list home.
