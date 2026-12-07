@@ -34,15 +34,24 @@ const KINDS: [Garment | undefined, RegExp][] = [
 // A count of pieces makes a bundle wherever it sits: "3-Pack Crew Socks", "Set of 2 Bandanas".
 const COUNTED = /\b((\d+|two|three|four|five|six)[- ]?(pack|pk)s?|(pack|set|box) of (\d+|two|three|four|five|six))\b/i;
 
+// Clothing for pets is not clothing: "Pet T-Shirt", "Dog Bandana". Only a word right before the
+// garment makes it a pet's; a dog or cat elsewhere is a print ("Keith Haring Dog T-shirt").
+function forPets(before: string, noun: string): boolean {
+	return /\bpet $/i.test(before) || (/\bdog $/i.test(before) && /^bandanas?$/i.test(noun));
+}
+
 // The noun that ends a product name says what it is: "Hat Pin" is a pin, "Pin Stripe Hat" a hat.
-export function garmentOf(name: string): Garment | undefined {
+// Shops' names can hold doubled or non-breaking spaces; the patterns expect single spaces.
+export function garmentOf(rawName: string): Garment | undefined {
+	const name = rawName.replace(/\s+/g, ' ');
 	if (COUNTED.test(name)) return undefined;
-	let best: { kind: Garment | undefined; end: number } | undefined;
+	let best: { kind: Garment | undefined; start: number; end: number; noun: string } | undefined;
 	for (const [kind, pattern] of KINDS) {
 		for (const match of name.matchAll(pattern)) {
 			const end = match.index + match[0].length;
-			if (!best || end > best.end) best = { kind, end };
+			if (!best || end > best.end) best = { kind, start: match.index, end, noun: match[0] };
 		}
 	}
+	if (best && forPets(name.slice(0, best.start), best.noun)) return undefined;
 	return best?.kind;
 }
