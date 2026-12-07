@@ -1,10 +1,10 @@
 {
 	"getty": {
-		"lastAttempt": "2026-11-30T22:28:37.907Z",
-		"lastSuccess": "2026-11-30T22:28:37.907Z",
+		"lastAttempt": "2026-12-07T22:48:02.372Z",
+		"lastSuccess": "2026-12-07T22:48:02.372Z",
 		"status": "ok",
-		"requests": 113,
-		"items": 92,
+		"requests": 103,
+		"items": 89,
 		"skipped": {
 			"9357401050587": "2026-11-23T21:16:37.535Z",
 			"all-for-art-button-pouch-blue": "2026-11-23T21:16:37.535Z",
@@ -27,7 +27,7 @@
 			"bag-g-logo-cnvs-lg-getty": "2026-11-30T22:28:37.907Z",
 			"bag-g-logo-cnvs-mini-getty": "2026-11-30T22:28:37.907Z",
 			"bag-gnmtl-lotus-beaded-zip-coin-purse": "2026-11-23T21:16:37.535Z",
-			"bag-pleatd-blu-lg": "2026-11-09T19:46:29.075Z",
+			"bag-pleatd-blu-lg": "2026-12-07T22:48:02.372Z",
 			"bag-pleatd-grn-blu-mini": "2026-11-30T22:28:37.907Z",
 			"bag-pleatd-grn-blu-sm": "2026-11-30T22:28:37.907Z",
 			"bag-wht-pearls-beaded-zip-coin-purse": "2026-11-23T21:16:37.535Z",
@@ -116,7 +116,6 @@
 			"moustache-brooch": "2026-11-23T21:16:37.535Z",
 			"navy-miffy-keychain": "2026-11-23T21:16:37.535Z",
 			"neck-amphora-enamel-pin": "2026-11-23T21:16:37.535Z",
-			"patch-getty-villa-museum-iron-on": "2026-11-23T21:16:37.535Z",
 			"phne-crd-charm-crystl": "2026-11-23T21:16:37.535Z",
 			"phne-crd-charm-gld-tn-chain": "2026-11-23T21:16:37.535Z",
 			"photography-and-the-black-arts-movement-exhibition-tote-bag": "2026-11-23T21:16:37.535Z",
@@ -183,11 +182,11 @@
 		}
 	},
 	"guggenheim": {
-		"lastAttempt": "2026-12-07T01:20:06.595Z",
-		"lastSuccess": "2026-12-07T01:20:06.595Z",
+		"lastAttempt": "2026-12-07T22:48:02.372Z",
+		"lastSuccess": "2026-12-07T22:48:02.372Z",
 		"status": "ok",
-		"requests": 153,
-		"items": 92,
+		"requests": 99,
+		"items": 91,
 		"skipped": {
 			"art-icons-drawstring-bag": "2026-12-07T01:20:06.595Z",
 			"art-is-life-keychain": "2026-12-07T01:20:06.595Z",
@@ -208,6 +207,7 @@
 			"gemstone-tri-shape-drop-earrings": "2026-12-07T01:20:06.595Z",
 			"grrrrrrrrrrr-lapel-pin": "2026-12-07T01:20:06.595Z",
 			"grrrrrrrrrrr-patch": "2026-12-07T01:20:06.595Z",
+			"grrrrrrrrrrr-pet-t-shirt": "2026-12-07T22:48:02.372Z",
 			"grrrrrrrrrrr-tote": "2026-12-07T01:20:06.595Z",
 			"guggenheim-constellation-tote-bag-new-york-black": "2026-12-07T01:20:06.595Z",
 			"guggenheim-constellation-tote-bag-new-york-natural": "2026-12-07T01:20:06.595Z",
@@ -246,8 +246,8 @@
 		}
 	},
 	"lacma": {
-		"lastAttempt": "2026-11-30T22:28:37.907Z",
-		"lastSuccess": "2026-11-30T22:28:37.907Z",
+		"lastAttempt": "2026-12-07T22:48:02.372Z",
+		"lastSuccess": "2026-12-07T22:48:02.372Z",
 		"status": "ok",
 		"requests": 30,
 		"items": 27,
@@ -256,11 +256,11 @@
 		}
 	},
 	"met": {
-		"lastAttempt": "2026-12-06T00:27:05.958Z",
-		"lastSuccess": "2026-12-06T00:27:05.958Z",
+		"lastAttempt": "2026-12-07T22:48:02.372Z",
+		"lastSuccess": "2026-12-07T22:48:02.372Z",
 		"status": "ok",
-		"requests": 204,
-		"items": 118,
+		"requests": 123,
+		"items": 115,
 		"skipped": {
 			"alto-saxophone-pin-80061325": "2026-12-06T00:27:05.958Z",
 			"beast-of-basel-enamel-pin-80061396": "2026-12-06T00:27:05.958Z",
@@ -306,6 +306,7 @@
 			"monet-sunflowers-enamel-pin-80060752": "2026-12-06T00:27:05.958Z",
 			"monet-sunflowers-folding-hand-fan-80062020": "2026-12-06T00:27:05.958Z",
 			"monet-water-lilies-tote-80055057": "2026-12-06T00:27:05.958Z",
+			"museum-favorites-men-s-sock-gift-set-80059766": "2026-12-07T22:48:02.372Z",
 			"musical-motifs-beaded-bag-charm-80061569": "2026-12-06T00:27:05.958Z",
 			"new-york-new-york-key-chain-80059063": "2026-12-06T00:27:05.958Z",
 			"painters-palette-enamel-pin-80061017": "2026-12-06T00:27:05.958Z",
@@ -340,17 +341,19 @@
 			"vera-springtime-in-central-park-tote-80055304": "2026-12-06T00:27:05.958Z",
 			"william-enamel-pin-80060972": "2026-12-06T00:27:05.958Z",
 			"william-key-chain-80061720": "2026-12-06T00:27:05.958Z",
+			"william-morris-marigold-motifs-necktie-and-pocket-square-gift-set-black-80060891": "2026-12-07T22:48:02.372Z",
+			"william-morris-marigold-motifs-necktie-and-pocket-square-gift-set-blue-80060892": "2026-12-07T22:48:02.372Z",
 			"william-morris-pomegranate-cotton-and-silk-pocket-square-80058983": "2026-12-06T00:27:05.958Z",
 			"william-morris-strawberry-thief-folding-hand-fan-80062022": "2026-12-06T00:27:05.958Z",
 			"winged-runner-enamel-pin-80061427": "2026-12-06T00:27:05.958Z"
 		}
 	},
 	"whitney": {
-		"lastAttempt": "2026-11-30T22:28:37.907Z",
-		"lastSuccess": "2026-11-30T22:28:37.907Z",
+		"lastAttempt": "2026-12-07T22:48:02.372Z",
+		"lastSuccess": "2026-12-07T22:48:02.372Z",
 		"status": "ok",
-		"requests": 112,
-		"items": 97,
+		"requests": 107,
+		"items": 94,
 		"skipped": {
 			"artista-emergente-enamel-pin": "2026-11-23T21:16:37.535Z",
 			"artista-emergente-tote": "2026-11-23T21:16:37.535Z",
@@ -387,7 +390,6 @@
 			"honeydew-necklace": "2026-11-23T21:16:37.535Z",
 			"kiki-smith-silver-bee-pin-small": "2026-11-23T21:16:37.535Z",
 			"malachite-and-diamond-necklace": "2026-11-23T21:16:37.535Z",
-			"malachite-and-diamond-signet-ring": "2026-11-23T21:16:37.535Z",
 			"medium-seamless-hops": "2026-11-16T19:33:25.460Z",
 			"medusa-drop-earrings": "2026-11-16T19:33:25.460Z",
 			"melted-mariner-chain-bracelet": "2026-11-23T21:16:37.535Z",
