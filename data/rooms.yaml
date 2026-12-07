@@ -16,3 +16,6 @@
 
 - id: met
   lede: Scarves outnumber every other kind of piece among the {count} here, which are priced from {min} to {max}.
+
+- id: guggenheim
+  lede: Prices for the {count} pieces here run from {min} to {max}. This is the only room with onesies for babies.

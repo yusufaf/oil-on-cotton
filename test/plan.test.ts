@@ -4,13 +4,11 @@ import { describe, expect, it } from 'vitest';
 import type { CatalogItem } from '../src/lib/catalog';
 import { museumSchema, type Museum } from '../src/lib/museums';
 import {
-	CLOSED,
 	DOORS,
 	ENTRANCE,
 	INNER_WALL,
 	SHELL,
 	SLOTS,
-	closedLine,
 	homeRooms,
 	placeRooms,
 	planOrder,
@@ -36,7 +34,7 @@ const ids = (rooms: { museum: Museum }[]) => rooms.map((r) => r.museum.id);
 
 const fullHall = (): Hall =>
 	homeRooms(
-		[museum('getty', 'auto'), museum('whitney', 'auto'), museum('lacma', 'auto'), museum('met', 'manual'), museum('moma', 'manual'), museum('brooklyn', 'pending')],
+		[museum('getty', 'auto'), museum('whitney', 'auto'), museum('lacma', 'auto'), museum('met', 'manual'), museum('moma', 'manual'), museum('guggenheim', 'auto'), museum('brooklyn', 'pending')],
 		[...pieces('getty', 9), ...pieces('whitney', 9), ...pieces('lacma', 9)],
 		new Set(),
 	);
@@ -55,20 +53,15 @@ describe('homeRooms', () => {
 		]);
 	});
 
-	it('puts pending shops in closed and leaves excluded shops out', () => {
+	it('leaves pending and excluded shops off the plan', () => {
 		const hall = homeRooms([museum('getty', 'auto'), museum('brooklyn', 'pending'), museum('aic', 'excluded')], [], new Set());
 		expect(ids(hall.open)).toEqual(['getty']);
-		expect(hall.closed.map((m) => m.id)).toEqual(['brooklyn']);
+		expect(Object.keys(hall)).toEqual(['open']);
 	});
 
-	it('leaves removed shops out of the open list and out of closed', () => {
-		const hall = homeRooms(
-			[museum('getty', 'auto'), museum('lacma', 'auto'), museum('brooklyn', 'pending')],
-			pieces('getty', 8),
-			new Set(['lacma', 'brooklyn']),
-		);
+	it('leaves removed shops out of the open list', () => {
+		const hall = homeRooms([museum('getty', 'auto'), museum('lacma', 'auto')], pieces('getty', 8), new Set(['lacma']));
 		expect(ids(hall.open)).toEqual(['getty']);
-		expect(hall.closed).toEqual([]);
 	});
 });
 
@@ -77,12 +70,6 @@ describe('room copy', () => {
 		const [getty, met] = homeRooms([museum('getty', 'auto'), museum('met', 'manual')], pieces('getty', 92), new Set()).open;
 		expect(roomMeta(getty)).toBe('92 pieces · Walls: getty wall');
 		expect(roomMeta(met)).toBe('Walls: met wall');
-	});
-
-	it('joins two or three museums the British way', () => {
-		const [a, b, c] = [museum('a', 'pending', 'A'), museum('b', 'pending', 'B'), museum('c', 'pending', 'C')];
-		expect(closedLine([a, b])).toBe('A and B, while we read their terms');
-		expect(closedLine([a, b, c])).toBe('A, B and C, while we read their terms');
 	});
 });
 
@@ -94,7 +81,7 @@ describe('placeRooms', () => {
 			['lacma', 'room'],
 			['met', 'shop'],
 			['moma', 'shop'],
-			[CLOSED, 'closed'],
+			['guggenheim', 'shop'],
 		]);
 	});
 
@@ -105,22 +92,17 @@ describe('placeRooms', () => {
 		expect(lacma).toEqual({ kind: 'empty', slot: lacma.slot });
 	});
 
-	it('leaves the closed room empty when nothing is pending', () => {
-		const placed = placeRooms({ ...fullHall(), closed: [] });
-		expect(placed.find((p) => p.slot.holds === CLOSED)?.kind).toBe('empty');
-	});
-
 	it('refuses an open shop that has no room on the plan', () => {
 		const hall = fullHall();
 		hall.open.push({ museum: museum('brooklyn', 'auto'), count: 0, linked: false });
 		expect(() => placeRooms(hall)).toThrow(/no room for: brooklyn/);
 	});
 
-	it('lists placed shops in plan order, skipping closed and empty', () => {
+	it('lists placed shops in plan order, skipping empty slots', () => {
 		const hall = fullHall();
 		hall.open.reverse();
 		hall.open = hall.open.filter((r) => r.museum.id !== 'met');
-		expect(ids(planOrder(placeRooms(hall)))).toEqual(['getty', 'whitney', 'lacma', 'moma']);
+		expect(ids(planOrder(placeRooms(hall)))).toEqual(['getty', 'whitney', 'lacma', 'moma', 'guggenheim']);
 	});
 
 	it('places every open shop in the real data exactly once', () => {

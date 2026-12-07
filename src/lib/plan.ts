@@ -10,11 +10,10 @@ export interface HomeRoom {
 
 export interface Hall {
 	open: HomeRoom[];
-	closed: Museum[];
 }
 
-// The shops the hall shows: open ones in input order, linked when they have a room page, and
-// pending ones as closed. A removed shop is in neither.
+// The shops the hall shows: open ones in input order, linked when they have a room page. A shop
+// under terms review is not drawn, and a removed shop is left out.
 export function homeRooms(museums: Museum[], items: CatalogItem[], removed: Set<string>): Hall {
 	const built = new Set(roomMuseums(museums, items).map((m) => m.id));
 	return {
@@ -25,16 +24,11 @@ export function homeRooms(museums: Museum[], items: CatalogItem[], removed: Set<
 				count: items.filter((i) => i.museum === m.id).length,
 				linked: built.has(m.id),
 			})),
-		closed: museums.filter((m) => m.automation === 'pending' && !removed.has(m.id)),
 	};
 }
 
 export function roomMeta(room: HomeRoom): string {
 	return `${room.linked ? `${room.count} pieces · ` : ''}Walls: ${room.museum.wall.name}`;
-}
-
-export function closedLine(closed: Museum[]): string {
-	return `${new Intl.ListFormat('en-GB').format(closed.map((m) => m.museum))}, while we read their terms`;
 }
 
 export type SizeClass = 'L' | 'M' | 'S';
@@ -51,8 +45,6 @@ export interface Slot extends Box {
 	size: SizeClass;
 }
 
-export const CLOSED = 'closed';
-
 // DESIGN.md, Floor plan: a fixed layout from the approved spike, in CSS px. Each slot names the
 // shop it holds, so the weekly data never moves a room.
 export const SHELL = { w: 1100, h: 560, wall: 14 };
@@ -64,7 +56,7 @@ export const SLOTS: Slot[] = [
 	{ holds: 'lacma', size: 'S', x: 8, y: 320, w: 250, h: 232 },
 	{ holds: 'met', size: 'S', x: 252, y: 320, w: 274, h: 232 },
 	{ holds: 'moma', size: 'S', x: 640, y: 320, w: 240, h: 232 },
-	{ holds: CLOSED, size: 'S', x: 874, y: 320, w: 218, h: 232 },
+	{ holds: 'guggenheim', size: 'S', x: 874, y: 320, w: 218, h: 232 },
 ];
 
 export const DOORS: Box[] = [
@@ -88,7 +80,6 @@ export const LABELS: { text: string; box: Box }[] = [
 export type Placed =
 	| { kind: 'room'; slot: Slot; room: HomeRoom }
 	| { kind: 'shop'; slot: Slot; room: HomeRoom }
-	| { kind: 'closed'; slot: Slot; closed: Museum[] }
 	| { kind: 'empty'; slot: Slot };
 
 // One entry per slot, in SLOTS order. A removed shop leaves its room empty, so the shop is
@@ -99,7 +90,6 @@ export function placeRooms(hall: Hall): Placed[] {
 		throw new Error(`The floor plan has no room for: ${missing.join(', ')}. Draw one in SLOTS in src/lib/plan.ts.`);
 	const open = new Map(hall.open.map((r) => [r.museum.id, r]));
 	return SLOTS.map((slot): Placed => {
-		if (slot.holds === CLOSED) return hall.closed.length > 0 ? { kind: 'closed', slot, closed: hall.closed } : { kind: 'empty', slot };
 		const room = open.get(slot.holds);
 		if (!room) return { kind: 'empty', slot };
 		return room.linked ? { kind: 'room', slot, room } : { kind: 'shop', slot, room };
