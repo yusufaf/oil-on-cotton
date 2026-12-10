@@ -1,3 +1,5 @@
+import { GARMENT_NOUNS } from './garment-nouns.ts';
+
 // Any mention of children in a name. Ingest uses it to read bare numbers as kids' sizes.
 // "Baby Blue" is a colour, not an age.
 export const CHILDRENS =
@@ -7,8 +9,9 @@ export const CHILDRENS =
 // the name or sits right before the garment ("Kids Socks", "Youth T-Shirt"). "Socks That Support
 // Youth Sports" and "Sweet Dreams, Baby! Baseball Hat" are adult pieces.
 const CHILDREN_WORD = String.raw`(kids?|kid['’]s|youth|baby(?! (blue|pink|yellow|green))|toddlers?|infants?|children['’]?s?)`;
-const GARMENT_WORD = String.raw`(t-?shirts?|tees?|shirts?|hats?|caps?|beanies?|socks?|onesies?|hoodies?|sweatshirts?|crewnecks?|sweaters?|cardigans?|jackets?|dresses?|tank tops?|camisoles?|tops?|pajamas?|pyjamas?|pjs?)`;
-const FOR_CHILDREN = new RegExp(String.raw`^${CHILDREN_WORD}\b|\b${CHILDREN_WORD}\s+${GARMENT_WORD}\b`, 'i');
+// Every noun the classifier knows, and a bare "top", which it does not: "Kids Top Hat".
+const GARMENT_WORD = String.raw`(${GARMENT_NOUNS.map(([, pattern]) => pattern.source).join('|')}|tops?\b)`;
+const FOR_CHILDREN = new RegExp(String.raw`^${CHILDREN_WORD}\b|\b${CHILDREN_WORD}\s+${GARMENT_WORD}`, 'i');
 
 // Size labels as ingest/sizes.ts writes them: "Kids 8", "Youth S", "Toddler M", "2T", "6M",
 // "6-12 months", "4Y".
@@ -20,5 +23,6 @@ export function isChildSize(label: string): boolean {
 
 export function isForChildren(name: string, sizes: { label: string }[]): boolean {
 	const sized = sizes.filter((s) => s.label !== 'One size');
-	return FOR_CHILDREN.test(name) || (sized.length > 0 && sized.every((s) => isChildSize(s.label)));
+	// Shops' names can hold doubled or non-breaking spaces; the patterns expect single spaces.
+	return FOR_CHILDREN.test(name.replace(/\s+/g, ' ')) || (sized.length > 0 && sized.every((s) => isChildSize(s.label)));
 }

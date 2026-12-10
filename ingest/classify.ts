@@ -1,30 +1,9 @@
-import type { garments } from '../src/lib/catalog.ts';
+import { GARMENT_NOUNS, type Garment } from '../src/lib/garment-nouns.ts';
 
-export type Garment = (typeof garments)[number];
-
-// Earlier entries win when two patterns end at the same place: "hooded sweatshirt" is a hoodie,
-// "t-shirt" is a tee, not a shirt, and a knitted crewneck is a sweater, not a sweatshirt.
 // `undefined` marks things that are not clothing. A set or pack that ends a name is a bundle
 // ("Necktie and Pocket Square Gift Set"), not one garment, except a pajama set.
-const KINDS: [Garment | undefined, RegExp][] = [
-	['hoodie', /\b(hoodie|hoody|hooded (sweatshirt|pullover))\b/gi],
-	// A pajama set is one garment, however it is spelt out: "Flannel Pajama Shorts Set".
-	['sleepwear', /\b(pajamas?|pyjamas?|pjs?)( ((shirt|top|tee|t-shirt|pant|short|bottom)s?|&|and))* sets?\b/gi],
-	['sleepwear', /\b((pajamas?|pyjamas?|pjs)( (set|shirt|top|tee|t-shirt|pants|shorts))?|pj (set|shirt|top|tee|t-shirt|pants|shorts))s?\b/gi],
-	['top', /\b(tank top|camisole|crop top)s?\b/gi],
-	['tee', /\b(t-?shirt|tee|long ?sleeve)s?\b/gi],
-	['sweater', /\b(sweater|cardigan|jumper|knit(ted)?\b[\w ]*?\b(crewneck|crew neck|pullover))s?\b/gi],
-	['sweatshirt', /\b(sweatshirt|crewneck|crew neck|quarter-zip|pullover)s?\b/gi],
-	['jacket', /\b(jacket|coat|vest|kimono|robe)s?\b/gi],
-	['dress', /\b(dress|dresses|skirt)s?\b/gi],
-	['shirt', /\b(shirt|button-?down|blouse|polo)s?\b/gi],
-	['hat', /\b(hat|cap|beanie|visor)s?\b/gi],
-	['scarf', /\b(scarf|scarves|bandana|shawl|neckerchief|kerchief)s?\b/gi],
-	['socks', /\b(sock|socks)\b/gi],
-	// Not hair ties, and not tie-dye.
-	['tie', /(?<!hair )\b(tie|necktie|bow tie)s?\b(?![- ]?dye)/gi],
-	['gloves', /(?<!(oven|garden|gardening) )\b(gloves?|mittens?)\b/gi],
-	['onesie', /\b(onesies?)\b/gi],
+export const KINDS: [Garment | undefined, RegExp][] = [
+	...GARMENT_NOUNS,
 	[
 		undefined,
 		/\b(key ?chain|keyring|pin|patch|magnet|ornament|tote|bag|pouch|backpack|mug|book|card|puzzle|toy|plush|crown|umbrella|wallet|earring|necklace|bracelet|brooch|sunglasses|set|pack|clip|bar|kit)(e?s)?\b/gi,
