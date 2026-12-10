@@ -30,7 +30,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:10228117864640",
@@ -62,7 +62,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:10228224098496",
@@ -94,7 +94,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:10271032574144",
@@ -122,7 +122,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:10271032705216",
@@ -150,7 +150,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:10271032770752",
@@ -178,7 +178,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:10284295684288",
@@ -207,7 +207,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:10295005085888",
@@ -235,7 +235,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-11-02T19:28:24.401Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:10313637232832",
@@ -263,7 +263,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-11-09T19:46:29.075Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:10313647194304",
@@ -291,7 +291,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-11-09T19:46:29.075Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:10317110542528",
@@ -319,7 +319,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-11-23T21:16:37.535Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:10365157769408",
@@ -347,7 +347,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-11-30T22:28:37.907Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:2411138154573",
@@ -363,10 +363,10 @@
 		"sizes": [
 			{
 				"label": "One size",
-				"available": true
+				"available": false
 			}
 		],
-		"available": true,
+		"available": false,
 		"productType": "APPAREL",
 		"tags": [
 			"2025 holiday",
@@ -392,7 +392,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:295259617",
@@ -432,7 +432,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:4848987013197",
@@ -471,7 +471,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:4850117574733",
@@ -517,7 +517,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:595797764",
@@ -569,7 +569,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:5969697702080",
@@ -644,7 +644,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:7385184043200",
@@ -703,7 +703,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8032247283904",
@@ -758,7 +758,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8032247480512",
@@ -775,7 +775,7 @@
 		"sizes": [
 			{
 				"label": "S",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "M",
@@ -815,7 +815,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8107359862976",
@@ -853,7 +853,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-11-02T19:28:24.401Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8107365400768",
@@ -891,7 +891,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-11-02T19:28:24.401Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8133588156608",
@@ -943,7 +943,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8197705957568",
@@ -987,7 +987,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8252278538432",
@@ -1043,7 +1043,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8273829691584",
@@ -1079,7 +1079,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8286350999744",
@@ -1128,7 +1128,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8306839879872",
@@ -1163,7 +1163,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8309393948864",
@@ -1215,7 +1215,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8349216374976",
@@ -1259,7 +1259,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8349224894656",
@@ -1307,7 +1307,7 @@
 			"pirate"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8349224927424",
@@ -1350,7 +1350,7 @@
 			"pirate"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8349224960192",
@@ -1400,7 +1400,7 @@
 			"Sale Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8349224992960",
@@ -1458,7 +1458,7 @@
 			"woodland"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8349225091264",
@@ -1509,7 +1509,7 @@
 			"Valentine 2026"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8349271032000",
@@ -1564,7 +1564,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8349271064768",
@@ -1616,7 +1616,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8363624366272",
@@ -1651,43 +1651,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
-	},
-	{
-		"id": "getty:8363628462272",
-		"museum": "getty",
-		"handle": "colorblock-knit-gloves-green-blue",
-		"url": "https://shop.getty.edu/products/colorblock-knit-gloves-green-blue",
-		"name": "Colorblock Knit Gloves - Green/ Blue",
-		"garment": "gloves",
-		"price": {
-			"min": 3500,
-			"max": 3500
-		},
-		"sizes": [
-			{
-				"label": "One size",
-				"available": false
-			}
-		],
-		"available": false,
-		"productType": "APPAREL",
-		"tags": [
-			"2025 holiday",
-			"Apparel & Accessories",
-			"cool blue",
-			"hawke",
-			"holiday 2025",
-			"holiday 2026",
-			"Holiday Glam",
-			"Sale Apparel",
-			"style makers",
-			"trendsetter",
-			"VIP Preview 2025",
-			"Winter Apparel"
-		],
-		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8363628495040",
@@ -1721,7 +1685,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-11-02T19:28:24.401Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8367026733248",
@@ -1756,7 +1720,7 @@
 			"VIP Preview 2025"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:83855278089",
@@ -1830,7 +1794,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8388538597568",
@@ -1878,7 +1842,7 @@
 			"Wholesale"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8389266342080",
@@ -1922,7 +1886,7 @@
 			"Winter Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8398712963264",
@@ -1958,7 +1922,7 @@
 			"van huysum"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8398830239936",
@@ -1984,7 +1948,7 @@
 			"poetcore"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8398830305472",
@@ -2016,7 +1980,7 @@
 			"woodland"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8399598977216",
@@ -2046,7 +2010,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8399599009984",
@@ -2075,34 +2039,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
-	},
-	{
-		"id": "getty:8399599075520",
-		"museum": "getty",
-		"handle": "scarf-wool-tiger-bush",
-		"url": "https://shop.getty.edu/products/scarf-wool-tiger-bush",
-		"name": "Tiger & Bush Wool Scarf",
-		"garment": "scarf",
-		"price": {
-			"min": 3500,
-			"max": 3500
-		},
-		"sizes": [
-			{
-				"label": "One size",
-				"available": false
-			}
-		],
-		"available": false,
-		"productType": "APPAREL",
-		"tags": [
-			"hawke",
-			"holiday 2026",
-			"style makers"
-		],
-		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8399599108288",
@@ -2136,7 +2073,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8399599141056",
@@ -2152,10 +2089,10 @@
 		"sizes": [
 			{
 				"label": "One size",
-				"available": true
+				"available": false
 			}
 		],
-		"available": true,
+		"available": false,
 		"productType": "APPAREL",
 		"tags": [
 			"hawke",
@@ -2163,41 +2100,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
-	},
-	{
-		"id": "getty:8399649734848",
-		"museum": "getty",
-		"handle": "scarlet-red-scarf-tie",
-		"url": "https://shop.getty.edu/products/scarlet-red-scarf-tie",
-		"name": "Scarlet Red Scarf Tie",
-		"garment": "tie",
-		"price": {
-			"min": 3000,
-			"max": 3000
-		},
-		"sizes": [
-			{
-				"label": "One size",
-				"available": false
-			}
-		],
-		"available": false,
-		"productType": "APPAREL",
-		"tags": [
-			"adornments and attire",
-			"artistic adornments",
-			"crimson and cupid",
-			"hawke",
-			"holiday 2026",
-			"poetcore",
-			"style makers",
-			"Valentine 2026",
-			"valentine 2027",
-			"vday sale 2026"
-		],
-		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8408894570688",
@@ -2233,7 +2136,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8408897061056",
@@ -2264,7 +2167,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8417059635392",
@@ -2297,7 +2200,7 @@
 			"vday sale 2026"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8497704698048",
@@ -2329,7 +2232,7 @@
 			"socks"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8497728323776",
@@ -2365,7 +2268,7 @@
 			"van gogh"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8498675941568",
@@ -2398,7 +2301,7 @@
 			"museum devotee"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8498678956224",
@@ -2429,7 +2332,7 @@
 			"museum devotee"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8498679120064",
@@ -2459,7 +2362,7 @@
 			"museum devotee"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8498679251136",
@@ -2490,7 +2393,7 @@
 			"museum devotee"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8498679513280",
@@ -2521,7 +2424,7 @@
 			"mythology"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8536555749568",
@@ -2567,7 +2470,7 @@
 			"Villa"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8544001622208",
@@ -2602,7 +2505,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8544001654976",
@@ -2637,7 +2540,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8587813355712",
@@ -2666,7 +2569,7 @@
 			"holiday 2026"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8598372450496",
@@ -2694,7 +2597,7 @@
 			"Pride"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8617257631936",
@@ -2724,7 +2627,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8617257697472",
@@ -2755,7 +2658,7 @@
 			"repurposed"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8617257763008",
@@ -2788,7 +2691,7 @@
 			"repurposed"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8617257992384",
@@ -2820,7 +2723,7 @@
 			"repurposed"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8617258221760",
@@ -2853,7 +2756,7 @@
 			"Sale Apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8617258254528",
@@ -2887,7 +2790,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8617258287296",
@@ -2916,7 +2819,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8648627519680",
@@ -2947,7 +2850,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8648627683520",
@@ -2979,7 +2882,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8648635089088",
@@ -3011,7 +2914,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8648635121856",
@@ -3045,7 +2948,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8648635154624",
@@ -3077,7 +2980,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8648637808832",
@@ -3088,7 +2991,8 @@
 		"garment": "tee",
 		"price": {
 			"min": 3500,
-			"max": 3500
+			"max": 3500,
+			"compareAt": 4500
 		},
 		"sizes": [
 			{
@@ -3132,7 +3036,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8648637841600",
@@ -3143,7 +3047,8 @@
 		"garment": "tee",
 		"price": {
 			"min": 3500,
-			"max": 3500
+			"max": 3500,
+			"compareAt": 4500
 		},
 		"sizes": [
 			{
@@ -3160,7 +3065,7 @@
 			},
 			{
 				"label": "L",
-				"available": false
+				"available": true
 			},
 			{
 				"label": "XL",
@@ -3187,7 +3092,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8648637972672",
@@ -3198,7 +3103,8 @@
 		"garment": "tee",
 		"price": {
 			"min": 3500,
-			"max": 3500
+			"max": 3500,
+			"compareAt": 4500
 		},
 		"sizes": [
 			{
@@ -3243,7 +3149,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8648638038208",
@@ -3254,7 +3160,8 @@
 		"garment": "tee",
 		"price": {
 			"min": 3000,
-			"max": 3000
+			"max": 3000,
+			"compareAt": 3500
 		},
 		"sizes": [
 			{
@@ -3290,7 +3197,7 @@
 			"young creator"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8648638070976",
@@ -3301,7 +3208,8 @@
 		"garment": "tee",
 		"price": {
 			"min": 3500,
-			"max": 3500
+			"max": 3500,
+			"compareAt": 4500
 		},
 		"sizes": [
 			{
@@ -3346,7 +3254,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8659393937600",
@@ -3378,7 +3286,7 @@
 			"new arrivals apparel"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8663206428864",
@@ -3422,7 +3330,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8714436477120",
@@ -3451,7 +3359,7 @@
 			"valentine 2027"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8730741571776",
@@ -3480,7 +3388,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8748546130112",
@@ -3510,7 +3418,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "getty:8748546162880",
@@ -3540,7 +3448,7 @@
 			"style makers"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:10018221916409",
@@ -3569,7 +3477,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:10039540613369",
@@ -3590,7 +3498,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:10055290454265",
@@ -3611,7 +3519,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:10055290519801",
@@ -3632,7 +3540,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:10055317258489",
@@ -3673,7 +3581,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261244260601",
@@ -3694,7 +3602,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261244358905",
@@ -3715,7 +3623,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261244457209",
@@ -3736,7 +3644,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261244588281",
@@ -3757,7 +3665,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261244686585",
@@ -3778,7 +3686,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261244817657",
@@ -3799,7 +3707,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261244915961",
@@ -3820,7 +3728,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261245014265",
@@ -3853,7 +3761,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261245079801",
@@ -3886,7 +3794,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261245243641",
@@ -3919,7 +3827,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261245341945",
@@ -3952,7 +3860,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261245440249",
@@ -3993,7 +3901,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15261249667321",
@@ -4026,7 +3934,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15291644772601",
@@ -4063,7 +3971,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:15291644903673",
@@ -4096,7 +4004,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:8944903291129",
@@ -4133,7 +4041,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:8944903356665",
@@ -4166,7 +4074,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:8944905355513",
@@ -4187,7 +4095,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:8944905519353",
@@ -4208,7 +4116,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091291939065",
@@ -4241,7 +4149,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091292561657",
@@ -4278,7 +4186,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091292725497",
@@ -4311,7 +4219,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091293184249",
@@ -4352,7 +4260,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091293315321",
@@ -4389,7 +4297,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091293348089",
@@ -4426,7 +4334,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091293380857",
@@ -4467,7 +4375,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091293413625",
@@ -4504,7 +4412,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091293577465",
@@ -4541,7 +4449,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091293610233",
@@ -4574,7 +4482,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091293643001",
@@ -4611,7 +4519,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091293675769",
@@ -4648,7 +4556,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091293839609",
@@ -4673,7 +4581,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091293970681",
@@ -4710,7 +4618,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294068985",
@@ -4747,7 +4655,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294167289",
@@ -4784,7 +4692,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294200057",
@@ -4821,7 +4729,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294232825",
@@ -4858,7 +4766,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294265593",
@@ -4891,7 +4799,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294331129",
@@ -4932,7 +4840,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294429433",
@@ -4969,7 +4877,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294560505",
@@ -5006,7 +4914,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294593273",
@@ -5043,7 +4951,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294626041",
@@ -5080,7 +4988,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294658809",
@@ -5101,7 +5009,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294691577",
@@ -5138,7 +5046,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294724345",
@@ -5175,7 +5083,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294789881",
@@ -5212,7 +5120,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294822649",
@@ -5249,7 +5157,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294855417",
@@ -5286,7 +5194,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294888185",
@@ -5319,40 +5227,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
-	},
-	{
-		"id": "guggenheim:9091294920953",
-		"museum": "guggenheim",
-		"handle": "grrrrrrrrrrr-pet-t-shirt",
-		"url": "https://guggenheimstore.org/products/grrrrrrrrrrr-pet-t-shirt",
-		"name": "GRRRRRRRRRRR!! Pet T-Shirt",
-		"garment": "tee",
-		"price": {
-			"min": 3800,
-			"max": 3800
-		},
-		"sizes": [
-			{
-				"label": "XS",
-				"available": false
-			},
-			{
-				"label": "S",
-				"available": false
-			},
-			{
-				"label": "M",
-				"available": true
-			},
-			{
-				"label": "L",
-				"available": true
-			}
-		],
-		"available": true,
-		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091294986489",
@@ -5389,7 +5264,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091295019257",
@@ -5426,7 +5301,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091295084793",
@@ -5463,7 +5338,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091295150329",
@@ -5488,7 +5363,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091295183097",
@@ -5513,7 +5388,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091295215865",
@@ -5550,7 +5425,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091295248633",
@@ -5575,7 +5450,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091295281401",
@@ -5612,7 +5487,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091295314169",
@@ -5649,7 +5524,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091295346937",
@@ -5674,7 +5549,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091295379705",
@@ -5711,7 +5586,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091295412473",
@@ -5748,7 +5623,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091301310713",
@@ -5769,7 +5644,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091310813433",
@@ -5790,7 +5665,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091314123001",
@@ -5811,7 +5686,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091314352377",
@@ -5832,7 +5707,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091314385145",
@@ -5853,7 +5728,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091316809977",
@@ -5874,7 +5749,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091319300345",
@@ -5895,7 +5770,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091319726329",
@@ -5916,7 +5791,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091319791865",
@@ -5937,7 +5812,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091320054009",
@@ -5958,7 +5833,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091321364729",
@@ -5979,7 +5854,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091326050553",
@@ -6000,7 +5875,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091326181625",
@@ -6021,7 +5896,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091326214393",
@@ -6042,7 +5917,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091326640377",
@@ -6063,7 +5938,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091326705913",
@@ -6084,7 +5959,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091326902521",
@@ -6105,7 +5980,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091327033593",
@@ -6126,7 +6001,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091328049401",
@@ -6147,7 +6022,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091328180473",
@@ -6168,7 +6043,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091328737529",
@@ -6189,7 +6064,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091328901369",
@@ -6210,7 +6085,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091328934137",
@@ -6231,7 +6106,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "guggenheim:9091328966905",
@@ -6252,7 +6127,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-07T01:20:06.595Z",
-		"checkedAt": "2026-12-07T01:20:06.595Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:1435281752167",
@@ -6284,7 +6159,7 @@
 			},
 			{
 				"label": "XL",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "2XL",
@@ -6294,7 +6169,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:15554343534777",
@@ -6316,7 +6191,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-11-30T22:28:37.907Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:2120389099623",
@@ -6358,7 +6233,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:6281932996793",
@@ -6380,7 +6255,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7423051497657",
@@ -6418,7 +6293,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7468016763065",
@@ -6464,7 +6339,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7592085422265",
@@ -6486,7 +6361,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7592085520569",
@@ -6508,7 +6383,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7610344538297",
@@ -6536,7 +6411,7 @@
 			},
 			{
 				"label": "L",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "XL",
@@ -6550,7 +6425,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7630427717817",
@@ -6592,7 +6467,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7743876137145",
@@ -6630,7 +6505,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7866709639353",
@@ -6668,7 +6543,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7952091316409",
@@ -6690,7 +6565,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7967186059449",
@@ -6712,7 +6587,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7967187534009",
@@ -6734,7 +6609,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:7969658011833",
@@ -6776,7 +6651,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:8027374583993",
@@ -6798,7 +6673,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:8027374780601",
@@ -6820,7 +6695,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:8057791152313",
@@ -6856,13 +6731,13 @@
 			},
 			{
 				"label": "2XL",
-				"available": true
+				"available": false
 			}
 		],
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:8068127326393",
@@ -6884,7 +6759,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:8085580415161",
@@ -6930,7 +6805,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:8085581267129",
@@ -6958,7 +6833,7 @@
 			},
 			{
 				"label": "XL",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "2XL",
@@ -6968,7 +6843,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:8222287855801",
@@ -6998,7 +6873,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:8222324031673",
@@ -7020,7 +6895,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:8237341933753",
@@ -7042,7 +6917,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-11-09T19:46:29.075Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:8237343178937",
@@ -7064,7 +6939,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "lacma:8533817865",
@@ -7106,7 +6981,7 @@
 		"available": true,
 		"productType": "Apparel",
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:11224",
@@ -7127,7 +7002,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:11230",
@@ -7148,7 +7023,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:11239",
@@ -7164,12 +7039,12 @@
 		"sizes": [
 			{
 				"label": "One size",
-				"available": true
+				"available": false
 			}
 		],
-		"available": true,
+		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:11245",
@@ -7190,7 +7065,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:11257",
@@ -7211,7 +7086,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:11290",
@@ -7232,7 +7107,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:11461",
@@ -7253,7 +7128,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:13003",
@@ -7274,7 +7149,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:16492",
@@ -7311,7 +7186,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:165115",
@@ -7332,7 +7207,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:165133",
@@ -7353,7 +7228,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:165355",
@@ -7374,7 +7249,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:184960",
@@ -7395,7 +7270,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:184969",
@@ -7416,7 +7291,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:185527",
@@ -7437,7 +7312,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:186496",
@@ -7474,7 +7349,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:186757",
@@ -7495,7 +7370,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:187629",
@@ -7532,7 +7407,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:187635",
@@ -7565,7 +7440,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:187638",
@@ -7598,7 +7473,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:188769",
@@ -7619,7 +7494,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:189602",
@@ -7640,7 +7515,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:189608",
@@ -7661,7 +7536,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:190085",
@@ -7682,7 +7557,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:190703",
@@ -7715,7 +7590,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:190706",
@@ -7748,7 +7623,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:192238",
@@ -7769,7 +7644,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:192247",
@@ -7790,7 +7665,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:192877",
@@ -7811,7 +7686,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:194050",
@@ -7832,7 +7707,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:194329",
@@ -7853,7 +7728,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:194353",
@@ -7874,7 +7749,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:194527",
@@ -7895,7 +7770,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:19534",
@@ -7932,7 +7807,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:195718",
@@ -7953,7 +7828,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:196152",
@@ -7974,7 +7849,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:196650",
@@ -7995,7 +7870,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:196653",
@@ -8016,7 +7891,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:196662",
@@ -8037,7 +7912,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:197688",
@@ -8058,7 +7933,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:197796",
@@ -8079,7 +7954,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:197799",
@@ -8100,7 +7975,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:197985",
@@ -8121,7 +7996,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:198012",
@@ -8142,7 +8017,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:198021",
@@ -8163,7 +8038,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:198024",
@@ -8184,7 +8059,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:198183",
@@ -8205,7 +8080,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:199783",
@@ -8226,7 +8101,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:199933",
@@ -8247,7 +8122,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:202315",
@@ -8268,7 +8143,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:202318",
@@ -8289,7 +8164,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:202354",
@@ -8310,28 +8185,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
-	},
-	{
-		"id": "met:202561",
-		"museum": "met",
-		"handle": "museum-favorites-men-s-sock-gift-set-80059766",
-		"url": "https://store.metmuseum.org/museum-favorites-men-s-sock-gift-set-80059766",
-		"name": "Museum Favorites Men's Gift-Boxed Sock Set",
-		"garment": "socks",
-		"price": {
-			"min": 5000,
-			"max": 5000
-		},
-		"sizes": [
-			{
-				"label": "One size",
-				"available": true
-			}
-		],
-		"available": true,
-		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:202591",
@@ -8352,7 +8206,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:202762",
@@ -8373,7 +8227,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:202861",
@@ -8394,7 +8248,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:202930",
@@ -8415,7 +8269,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:203909",
@@ -8452,7 +8306,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:203912",
@@ -8477,7 +8331,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:204137",
@@ -8498,7 +8352,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:204275",
@@ -8523,7 +8377,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:204281",
@@ -8539,7 +8393,7 @@
 		"sizes": [
 			{
 				"label": "S/M",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "L/XL",
@@ -8548,7 +8402,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:204584",
@@ -8581,7 +8435,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:204587",
@@ -8618,7 +8472,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:204856",
@@ -8651,7 +8505,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:205171",
@@ -8680,7 +8534,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:205348",
@@ -8701,7 +8555,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:205351",
@@ -8722,7 +8576,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:205780",
@@ -8743,7 +8597,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:206089",
@@ -8764,7 +8618,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:206904",
@@ -8792,12 +8646,12 @@
 			},
 			{
 				"label": "XL",
-				"available": false
+				"available": true
 			}
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:206907",
@@ -8830,7 +8684,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:207726",
@@ -8855,7 +8709,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:207756",
@@ -8876,7 +8730,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:207771",
@@ -8897,7 +8751,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:207804",
@@ -8918,7 +8772,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:207807",
@@ -8939,7 +8793,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:208047",
@@ -8960,7 +8814,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:208050",
@@ -8981,7 +8835,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:208053",
@@ -9002,49 +8856,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
-	},
-	{
-		"id": "met:208062",
-		"museum": "met",
-		"handle": "william-morris-marigold-motifs-necktie-and-pocket-square-gift-set-black-80060891",
-		"url": "https://store.metmuseum.org/william-morris-marigold-motifs-necktie-and-pocket-square-gift-set-black-80060891",
-		"name": "William Morris Marigold Motifs Printed Silk Necktie and Pocket Square Gift Set",
-		"garment": "tie",
-		"price": {
-			"min": 7950,
-			"max": 7950
-		},
-		"sizes": [
-			{
-				"label": "One size",
-				"available": true
-			}
-		],
-		"available": true,
-		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
-	},
-	{
-		"id": "met:208065",
-		"museum": "met",
-		"handle": "william-morris-marigold-motifs-necktie-and-pocket-square-gift-set-blue-80060892",
-		"url": "https://store.metmuseum.org/william-morris-marigold-motifs-necktie-and-pocket-square-gift-set-blue-80060892",
-		"name": "William Morris Marigold Motifs Silk Jacquard Necktie and Pocket Square Gift Set",
-		"garment": "tie",
-		"price": {
-			"min": 7950,
-			"max": 7950
-		},
-		"sizes": [
-			{
-				"label": "One size",
-				"available": true
-			}
-		],
-		"available": true,
-		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:208497",
@@ -9065,7 +8877,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:208500",
@@ -9086,7 +8898,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:208656",
@@ -9107,7 +8919,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:209100",
@@ -9128,7 +8940,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:209103",
@@ -9149,7 +8961,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:209106",
@@ -9170,7 +8982,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:209127",
@@ -9191,7 +9003,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:209157",
@@ -9224,7 +9036,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:209163",
@@ -9253,7 +9065,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:209166",
@@ -9281,12 +9093,12 @@
 			},
 			{
 				"label": "XL",
-				"available": true
+				"available": false
 			}
 		],
-		"available": true,
+		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:209361",
@@ -9307,7 +9119,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210134",
@@ -9328,7 +9140,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210137",
@@ -9349,7 +9161,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210191",
@@ -9370,7 +9182,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210197",
@@ -9391,7 +9203,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210251",
@@ -9412,7 +9224,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210254",
@@ -9433,7 +9245,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210272",
@@ -9454,7 +9266,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210275",
@@ -9475,7 +9287,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210413",
@@ -9496,7 +9308,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210485",
@@ -9517,7 +9329,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210623",
@@ -9538,7 +9350,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210671",
@@ -9559,7 +9371,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:210977",
@@ -9596,7 +9408,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:211256",
@@ -9617,7 +9429,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:211277",
@@ -9638,7 +9450,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:211280",
@@ -9659,7 +9471,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:211283",
@@ -9680,7 +9492,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:211307",
@@ -9701,7 +9513,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:211455",
@@ -9722,7 +9534,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:211548",
@@ -9743,7 +9555,7 @@
 		],
 		"available": false,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:211641",
@@ -9764,7 +9576,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:212346",
@@ -9797,7 +9609,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:33510",
@@ -9818,7 +9630,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-12-06T00:27:05.958Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:46575",
@@ -9855,7 +9667,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "met:46635",
@@ -9892,7 +9704,7 @@
 		],
 		"available": true,
 		"firstSeen": "2026-11-29T21:33:32.002Z",
-		"checkedAt": "2026-12-06T00:27:05.958Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10027587928354",
@@ -9918,7 +9730,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-11-23T21:16:37.535Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10027595104546",
@@ -9944,7 +9756,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10027602182434",
@@ -9971,10 +9783,6 @@
 				"available": true
 			},
 			{
-				"label": "L",
-				"available": true
-			},
-			{
 				"label": "XL",
 				"available": true
 			}
@@ -9988,7 +9796,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10027614273826",
@@ -10042,7 +9850,7 @@
 			"For Emerging Artists"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10027630821666",
@@ -10070,7 +9878,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10027647729954",
@@ -10098,7 +9906,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10027678466338",
@@ -10140,7 +9948,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10027684167970",
@@ -10182,7 +9990,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10027688296738",
@@ -10224,7 +10032,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10027714609442",
@@ -10262,7 +10070,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10027722604834",
@@ -10304,7 +10112,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10034527797538",
@@ -10350,7 +10158,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-11-16T19:33:25.460Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10034598936866",
@@ -10382,7 +10190,7 @@
 			},
 			{
 				"label": "Kids 10",
-				"available": false
+				"available": true
 			},
 			{
 				"label": "Kids 12",
@@ -10405,7 +10213,7 @@
 			"Gifts"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10039829168418",
@@ -10454,7 +10262,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10039918657826",
@@ -10503,7 +10311,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10042574012706",
@@ -10552,7 +10360,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10043263385890",
@@ -10580,7 +10388,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10043267088674",
@@ -10608,7 +10416,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10043270594850",
@@ -10636,7 +10444,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10073043206434",
@@ -10677,7 +10485,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10092448252194",
@@ -10719,7 +10527,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10092495667490",
@@ -10808,7 +10616,7 @@
 			"Gifts"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10132961231138",
@@ -10836,7 +10644,7 @@
 			},
 			{
 				"label": "XL",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "2XL",
@@ -10850,7 +10658,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10389464252706",
@@ -10892,7 +10700,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10389491482914",
@@ -10918,7 +10726,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10391324655906",
@@ -10960,7 +10768,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10391342481698",
@@ -11002,35 +10810,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
-	},
-	{
-		"id": "whitney:10426789527842",
-		"museum": "whitney",
-		"handle": "ny-ny-cap",
-		"url": "https://shop.whitney.org/products/ny-ny-cap",
-		"name": "NY NY Cap",
-		"garment": "hat",
-		"price": {
-			"min": 6500,
-			"max": 6500
-		},
-		"sizes": [
-			{
-				"label": "One size",
-				"available": true
-			}
-		],
-		"available": true,
-		"productType": "Apparel & Accessories",
-		"tags": [
-			"Apparel & Accessories",
-			"Gifts",
-			"Hats",
-			"Our NYC Home"
-		],
-		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:10426801652002",
@@ -11058,7 +10838,7 @@
 			},
 			{
 				"label": "L",
-				"available": true
+				"available": false
 			},
 			{
 				"label": "XL",
@@ -11076,7 +10856,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15326649712930",
@@ -11107,14 +10887,14 @@
 			"Gifts"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15327219155234",
 		"museum": "whitney",
 		"handle": "ohhh-alright-baseball-hat",
 		"url": "https://shop.whitney.org/products/ohhh-alright-baseball-hat",
-		"name": "Oh Alright Baseball Hat",
+		"name": "Ohhh... Alright... Baseball Hat",
 		"garment": "hat",
 		"price": {
 			"min": 3400,
@@ -11133,14 +10913,14 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15327226396962",
 		"museum": "whitney",
 		"handle": "knock-knock-baseball-hat",
 		"url": "https://shop.whitney.org/products/knock-knock-baseball-hat",
-		"name": "Knock Knock Baseball Hat",
+		"name": "Knock! Knock! Baseball Hat",
 		"garment": "hat",
 		"price": {
 			"min": 3400,
@@ -11159,14 +10939,14 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15327252906274",
 		"museum": "whitney",
 		"handle": "sweet-dreams-baby-baseball-hat",
 		"url": "https://shop.whitney.org/products/sweet-dreams-baby-baseball-hat",
-		"name": "Sweet Dreams Baseball Hat",
+		"name": "Sweet Dreams, Baby! Baseball Hat",
 		"garment": "hat",
 		"price": {
 			"min": 3400,
@@ -11185,7 +10965,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15327438504226",
@@ -11214,10 +10994,6 @@
 			{
 				"label": "L",
 				"available": true
-			},
-			{
-				"label": "XL",
-				"available": true
 			}
 		],
 		"available": true,
@@ -11227,7 +11003,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15327633768738",
@@ -11241,10 +11017,6 @@
 			"max": 13800
 		},
 		"sizes": [
-			{
-				"label": "XS",
-				"available": true
-			},
 			{
 				"label": "S",
 				"available": true
@@ -11269,7 +11041,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15327863046434",
@@ -11311,7 +11083,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15327897420066",
@@ -11353,7 +11125,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15328061817122",
@@ -11367,10 +11139,6 @@
 			"max": 5400
 		},
 		"sizes": [
-			{
-				"label": "XS",
-				"available": true
-			},
 			{
 				"label": "S",
 				"available": true
@@ -11395,7 +11163,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15328090456354",
@@ -11424,10 +11192,6 @@
 			{
 				"label": "L",
 				"available": true
-			},
-			{
-				"label": "XL",
-				"available": true
 			}
 		],
 		"available": true,
@@ -11437,7 +11201,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15338914677026",
@@ -11479,7 +11243,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15457402880290",
@@ -11502,10 +11266,6 @@
 				"available": false
 			},
 			{
-				"label": "M",
-				"available": true
-			},
-			{
 				"label": "L",
 				"available": true
 			},
@@ -11521,7 +11281,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-11-30T22:28:37.907Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15457473724706",
@@ -11559,14 +11319,14 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:15467241767202",
 		"museum": "whitney",
 		"handle": "cathedral-2-graphic-t-shirt",
 		"url": "https://shop.whitney.org/products/cathedral-2-graphic-t-shirt",
-		"name": "Cathedral #2 Grey Graphic T-shirt",
+		"name": "Cathedral #2 Graphic T-shirt",
 		"garment": "tee",
 		"price": {
 			"min": 5800,
@@ -11583,7 +11343,7 @@
 			},
 			{
 				"label": "M",
-				"available": false
+				"available": true
 			},
 			{
 				"label": "L",
@@ -11601,7 +11361,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8383098126626",
@@ -11627,7 +11387,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8383098159394",
@@ -11655,7 +11415,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8383098224930",
@@ -11684,7 +11444,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8383098290466",
@@ -11710,7 +11470,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8383099306274",
@@ -11736,7 +11496,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8383100584226",
@@ -11763,7 +11523,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8383104123170",
@@ -11810,7 +11570,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8544157729058",
@@ -11859,7 +11619,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8819473776930",
@@ -11909,7 +11669,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8851795640610",
@@ -11935,7 +11695,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8890665369890",
@@ -11963,7 +11723,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8894015144226",
@@ -12010,7 +11770,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8921913819426",
@@ -12040,7 +11800,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8937201729826",
@@ -12068,7 +11828,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-11-23T21:16:37.535Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8937205596450",
@@ -12112,7 +11872,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8937211101474",
@@ -12140,7 +11900,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8938971988258",
@@ -12181,7 +11941,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8958510858530",
@@ -12227,7 +11987,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8958513578274",
@@ -12273,7 +12033,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:8967404388642",
@@ -12322,7 +12082,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9193329492258",
@@ -12358,7 +12118,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9215968936226",
@@ -12386,7 +12146,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9417109274914",
@@ -12435,7 +12195,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9417118974242",
@@ -12484,7 +12244,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9419578343714",
@@ -12524,7 +12284,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9480857387298",
@@ -12568,7 +12328,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9494766059810",
@@ -12608,7 +12368,7 @@
 			"For Emerging Artists"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9497275760930",
@@ -12657,7 +12417,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9545101508898",
@@ -12701,7 +12461,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9545201254690",
@@ -12749,7 +12509,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9602193654050",
@@ -12777,7 +12537,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9701223203106",
@@ -12823,7 +12583,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9726177870114",
@@ -12855,7 +12615,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9831663894818",
@@ -12901,7 +12661,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9858276720930",
@@ -12945,7 +12705,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9859596058914",
@@ -12971,7 +12731,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9868835848482",
@@ -13017,7 +12777,7 @@
 			"For Emerging Artists"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9868839780642",
@@ -13043,49 +12803,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
-	},
-	{
-		"id": "whitney:9868843286818",
-		"museum": "whitney",
-		"handle": "calder-romulus-and-remus-crewneck-sweatshirt",
-		"url": "https://shop.whitney.org/products/calder-romulus-and-remus-crewneck-sweatshirt",
-		"name": "Calder \"Romulus and Remus\" Crewneck Sweatshirt",
-		"garment": "sweatshirt",
-		"price": {
-			"min": 20000,
-			"max": 20000
-		},
-		"sizes": [
-			{
-				"label": "XS",
-				"available": false
-			},
-			{
-				"label": "S",
-				"available": false
-			},
-			{
-				"label": "M",
-				"available": false
-			},
-			{
-				"label": "L",
-				"available": true
-			},
-			{
-				"label": "XL",
-				"available": true
-			}
-		],
-		"available": true,
-		"productType": "Apparel & Accessories",
-		"tags": [
-			"Apparel & Accessories",
-			"Tops"
-		],
-		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9868848005410",
@@ -13111,7 +12829,7 @@
 			"Hats"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9868853903650",
@@ -13153,7 +12871,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9887499747618",
@@ -13197,7 +12915,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9887507480866",
@@ -13243,7 +12961,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9887513215266",
@@ -13285,7 +13003,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9887522193698",
@@ -13334,7 +13052,7 @@
 			"Whitney Biennial"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9887527534882",
@@ -13380,7 +13098,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9889637269794",
@@ -13408,7 +13126,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-11-16T19:33:25.460Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9900650430754",
@@ -13462,7 +13180,7 @@
 			"Scarves & Ties"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9946733019426",
@@ -13500,7 +13218,7 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9949553721634",
@@ -13528,7 +13246,7 @@
 			"Whitney"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	},
 	{
 		"id": "whitney:9950069391650",
@@ -13576,54 +13294,6 @@
 			"Tops"
 		],
 		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-30T22:28:37.907Z"
-	},
-	{
-		"id": "whitney:9950077387042",
-		"museum": "whitney",
-		"handle": "whitney-ailey-dancer-t-shirt",
-		"url": "https://shop.whitney.org/products/whitney-ailey-dancer-t-shirt",
-		"name": "Whitney Ailey Dancer T-shirt",
-		"garment": "tee",
-		"price": {
-			"min": 4000,
-			"max": 4000
-		},
-		"sizes": [
-			{
-				"label": "S",
-				"available": false
-			},
-			{
-				"label": "M",
-				"available": false
-			},
-			{
-				"label": "L",
-				"available": false
-			},
-			{
-				"label": "XL",
-				"available": false
-			},
-			{
-				"label": "2XL",
-				"available": false
-			},
-			{
-				"label": "3XL",
-				"available": true
-			}
-		],
-		"available": true,
-		"productType": "Apparel & Accessories",
-		"tags": [
-			"Apparel & Accessories",
-			"Art & Artists",
-			"Edges of Ailey",
-			"Tops"
-		],
-		"firstSeen": "2026-10-25T23:17:32.710Z",
-		"checkedAt": "2026-11-23T21:16:37.535Z"
+		"checkedAt": "2026-12-07T22:48:02.372Z"
 	}
 ]
