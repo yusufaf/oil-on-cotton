@@ -1,8 +1,10 @@
+import { createPublicKey, verify as verifyEd25519 } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 import { verify } from 'web-bot-auth';
 import { verifierFromJWK } from 'web-bot-auth/crypto';
+import { keyId, privateKeyFromSeed } from '../bot/key';
 import { HostBlockedError, RobotsDisallowedError, USER_AGENT } from '../ingest/crawler';
-import { fakeCrawler, jwk } from './helpers';
+import { fakeCrawler, jwk, seed } from './helpers';
 
 const ROBOTS = 'User-agent: *\nDisallow: /cart\n';
 
@@ -20,6 +22,26 @@ describe('Crawler', () => {
 			expect(verified.tag).toBe('web-bot-auth');
 			expect(verified.signatureAgent?.uri).toBe('https://bot.example');
 		}
+	});
+
+	it('sends the wire format the key directory promises, checked without web-bot-auth', async () => {
+		const { crawler, seen } = await fakeCrawler({ '/robots.txt': ROBOTS, '/a': 'A' });
+		await crawler.get('https://shop.example/a');
+		const request = seen.at(-1)!;
+		const input = request.headers.get('signature-input') ?? '';
+		const match = input.match(
+			/^sig1=(\("@authority" "signature-agent"\);created=(\d+);keyid="([^"]+)";alg="ed25519";expires=(\d+);nonce="([^"]+)";tag="web-bot-auth")$/,
+		);
+		expect(match, input).not.toBeNull();
+		const [, params, created, keyid, expires, nonce] = match!;
+		expect(keyid).toBe(keyId(jwk));
+		expect(Number(expires) - Number(created)).toBe(60);
+		expect(Buffer.from(nonce, 'base64')).toHaveLength(64);
+		const signature = request.headers.get('signature')?.match(/^sig1=:([A-Za-z0-9+/]+={0,2}):$/)?.[1];
+		expect(signature).toBeDefined();
+		const base = `"@authority": shop.example\n"signature-agent": "https://bot.example"\n"@signature-params": ${params}`;
+		const publicKey = createPublicKey(privateKeyFromSeed(seed));
+		expect(verifyEd25519(null, Buffer.from(base), publicKey, Buffer.from(signature!, 'base64'))).toBe(true);
 	});
 
 	it('waits at least a second between requests to the same host', async () => {
