@@ -360,6 +360,14 @@ describe('whose prices a page shows', () => {
 		expect(again.gone).toEqual([]);
 	});
 
+	it('does not stop a shop at a page with no currency that is not clothing', async () => {
+		const card = product(2, 'Gift Card').replace(/Shopify\.currency = .*/, '');
+		const { crawler } = await fakeCrawler(site(['card', 'tee-1'], { '/products/card': card, '/products/tee-1': product(1) }));
+		const { items, host } = await crawlMuseum(crawler, museum, [], undefined, { now: NOW });
+		expect(host).toMatchObject({ status: 'ok', skipped: { card: NOW } });
+		expect(items.map((i) => i.id)).toEqual(['whitney:1']);
+	});
+
 	it('asks again when a renamed product redirects without the country', async () => {
 		const { crawler } = await fakeCrawler(
 			site(['old-tee'], { '/products/old-tee': redirect('new-tee'), '/products/new-tee': byCountry(1) }),

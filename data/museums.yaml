@@ -165,6 +165,10 @@
     clause: "This license does not include any commercial use of this site or its contents; any collection or use of product listings, descriptions, or prices"
   wall: { name: Bottle Green, hex: "#3A5847", source: munsell-hamly-1949, munsell: "3.5G 3.4/3.0", deltaE: 0.3 }
 
+# The museum's site terms also say "You may not copy, adapt or otherwise incorporate into, or store in any other
+# website, electronic retrieval system, publication or other work, any of the content of this website". They define
+# that website as ashmolean.org and send shop users to the shop's own terms, which have no clause on copying,
+# crawling or linking, so the bar is read as not covering the shop.
 - id: ashmolean
   shop: Ashmolean Museum Shop
   museum: Ashmolean Museum

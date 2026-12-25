@@ -3,7 +3,7 @@ import type { Work } from '../src/lib/curation.ts';
 import { CHILDRENS } from '../src/lib/kids.ts';
 import type { Museum } from '../src/lib/museums.ts';
 import { garmentOf } from './classify.ts';
-import { HostBlockedError, type Crawler } from './crawler.ts';
+import { HostBlockedError, type Crawler, type Page } from './crawler.ts';
 import { magento } from './magento.ts';
 import { MarketError, ParseError, type ProductPage, type Reader } from './reader.ts';
 import { shopify } from './shopify.ts';
@@ -70,6 +70,18 @@ export function toItem(
 		firstSeen: previous?.firstSeen ?? now,
 		checkedAt: now,
 	});
+}
+
+export async function getProduct(
+	crawler: Crawler,
+	reader: Reader,
+	handle: string,
+	museum: Pick<Museum, 'storeUrl' | 'country'>,
+): Promise<Page> {
+	const page = await crawler.get(pinned(reader.productUrl(new URL(museum.storeUrl).origin, handle), museum));
+	// A renamed product's redirect can drop the country, so its new page is asked for again.
+	const again = page.status === 200 && page.url !== pinned(page.url, museum);
+	return again ? crawler.get(pinned(page.url, museum)) : page;
 }
 
 async function readCollections(
@@ -215,9 +227,7 @@ export async function crawlMuseum(
 			let item: CatalogItem | undefined;
 			let finalHandle = handle;
 			try {
-				let page = await crawler.get(pinned(reader.productUrl(origin, handle), museum));
-				// A renamed product's redirect can drop the country, so its new page is asked for again.
-				if (page.status === 200 && page.url !== pinned(page.url, museum)) page = await crawler.get(pinned(page.url, museum));
+				const page = await getProduct(crawler, reader, handle, museum);
 				if (page.status === 404 || page.status === 410) {
 					if (old) drop(old, `answered ${page.status}`);
 					continue;
@@ -231,8 +241,9 @@ export async function crawlMuseum(
 				}
 				const url = reader.productUrl(origin, finalHandle);
 				const product = reader.parseProduct(page.body, finalHandle);
-				checkMarket(product, museum);
 				item = toItem(museum.id, finalHandle, url, product, old, options.now);
+				// Only clothing's prices are kept, so a gift card with no currency can't stop the shop.
+				if (item) checkMarket(product, museum);
 			} catch (error) {
 				// Throttling or another market's prices end the shop's crawl; anything else wrong with one
 				// page only affects that page.

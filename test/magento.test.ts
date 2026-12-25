@@ -178,7 +178,12 @@ describe('parseProductPage', () => {
 	});
 
 	it('reads the currency its prices are in', () => {
-		expect(parseProductPage(fixture('met-product-sized'), 'x').currency).toBe('USD');
+		const html = fixture('met-product-sized');
+		expect(parseProductPage(html, 'x').currency).toBe('USD');
+		const tag = '<meta itemprop="priceCurrency" content="USD"/>';
+		expect(html).toContain(tag);
+		expect(parseProductPage(html.replace(tag, tag.replace('USD', 'GBP')), 'x').currency).toBe('GBP');
+		expect(parseProductPage(html.replace(tag, ''), 'x').currency).toBeUndefined();
 	});
 
 	it('refuses a category page as a product', () => {
