@@ -72,7 +72,9 @@ export function normalizeSize(value: string, kids = false, socks = false): strin
 	if (regional) return `${regional[1].toUpperCase()} ${regional[2]}${regional[3] ? `-${regional[3]}` : ''}`;
 	const span = socks ? cleaned.match(SHOE_SPAN) : null;
 	if (span) return `${span[1]}-${span[2]}`;
-	return undefined;
+	// Some shops write the colour and the size as one option: "Dark Olive / S", "FALL 42-45".
+	const tail = cleaned.match(/^.*?\/\s+(.+)$/)?.[1] ?? (socks ? cleaned.match(/^\D+\s([34]\d-[34]\d)$/)?.[1] : undefined);
+	return tail ? normalizeSize(tail, kids, socks) : undefined;
 }
 
 // Children's sizes, by age in years: 6-12 months, then 2T, then Kids 2, and so on.

@@ -63,6 +63,11 @@ describe('garmentOf', () => {
 		['Pyjama Shirt & Trousers Set', 'sleepwear'],
 		['Logo Sweatpants', 'trousers'],
 		['Jogging Bottoms', 'trousers'],
+		['Two-tone beret', 'hat'],
+		['Anorak Day RE-No Rain', 'jacket'],
+		['Louisiana stockings – the four seasons', 'socks'],
+		['Needlepoint Christmas Stockings', undefined],
+		['Christmas Stocking', undefined],
 		['Socks - Smarty Pants', 'socks'],
 		['Quilted Gilet', 'jacket'],
 		['Silk Waistcoat', 'jacket'],
@@ -154,6 +159,17 @@ describe('normalizeSize', () => {
 		expect(normalizeSize('Youth 10')).toBe('Kids 10');
 		expect(normalizeSize('Kids 8')).toBe('Kids 8');
 	});
+});
+
+it('reads a size written after a colour in the same option', () => {
+	expect(normalizeSize('Dark Olive / S')).toBe('S');
+	expect(normalizeSize('Blue w/pink print / XL')).toBe('XL');
+	expect(normalizeSize('Off White C018/ XXL')).toBe('2XL');
+	expect(normalizeSize('Navy Dot / Size 1 / S/M')).toBe('S/M');
+	expect(normalizeSize('FALL 42-45', false, true)).toBe('42-45');
+	expect(normalizeSize('FALL 42-45')).toBeUndefined();
+	expect(normalizeSize('BLACK/ECRU')).toBeUndefined();
+	expect(normalizeSize('Royal Blue / Red')).toBeUndefined();
 });
 
 it('reads a bare span of shoe sizes only on socks', () => {

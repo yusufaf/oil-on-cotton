@@ -17,13 +17,14 @@ export const GARMENT_NOUNS: [Garment, RegExp][] = [
 	['tee', /\b(t-?shirt|tee|long ?sleeve)s?\b/gi],
 	['sweater', /\b(sweater|cardigan|jumper|knit(ted)?\b[\w ]*?\b(crewneck|crew neck|pullover))s?\b/gi],
 	['sweatshirt', /\b(sweatshirt|crewneck|crew neck|quarter-zip|pullover)s?\b/gi],
-	['jacket', /\b(jacket|coat|vest|waistcoat|gilet|kimono|robe|dressing gown)s?\b/gi],
+	['jacket', /\b(jacket|coat|vest|waistcoat|gilet|anorak|kimono|robe|dressing gown)s?\b/gi],
 	['dress', /\b(dress|dresses|skirt)s?\b/gi],
 	['trousers', /\b(trousers|(?<!smarty )(sweat)?pants|leggings|joggers|jeans|(jogging|tracksuit) bottoms)\b/gi],
 	['shirt', /\b(shirt|button-?down|blouse|polo)s?\b/gi],
-	['hat', /\b(hat|cap|beanie|visor)s?\b/gi],
+	['hat', /\b(hat|cap|beanie|beret|visor)s?\b/gi],
 	['scarf', /\b(scarf|scarves|bandana|shawl|neckerchief|kerchief)s?\b/gi],
-	['socks', /\b(sock|socks)\b/gi],
+	// Not the ones hung up at Christmas.
+	['socks', /\b(socks?|(?<!(christmas|holiday) )stockings)\b/gi],
 	// Not hair ties, and not tie-dye.
 	['tie', /(?<!hair )\b(tie|necktie|bow tie)s?\b(?![- ]?dye)/gi],
 	['gloves', /(?<!(oven|garden|gardening) )\b(gloves?|mittens?)\b/gi],

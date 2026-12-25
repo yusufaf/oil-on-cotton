@@ -10,7 +10,7 @@ export function parseCollectionPage(html: string, pageUrl: string): Listing {
 	const handles = new Set<string>();
 	for (const [tag] of html.matchAll(/<a\b[^>]*>/gi)) {
 		const href = attribute(tag, 'href');
-		const raw = href && tryUrl(href, pageUrl)?.pathname.match(/^(?:\/[a-z]{2}(?:-[a-z]{2})?)?(?:\/collections\/[^/]+)?\/products\/([^/?#]+)\/?$/i)?.[1];
+		const raw = href && tryUrl(href, pageUrl)?.pathname.match(/^(?:\/[a-z]{2}(?:-[a-z]{2,3})?)?(?:\/collections\/[^/]+)?\/products\/([^/?#]+)\/?$/i)?.[1];
 		const handle = raw && tryDecode(raw);
 		if (handle) handles.add(handle);
 	}
@@ -160,7 +160,7 @@ export const shopify: Reader = {
 	listingUrl: (origin, collection) => `${origin}/collections/${collection}`,
 	parseListing: parseCollectionPage,
 	productUrl: (origin, handle) => `${origin}/products/${encodeURIComponent(handle)}`,
-	// A shop can answer under a locale path: /en-gb/products/<handle>.
-	handleOf: (url) => decodeURIComponent(url.pathname.replace(/^(?:\/[a-z]{2}(?:-[a-z]{2})?)?\/products\//i, '')),
+	// A shop can answer under a locale path: /en-gb/products/<handle>, or /en-int for the rest of the world.
+	handleOf: (url) => decodeURIComponent(url.pathname.replace(/^(?:\/[a-z]{2}(?:-[a-z]{2,3})?)?\/products\//i, '')),
 	parseProduct: parseProductPage,
 };

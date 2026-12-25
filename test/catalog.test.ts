@@ -377,12 +377,12 @@ describe('whose prices a page shows', () => {
 		expect(items[0]).toMatchObject({ handle: 'new-tee', price: { min: 3000, max: 3000 } });
 	});
 
-	it('reads a shop that answers under a locale path', async () => {
+	it.each(['en-gb', 'en-int'])('reads a shop that answers under a locale path, /%s', async (locale) => {
 		const { crawler } = await fakeCrawler(
 			site([], {
-				'/collections/apparel': '<a href="/en-gb/products/tee-1">tee</a>',
-				'/products/tee-1': redirect('../en-gb/products/tee-1'),
-				'/en-gb/products/tee-1': byCountry(1),
+				'/collections/apparel': `<a href="/${locale}/products/tee-1">tee</a>`,
+				'/products/tee-1': redirect(`../${locale}/products/tee-1`),
+				[`/${locale}/products/tee-1`]: byCountry(1),
 			}),
 		);
 		const { items } = await crawlMuseum(crawler, ukShop, [], undefined, { now: NOW });

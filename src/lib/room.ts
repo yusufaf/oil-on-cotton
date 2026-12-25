@@ -111,6 +111,11 @@ export function day(iso: string, withYear = true): string {
 	});
 }
 
+// Under the checklist of a shop read for its own country's shoppers (museums.yaml `country`).
+export const HOME_PRICES: Record<string, string> = {
+	DE: 'Prices are the ones shoppers in Germany see, including VAT. Shoppers elsewhere may see another price or currency.',
+};
+
 export interface Price {
 	text: string;
 	was?: string;
