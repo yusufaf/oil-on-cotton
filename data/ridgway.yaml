@@ -57,3 +57,9 @@
   scans:
     - { at: shi, image: "https://digital.sciencehistory.org/downloads/deriv/ki5a5gt/download_full", box: [1023,2751,232,116], hex: "#723A30", deltaE: 9.2 }
     - { at: bhl, image: "https://archive.org/download/colorstandardsco00ridg/page/n86.jpg", box: [1176,3313,311,147], hex: "#20130F", deltaE: 12.9 }
+- name: Dusky Greenish Blue
+  munsell: "5PB 3.0/7.0"
+  hamly: { page: 595, plate: XX }
+  scans:
+    - { at: shi, image: "https://digital.sciencehistory.org/downloads/deriv/kb4px1v/download_full", box: [1507,2724,242,119], hex: "#274F71", deltaE: 4.1 }
+    - { at: bhl, image: "https://archive.org/download/colorstandardsco00ridg/page/n98.jpg", box: [1816,3295,307,147], hex: "#192740", deltaE: 12.6 }

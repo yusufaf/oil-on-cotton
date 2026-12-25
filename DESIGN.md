@@ -9,7 +9,7 @@ colors:
   wall-lacma: "#40424E"
   wall-moma: "#4A3B34"
   wall-guggenheim: "#513530"
-  wall-louisiana: "#3E3E3E"
+  wall-louisiana: "#224878"
   hall: "#B9B8B5"
   label: "#E9ECEB"
   label-hover: "#DEE3E1"
@@ -147,7 +147,7 @@ Most rooms are contemporary museums whose merchandise reproduces in-copyright wo
 | wall-lacma | Dark Payne's Gray | 6.5PB 2.8/1.5 | #40424E | 0.5 | 0.055 | 8.94:1 | LACMA Store |
 | wall-moma | Bone Brown | 5YR 2.6/1.5 | #4A3B34 | 0.2 | 0.048 | 9.58:1 | MoMA Design Store (hand-listed) |
 | wall-guggenheim | Hessian Brown | 10R 2.5/2.5 | #513530 | 0.3 | 0.045 | 9.91:1 | Guggenheim Store |
-| wall-louisiana | Blackish Slate | N2.6/ | #3E3E3E | 0 | 0.048 | 9.60:1 | Louisiana Design Shop |
+| wall-louisiana | Dusky Greenish Blue | 5PB 3.0/7.0 | #224878 | 0.2 | 0.063 | 8.31:1 | Louisiana Design Shop |
 | hall | Light Gull Gray | - | #B9B8B5 | - | 0.479 | ink 8.76:1 | Floor plan, room list |
 
 **Rules:**

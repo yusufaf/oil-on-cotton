@@ -202,4 +202,4 @@
     shopUrl: https://butik.louisiana.dk/en-int/policies/terms-of-service
     reviewedAt: "2026-12-25"
     verdict: listed
-  wall: { name: Blackish Slate, hex: "#3E3E3E", source: munsell-hamly-1949, munsell: "N2.6/", deltaE: 0 }
+  wall: { name: Dusky Greenish Blue, hex: "#224878", source: munsell-hamly-1949, munsell: "5PB 3.0/7.0", deltaE: 0.2 }
