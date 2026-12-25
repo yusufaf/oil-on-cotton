@@ -3,7 +3,7 @@ import type { ImageMetadata } from 'astro';
 import { getImage } from 'astro:assets';
 import type { CatalogItem } from '../lib/catalog';
 import type { Hang } from '../lib/curation';
-import { theName } from '../lib/museums';
+import { theName, type Currency } from '../lib/museums';
 import { priceText } from '../lib/room';
 import Figures from './Figures.astro';
 
@@ -11,9 +11,10 @@ interface Props {
 	shop: string;
 	hangs: Hang<CatalogItem>[];
 	now: Date;
+	currency: Currency;
 }
 
-const { shop, hangs, now } = Astro.props;
+const { shop, hangs, now, currency } = Astro.props;
 const files = import.meta.glob<{ default: ImageMetadata }>('../assets/hang/*', { eager: true });
 const imageOf = (file: string) => {
 	const image = files[`../assets/hang/${file}`]?.default;
@@ -107,7 +108,7 @@ const img = (i: number, work: Hang<CatalogItem>['work']) => ({
 									>
 										{label}
 									</a>
-									<span class="price"><Figures text={priceText(item, now).text} /></span>
+									<span class="price"><Figures text={priceText(item, now, currency).text} /></span>
 								</li>
 							))}
 						</ul>

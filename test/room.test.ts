@@ -113,18 +113,25 @@ describe('kindLabel and groups', () => {
 });
 
 describe('priceText and sizesLine', () => {
+	it("shows a price in the shop's own currency", () => {
+		expect(priceText(piece({ price: { min: 2500, max: 2500 } }), NOW, 'GBP')).toEqual({ text: '£25' });
+		expect(priceText(piece({ price: { min: 2495, max: 4995 } }), NOW, 'EUR')).toEqual({ text: '€24.95–€49.95' });
+		const sale = piece({ price: { min: 3600, max: 3600, compareAt: 5500 } });
+		expect(priceText(sale, NOW, 'GBP')).toMatchObject({ text: '£36', was: '£55' });
+	});
+
 	it('shows whole dollars, cents when needed, ranges, and sold out', () => {
-		expect(priceText(piece(), NOW).text).toBe('$35');
-		expect(priceText(piece({ price: { min: 4875, max: 4875 } }), NOW).text).toBe('$48.75');
-		expect(priceText(piece({ price: { min: 3500, max: 5500, compareAt: 6000 } }), NOW)).toEqual({ text: '$35–$55' });
-		expect(priceText(piece({ available: false }), NOW)).toEqual({ text: 'Sold out' });
+		expect(priceText(piece(), NOW, 'USD').text).toBe('$35');
+		expect(priceText(piece({ price: { min: 4875, max: 4875 } }), NOW, 'USD').text).toBe('$48.75');
+		expect(priceText(piece({ price: { min: 3500, max: 5500, compareAt: 6000 } }), NOW, 'USD')).toEqual({ text: '$35–$55' });
+		expect(priceText(piece({ available: false }), NOW, 'USD')).toEqual({ text: 'Sold out' });
 	});
 
 	it('shows a sale for 14 days after the last check, then the price alone', () => {
 		const sale = piece({ price: { min: 4875, max: 4875, compareAt: 6500 } });
-		expect(priceText(sale, NOW)).toEqual({ text: '$48.75', was: '$65', saleAsOf: '26 October' });
-		expect(priceText(sale, new Date('2026-11-09T16:00:00.000Z')).was).toBe('$65');
-		expect(priceText(sale, new Date('2026-11-09T16:00:01.000Z'))).toEqual({ text: '$48.75' });
+		expect(priceText(sale, NOW, 'USD')).toEqual({ text: '$48.75', was: '$65', saleAsOf: '26 October' });
+		expect(priceText(sale, new Date('2026-11-09T16:00:00.000Z'), 'USD').was).toBe('$65');
+		expect(priceText(sale, new Date('2026-11-09T16:00:01.000Z'), 'USD')).toEqual({ text: '$48.75' });
 	});
 
 	it('lists sizes in stock, then those sold out, and nothing for one-size or sold-out pieces', () => {
@@ -135,20 +142,20 @@ describe('priceText and sizesLine', () => {
 				{ label: '2XL', available: false },
 			],
 		});
-		expect(sizesLine(mixed, priceText(mixed, NOW))).toBe('S, M · 2XL sold out');
+		expect(sizesLine(mixed, priceText(mixed, NOW, 'USD'))).toBe('S, M · 2XL sold out');
 		const oneSize = piece({ sizes: [{ label: 'One size', available: true }] });
-		expect(sizesLine(oneSize, priceText(oneSize, NOW))).toBeUndefined();
+		expect(sizesLine(oneSize, priceText(oneSize, NOW, 'USD'))).toBeUndefined();
 		const gone = piece({ sizes: [{ label: 'S', available: false }], available: false });
-		expect(sizesLine(gone, priceText(gone, NOW))).toBeUndefined();
+		expect(sizesLine(gone, priceText(gone, NOW, 'USD'))).toBeUndefined();
 		const stale = piece({ sizes: [{ label: 'S', available: false }], available: true });
-		expect(sizesLine(stale, priceText(stale, NOW))).toBeUndefined();
+		expect(sizesLine(stale, priceText(stale, NOW, 'USD'))).toBeUndefined();
 	});
 
 	it('opens the sizes line with the sale date', () => {
 		const sale = piece({ price: { min: 4875, max: 4875, compareAt: 6500 } });
-		expect(sizesLine(sale, priceText(sale, NOW))).toBe('On sale as of 26 October · M');
+		expect(sizesLine(sale, priceText(sale, NOW, 'USD'))).toBe('On sale as of 26 October · M');
 		const oneSize = { ...sale, sizes: [{ label: 'One size', available: true }] };
-		expect(sizesLine(oneSize, priceText(oneSize, NOW))).toBe('On sale as of 26 October');
+		expect(sizesLine(oneSize, priceText(oneSize, NOW, 'USD'))).toBe('On sale as of 26 October');
 	});
 });
 
@@ -220,7 +227,7 @@ describe('rooms and ledes', () => {
 		piece({ name: 'Basquiat Pez Tee', price: { min: 7800, max: 7800 } }),
 		piece({ name: 'Gone Scarf', price: { min: 50000, max: 50000 }, available: false, checkedAt: '2026-10-25T09:00:00.000Z' }),
 	];
-	const facts = roomFacts(items, [basquiat, calder]);
+	const facts = roomFacts(items, [basquiat, calder], 'USD');
 
 	it('counts pieces, prices of every listed piece, artists, and the oldest check', () => {
 		expect(facts).toMatchObject({ count: 3, min: 5500, max: 50000, oldestCheck: '2026-10-25T09:00:00.000Z' });
@@ -231,6 +238,7 @@ describe('rooms and ledes', () => {
 		expect(fillLede('whitney', '{count} pieces, {min} to {max}. Basquiat on {artist:jean-michel-basquiat}.', facts)).toBe(
 			'3 pieces, $55 to $500. Basquiat on 2.',
 		);
+		expect(fillLede('ashmolean', '{min} to {max}', { ...facts, currency: 'GBP' })).toBe('£55 to £500');
 		expect(() => fillLede('whitney', '{cheapest}', facts)).toThrow('Lede for whitney: {cheapest} is not a known slot');
 		expect(() => fillLede('whitney', '{artist:nobody}', facts)).toThrow('names no artist');
 		expect(() => fillLede('whitney', '{artist:alexander-calder}', facts)).toThrow('is 0 in this room');

@@ -49,7 +49,7 @@ bun run ingest                    # writes data/catalog.json and data/hosts.json
 node scripts/fetch-pages.ts --out <dir> <url>...   # save shop pages through the crawler, outside the repo, to trim into fixtures
 ```
 
-In Actions, the `ingest` workflow runs a full crawl weekly; run it by hand in `smoke` mode to check access, or `full` mode to crawl now (with `refresh` to also recheck pages skipped as not clothing, after classifier changes). GitHub disables the schedule after 60 days without a commit, which merging the data PRs prevents; if it lapses, re-enable it with `gh workflow enable ingest.yml`.
+In Actions, the `ingest` workflow runs a full crawl weekly; run it by hand in `smoke` mode to check access and whose prices the runner is shown (naming a `pending` shop whose terms allow listing also works), or `full` mode to crawl now (with `refresh` to also recheck pages skipped as not clothing, after classifier changes). GitHub disables the schedule after 60 days without a commit, which merging the data PRs prevents; if it lapses, re-enable it with `gh workflow enable ingest.yml`.
 
 ## License
 

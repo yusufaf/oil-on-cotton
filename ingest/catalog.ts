@@ -5,7 +5,7 @@ import type { Museum } from '../src/lib/museums.ts';
 import { garmentOf } from './classify.ts';
 import { HostBlockedError, type Crawler } from './crawler.ts';
 import { magento } from './magento.ts';
-import { ParseError, type ProductPage, type Reader } from './reader.ts';
+import { MarketError, ParseError, type ProductPage, type Reader } from './reader.ts';
 import { shopify } from './shopify.ts';
 import { sizesOf } from './sizes.ts';
 
@@ -22,6 +22,24 @@ export function readerFor(museum: Pick<Museum, 'id' | 'platform'>): Reader {
 	const reader = READERS[museum.platform];
 	if (!reader) throw new Error(`no page reader for platform ${museum.platform}`);
 	return reader;
+}
+
+// The page as a shopper in the shop's pinned country is shown it; unpinned shops are asked plainly.
+export function pinned(url: string, museum: Pick<Museum, 'country'>): string {
+	if (!museum.country) return url;
+	const target = new URL(url);
+	target.searchParams.set('country', museum.country);
+	return target.href;
+}
+
+// The right currency alone isn't enough: a US visitor can be shown pounds with the VAT taken off.
+export function checkMarket(page: ProductPage, museum: Pick<Museum, 'currency' | 'country'>): void {
+	if (page.currency !== museum.currency) {
+		throw new MarketError(`prices are in ${page.currency ?? 'no stated currency'}, not ${museum.currency}`);
+	}
+	if (museum.country && page.country !== museum.country) {
+		throw new MarketError(`prices are for ${page.country ?? 'no stated country'}, not ${museum.country}`);
+	}
 }
 
 export function toItem(
@@ -58,13 +76,13 @@ async function readCollections(
 	crawler: Crawler,
 	reader: Reader,
 	origin: string,
-	collections: string[],
+	museum: Pick<Museum, 'apparelCollections' | 'country'>,
 ): Promise<string[]> {
 	const handles = new Set<string>();
-	for (const collection of collections) {
+	for (const collection of museum.apparelCollections) {
 		let next: string | undefined = reader.listingUrl(origin, collection);
 		for (let page = 0; next && page < MAX_COLLECTION_PAGES; page++) {
-			const response = await crawler.get(next);
+			const response = await crawler.get(pinned(next, museum));
 			if (response.status !== 200) throw new Error(`${next} answered ${response.status}`);
 			const parsed = reader.parseListing(response.body, next);
 			parsed.handles.forEach((h) => handles.add(h));
@@ -157,7 +175,7 @@ export async function crawlMuseum(
 	try {
 		const reader = readerFor(museum);
 		if (museum.apparelCollections.length === 0) throw new Error('no apparelCollections in museums.yaml');
-		const listed = await readCollections(crawler, reader, origin, museum.apparelCollections);
+		const listed = await readCollections(crawler, reader, origin, museum);
 		// Previously indexed pieces stay until their own product page is gone, or fails on two crawls in a
 		// row, even if they left the collection.
 		const handles = [...new Set([...listed, ...previous.map((i) => i.handle)])];
@@ -197,7 +215,9 @@ export async function crawlMuseum(
 			let item: CatalogItem | undefined;
 			let finalHandle = handle;
 			try {
-				const page = await crawler.get(reader.productUrl(origin, handle));
+				let page = await crawler.get(pinned(reader.productUrl(origin, handle), museum));
+				// A renamed product's redirect can drop the country, so its new page is asked for again.
+				if (page.status === 200 && page.url !== pinned(page.url, museum)) page = await crawler.get(pinned(page.url, museum));
 				if (page.status === 404 || page.status === 410) {
 					if (old) drop(old, `answered ${page.status}`);
 					continue;
@@ -210,10 +230,13 @@ export async function crawlMuseum(
 					continue;
 				}
 				const url = reader.productUrl(origin, finalHandle);
-				item = toItem(museum.id, finalHandle, url, reader.parseProduct(page.body, finalHandle), old, options.now);
+				const product = reader.parseProduct(page.body, finalHandle);
+				checkMarket(product, museum);
+				item = toItem(museum.id, finalHandle, url, product, old, options.now);
 			} catch (error) {
-				// Throttling ends the shop's crawl; anything wrong with one page only affects that page.
-				if (error instanceof HostBlockedError) throw error;
+				// Throttling or another market's prices end the shop's crawl; anything else wrong with one
+				// page only affects that page.
+				if (error instanceof HostBlockedError || error instanceof MarketError) throw error;
 				const message = error instanceof Error ? error.message : String(error);
 				if (old && failedLastCrawl(old)) drop(old, `${message}; last read ${old.checkedAt.slice(0, 10)}`);
 				else {

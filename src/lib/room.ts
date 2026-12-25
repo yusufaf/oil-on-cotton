@@ -1,7 +1,7 @@
 import { matchArtists, normalize, type Artist } from './artists.ts';
 import type { CatalogItem, garments } from './catalog.ts';
 import { isForChildren } from './kids.ts';
-import type { Museum } from './museums.ts';
+import type { Currency, Museum } from './museums.ts';
 
 type Garment = (typeof garments)[number];
 
@@ -92,10 +92,10 @@ export function groupCounts(items: Pick<CatalogItem, 'garment'>[]) {
 	})).filter((g) => g.count > 0);
 }
 
-export function dollars(cents: number): string {
+export function money(cents: number, currency: Currency): string {
 	return (cents / 100).toLocaleString('en-US', {
 		style: 'currency',
-		currency: 'USD',
+		currency,
 		minimumFractionDigits: cents % 100 === 0 ? 0 : 2,
 	});
 }
@@ -117,15 +117,19 @@ export interface Price {
 }
 
 // A sale needs one price and a higher compare-at price; a price range always shows plainly.
-export function priceText(item: Pick<CatalogItem, 'price' | 'available' | 'checkedAt'>, now: Date): Price {
+export function priceText(
+	item: Pick<CatalogItem, 'price' | 'available' | 'checkedAt'>,
+	now: Date,
+	currency: Currency,
+): Price {
 	if (!item.available) return { text: 'Sold out' };
 	const { min, max, compareAt } = item.price;
-	if (min !== max) return { text: `${dollars(min)}–${dollars(max)}` };
+	if (min !== max) return { text: `${money(min, currency)}–${money(max, currency)}` };
 	const fresh = now.getTime() - new Date(item.checkedAt).getTime() <= SALE_FRESH_DAYS * 86_400_000;
 	if (compareAt !== undefined && compareAt > max && fresh) {
-		return { text: dollars(min), was: dollars(compareAt), saleAsOf: day(item.checkedAt, false) };
+		return { text: money(min, currency), was: money(compareAt, currency), saleAsOf: day(item.checkedAt, false) };
 	}
-	return { text: dollars(min) };
+	return { text: money(min, currency) };
 }
 
 // Tabular figures give a full stop or comma a digit's width in Schibsted Grotesk, so a price is
@@ -176,12 +180,13 @@ export interface RoomFacts {
 	count: number;
 	min: number;
 	max: number;
+	currency: Currency;
 	artists: Map<string, number>;
 	knownArtists: Set<string>;
 	oldestCheck: string;
 }
 
-export function roomFacts(items: CatalogItem[], artists: Artist[]): RoomFacts {
+export function roomFacts(items: CatalogItem[], artists: Artist[], currency: Currency): RoomFacts {
 	const counts = new Map<string, number>();
 	for (const item of items) {
 		for (const id of matchArtists(item, artists)) counts.set(id, (counts.get(id) ?? 0) + 1);
@@ -191,6 +196,7 @@ export function roomFacts(items: CatalogItem[], artists: Artist[]): RoomFacts {
 		// Over every listed piece, sold out or not, so "none costs more than {max}" stays true.
 		min: Math.min(...items.map((i) => i.price.min)),
 		max: Math.max(...items.map((i) => i.price.max)),
+		currency,
 		artists: counts,
 		knownArtists: new Set(artists.map((a) => a.id)),
 		oldestCheck: items.map((i) => i.checkedAt).sort()[0],
@@ -206,8 +212,8 @@ export function fillLede(room: string, template: string, facts: RoomFacts): stri
 			throw new Error(`Lede for ${room}: {${slot}} ${why}`);
 		};
 		if (slot === 'count') return facts.count > 0 ? String(facts.count) : fail('is 0');
-		if (slot === 'min') return dollars(facts.min);
-		if (slot === 'max') return dollars(facts.max);
+		if (slot === 'min') return money(facts.min, facts.currency);
+		if (slot === 'max') return money(facts.max, facts.currency);
 		const artist = slot.match(/^artist:(.+)$/)?.[1];
 		if (artist === undefined) return fail('is not a known slot');
 		if (!facts.knownArtists.has(artist)) return fail('names no artist in data/artists.yaml');

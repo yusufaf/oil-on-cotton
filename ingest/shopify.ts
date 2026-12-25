@@ -10,7 +10,7 @@ export function parseCollectionPage(html: string, pageUrl: string): Listing {
 	const handles = new Set<string>();
 	for (const [tag] of html.matchAll(/<a\b[^>]*>/gi)) {
 		const href = attribute(tag, 'href');
-		const raw = href && tryUrl(href, pageUrl)?.pathname.match(/^(?:\/collections\/[^/]+)?\/products\/([^/?#]+)\/?$/)?.[1];
+		const raw = href && tryUrl(href, pageUrl)?.pathname.match(/^(?:\/[a-z]{2}(?:-[a-z]{2})?)?(?:\/collections\/[^/]+)?\/products\/([^/?#]+)\/?$/i)?.[1];
 		const handle = raw && tryDecode(raw);
 		if (handle) handles.add(handle);
 	}
@@ -109,6 +109,14 @@ function ldAvailability(offers: LdOffer[]): Map<number, boolean> {
 	return byVariant;
 }
 
+// Shopify writes these on every storefront page, for the market the visitor was placed in.
+function market(html: string): Pick<ProductPage, 'currency' | 'country'> {
+	return {
+		currency: html.match(/\bShopify\.currency\s*=\s*\{[^}]*"active"\s*:\s*"([A-Z]{3})"/)?.[1],
+		country: html.match(/\bShopify\.country\s*=\s*"([A-Z]{2})"/)?.[1],
+	};
+}
+
 export function parseProductPage(html: string, handle: string): ProductPage {
 	const meta = analyticsMeta(html);
 	const ids = new Set(meta.variants.map((v) => v.id));
@@ -144,6 +152,7 @@ export function parseProductPage(html: string, handle: string): ProductPage {
 		productType: meta.type || undefined,
 		tags: theme?.tags,
 		variants,
+		...market(html),
 	};
 }
 
@@ -151,6 +160,7 @@ export const shopify: Reader = {
 	listingUrl: (origin, collection) => `${origin}/collections/${collection}`,
 	parseListing: parseCollectionPage,
 	productUrl: (origin, handle) => `${origin}/products/${encodeURIComponent(handle)}`,
-	handleOf: (url) => decodeURIComponent(url.pathname.replace(/^\/products\//, '')),
+	// A shop can answer under a locale path: /en-gb/products/<handle>.
+	handleOf: (url) => decodeURIComponent(url.pathname.replace(/^(?:\/[a-z]{2}(?:-[a-z]{2})?)?\/products\//i, '')),
 	parseProduct: parseProductPage,
 };

@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'smoke: a few requests per shop. full: crawl and open a data PR.'
+        description: 'smoke: a few requests per shop, printing whose prices it gets. full: crawl and open a data PR.'
         type: choice
         options: [smoke, full]
         default: smoke

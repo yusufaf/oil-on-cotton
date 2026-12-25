@@ -1,6 +1,8 @@
 # One entry per museum shop. Terms verdicts come from reading each shop's terms
 # and its museum's site terms; quote the clause that decided the verdict.
 # apparelCollections are Shopify collection handles, or Magento category paths without parameters.
+# currency is what the shop lists prices in. country, on a shop outside the US, is whose prices to
+# read: without it a US visitor is shown UK prices with the VAT taken off.
 # Wall colours are Ridgway (1912) names. Each hex is Hamly's 1949 Munsell notation for
 # that name (data/ridgway.yaml) converted to sRGB; deltaE is CIEDE2000 between the two.
 # node scripts/walls-report.ts prints these lines.
@@ -10,6 +12,7 @@
   museum: J. Paul Getty Trust
   storeUrl: https://shop.getty.edu
   platform: shopify
+  currency: USD
   automation: auto
   affiliate: never
   apparelCollections: [apparel-accessories]
@@ -26,6 +29,7 @@
   museum: Whitney Museum of American Art
   storeUrl: https://shop.whitney.org
   platform: shopify
+  currency: USD
   automation: auto
   affiliate: never
   apparelCollections: [apparel-accessories]
@@ -42,6 +46,7 @@
   museum: Los Angeles County Museum of Art
   storeUrl: https://www.thelacmastore.org
   platform: shopify
+  currency: USD
   automation: auto
   affiliate: never
   apparelCollections: [new-all-apparel]
@@ -57,6 +62,7 @@
   museum: The Metropolitan Museum of Art
   storeUrl: https://store.metmuseum.org
   platform: magento
+  currency: USD
   automation: auto
   affiliate: never
   apparelCollections: [clothing-accessories/all-clothing-accessories]
@@ -72,6 +78,7 @@
   museum: The Museum of Modern Art
   storeUrl: https://store.moma.org
   platform: shopify
+  currency: USD
   automation: manual
   affiliate: never
   terms:
@@ -86,6 +93,7 @@
   museum: Brooklyn Museum
   storeUrl: https://shop.brooklynmuseum.org
   platform: shopify
+  currency: USD
   automation: excluded
   affiliate: never
   terms:
@@ -101,6 +109,7 @@
   museum: Solomon R. Guggenheim Museum
   storeUrl: https://guggenheimstore.org
   platform: shopify
+  currency: USD
   automation: auto
   affiliate: never
   apparelCollections: [shop-by-category-apparel-accessories]
@@ -116,6 +125,7 @@
   museum: San Francisco Museum of Modern Art
   storeUrl: https://museumstore.sfmoma.org
   platform: shopify
+  currency: USD
   automation: excluded
   affiliate: never
   terms:
@@ -130,6 +140,7 @@
   museum: New Museum
   storeUrl: https://newmuseumstore.org
   platform: shopify
+  currency: USD
   automation: excluded
   affiliate: never
   terms:
@@ -144,6 +155,7 @@
   museum: Art Institute of Chicago
   storeUrl: https://shop.artic.edu
   platform: shopify
+  currency: USD
   automation: excluded
   affiliate: never
   terms:
@@ -152,3 +164,21 @@
     verdict: excluded
     clause: "This license does not include any commercial use of this site or its contents; any collection or use of product listings, descriptions, or prices"
   wall: { name: Bottle Green, hex: "#3A5847", source: munsell-hamly-1949, munsell: "3.5G 3.4/3.0", deltaE: 0.3 }
+
+- id: ashmolean
+  shop: Ashmolean Museum Shop
+  museum: Ashmolean Museum
+  storeUrl: https://shop.ashmolean.org
+  platform: shopify
+  currency: GBP
+  country: GB
+  automation: pending
+  affiliate: never
+  apparelCollections: [clothing, scarves, socks, ties-cufflinks, accessories]
+  terms:
+    mainUrl: https://www.ashmolean.org/terms
+    shopUrl: https://shop.ashmolean.org/pages/terms-conditions
+    reviewedAt: "2026-12-24"
+    verdict: listed-noncommercial
+    clause: "All unauthorised forms of commercial use are forbidden."
+  wall: { name: Blackish Slate, hex: "#3E3E3E", source: munsell-hamly-1949, munsell: "N2.6/", deltaE: 0 }

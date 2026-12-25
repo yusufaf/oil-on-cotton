@@ -42,6 +42,14 @@ describe('museums.yaml', () => {
 		}
 	});
 
+	it('pins the country of every shop that does not list in dollars', () => {
+		for (const m of museums.filter((m) => m.currency !== 'USD')) expect(m.country, m.id).toBeDefined();
+	});
+
+	it('pins a country only where the reader can check it: Shopify', () => {
+		for (const m of museums.filter((m) => m.country)) expect(m.platform, m.id).toBe('shopify');
+	});
+
 	it('quotes the deciding clause for every excluded or noncommercial verdict', () => {
 		for (const m of museums.filter((m) => m.terms.verdict === 'excluded' || m.terms.verdict === 'listed-noncommercial')) {
 			expect(m.terms.clause, m.id).toBeTruthy();
