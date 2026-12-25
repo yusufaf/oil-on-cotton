@@ -44,6 +44,7 @@ const KIND: Record<Garment, string> = {
 	sweater: 'Sweater',
 	jacket: 'Jacket',
 	dress: 'Dress',
+	trousers: 'Trousers',
 	hat: 'Hat',
 	scarf: 'Scarf',
 	socks: 'Socks',
@@ -77,7 +78,7 @@ export const GROUPS: {
 	{ id: 'hats', label: 'Hats', garments: ['hat'] },
 	{ id: 'scarves', label: 'Scarves and ties', garments: ['scarf', 'tie'] },
 	{ id: 'socks', label: 'Socks', garments: ['socks'] },
-	{ id: 'other', label: 'Other', garments: ['gloves', 'onesie', 'dress', 'sleepwear'] },
+	{ id: 'other', label: 'Other', garments: ['gloves', 'onesie', 'dress', 'trousers', 'sleepwear'] },
 ];
 
 export function groupOf(garment: Garment): string {

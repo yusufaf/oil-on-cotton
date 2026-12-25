@@ -10,13 +10,16 @@ export const GARMENT_NOUNS: [Garment, RegExp][] = [
 	['hoodie', /\b(hoodie|hoody|hooded (sweatshirt|pullover))\b/gi],
 	// A pajama set is one garment, however it is spelt out: "Flannel Pajama Shorts Set".
 	['sleepwear', /\b(pajamas?|pyjamas?|pjs?)( ((shirt|top|tee|t-shirt|pant|short|bottom)s?|&|and))* sets?\b/gi],
+	// Its parts can follow without a "set": "Pajama Shirt & Pants" is not trousers.
+	['sleepwear', /\b(pajamas?|pyjamas?|pjs?)( ((shirt|top|tee|t-shirt|pant|short|bottom)s?|&|and))* (pant|bottom)s?\b/gi],
 	['sleepwear', /\b((pajamas?|pyjamas?|pjs)( (set|shirt|top|tee|t-shirt|pants|shorts))?|pj (set|shirt|top|tee|t-shirt|pants|shorts))s?\b/gi],
 	['top', /\b(tank top|camisole|crop top)s?\b/gi],
 	['tee', /\b(t-?shirt|tee|long ?sleeve)s?\b/gi],
 	['sweater', /\b(sweater|cardigan|jumper|knit(ted)?\b[\w ]*?\b(crewneck|crew neck|pullover))s?\b/gi],
 	['sweatshirt', /\b(sweatshirt|crewneck|crew neck|quarter-zip|pullover)s?\b/gi],
-	['jacket', /\b(jacket|coat|vest|kimono|robe)s?\b/gi],
+	['jacket', /\b(jacket|coat|vest|waistcoat|gilet|kimono|robe|dressing gown)s?\b/gi],
 	['dress', /\b(dress|dresses|skirt)s?\b/gi],
+	['trousers', /\b(trousers|pants|leggings|joggers|jeans)\b/gi],
 	['shirt', /\b(shirt|button-?down|blouse|polo)s?\b/gi],
 	['hat', /\b(hat|cap|beanie|visor)s?\b/gi],
 	['scarf', /\b(scarf|scarves|bandana|shawl|neckerchief|kerchief)s?\b/gi],

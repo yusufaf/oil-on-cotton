@@ -54,6 +54,13 @@ describe('garmentOf', () => {
 		['Purrquoise Cat Silk Scarf', 'scarf'],
 		['Pet Sounds Tee', 'tee'],
 		['Pajama  Set', 'sleepwear'],
+		['Wide Leg Linen Trousers', 'trousers'],
+		['Water Lilies Leggings', 'trousers'],
+		['Fleece Joggers', 'trousers'],
+		['Pajama Pants', 'sleepwear'],
+		['Quilted Gilet', 'jacket'],
+		['Silk Waistcoat', 'jacket'],
+		['Morris Dressing Gown', 'jacket'],
 	])('%s is a %s', (name, garment) => {
 		expect(garmentOf(name)).toBe(garment);
 	});
@@ -118,11 +125,15 @@ describe('normalizeSize', () => {
 		['One Size', 'One size'],
 		['2T', '2T'],
 		['6-12 Months', '6-12 months'],
+		['3-4 Years', '3-4 years'],
+		['UK 10', 'UK 10'],
+		['eu38', 'EU 38'],
+		['UK 4 - 7.5', 'UK 4-7.5'],
 	])('%s -> %s', (value, label) => {
 		expect(normalizeSize(value)).toBe(label);
 	});
 
-	it.each(['BLACK', 'Default Title', 'Blue/White', '10'])('%s is not a size', (value) => {
+	it.each(['BLACK', 'Default Title', 'Blue/White', '10', '3.5-6.5'])('%s is not a size', (value) => {
 		expect(normalizeSize(value)).toBeUndefined();
 	});
 
@@ -134,6 +145,12 @@ describe('normalizeSize', () => {
 		expect(normalizeSize('Youth 10')).toBe('Kids 10');
 		expect(normalizeSize('Kids 8')).toBe('Kids 8');
 	});
+});
+
+it('reads a bare span of shoe sizes only on socks', () => {
+	expect(normalizeSize('3.5-6.5', false, true)).toBe('3.5-6.5');
+	expect(normalizeSize('6.5 - 11', false, true)).toBe('6.5-11');
+	expect(normalizeSize('Burgundy & Pink', false, true)).toBeUndefined();
 });
 
 describe('sizesOf', () => {
@@ -162,6 +179,16 @@ describe('sizesOf', () => {
 			'Kids 10',
 		]);
 		expect(sizesOf([v(['M/L']), v(['M']), v(['S/M']), v(['S'])]).map((s) => s.label)).toEqual(['S', 'S/M', 'M', 'M/L']);
+	});
+
+	it('orders numbered sizes and year ranges by number', () => {
+		expect(sizesOf([v(['UK 12']), v(['UK 8']), v(['UK 10'])]).map((s) => s.label)).toEqual(['UK 8', 'UK 10', 'UK 12']);
+		expect(sizesOf([v(['6.5-11']), v(['3.5-6.5'])], false, true).map((s) => s.label)).toEqual(['3.5-6.5', '6.5-11']);
+		expect(sizesOf([v(['9-10 years']), v(['3-4 years']), v(['6-12 months'])], true).map((s) => s.label)).toEqual([
+			'6-12 months',
+			'3-4 years',
+			'9-10 years',
+		]);
 	});
 
 	it('reports a single unsized variant as one size', () => {
