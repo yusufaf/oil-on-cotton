@@ -12,6 +12,8 @@
 # 4. List each piece by its catalog id with a short `label` for the label. A curator opens the
 #    piece's shop page in a browser, confirms it reproduces this exact work, and sets `verified`
 #    to that day. Never fetch a shop page from a script.
+#    If the piece's name gives the work but not the artist, add the title to the artist's `works`
+#    in data/artists.yaml; a shop tag alone isn't enough, since the shop can drop it.
 #
 # A piece that leaves the catalog drops off the label at build time, and the crawl's data PR
 # names it. A work with no pieces left stops hanging. To take down a work itself, delete its
