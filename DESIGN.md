@@ -9,6 +9,7 @@ colors:
   wall-lacma: "#40424E"
   wall-moma: "#4A3B34"
   wall-guggenheim: "#513530"
+  wall-ashmolean: "#3E3E3E"
   hall: "#B9B8B5"
   label: "#E9ECEB"
   label-hover: "#DEE3E1"
@@ -146,6 +147,7 @@ Most rooms are contemporary museums whose merchandise reproduces in-copyright wo
 | wall-lacma | Dark Payne's Gray | 6.5PB 2.8/1.5 | #40424E | 0.5 | 0.055 | 8.94:1 | LACMA Store |
 | wall-moma | Bone Brown | 5YR 2.6/1.5 | #4A3B34 | 0.2 | 0.048 | 9.58:1 | MoMA Design Store (hand-listed) |
 | wall-guggenheim | Hessian Brown | 10R 2.5/2.5 | #513530 | 0.3 | 0.045 | 9.91:1 | Guggenheim Store |
+| wall-ashmolean | Blackish Slate | N2.6/ | #3E3E3E | 0 | 0.048 | 9.60:1 | Ashmolean Museum Shop |
 | hall | Light Gull Gray | - | #B9B8B5 | - | 0.479 | ink 8.76:1 | Floor plan, room list |
 
 **Rules:**
@@ -184,6 +186,7 @@ Pairing A won against B (Brygada 1918 + Familjen Grotesk) and C (Sofia Sans Extr
 - **Hang.** The artwork is at most 640px wide. The label is 256px wide, vertically centred on the artwork, with a 104px gap. Real labels are small next to the work, so the painting needs wall around it. Under 900px the label sits under the artwork, still 256px wide. Several works stack with a 104px gap.
 - **Floor plan:**
   - **Fixed layout, not data-driven.** Rooms come in three size classes: L (518 × 318), M (452 × 318) and S (about 240 × 232). Counts are shown as text.
+  - **Storeys.** Shops in the United States are on the ground floor and shops elsewhere are upstairs, on a smaller plan drawn below it under its own caption. The stairs are plain treads, in line on both storeys. On phones each storey is its own corridor.
   - **Shell.** The outer wall is 14px poché and the inner walls are 6px.
   - **Doorways.** A doorway is a gap in the wall. **No door-swing arcs**; they read as clip art.
   - **Shops under terms review.** A shop under terms review is not drawn.

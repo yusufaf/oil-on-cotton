@@ -4,11 +4,9 @@ import { describe, expect, it } from 'vitest';
 import type { CatalogItem } from '../src/lib/catalog';
 import { museumSchema, type Museum } from '../src/lib/museums';
 import {
-	DOORS,
-	ENTRANCE,
 	INNER_WALL,
-	SHELL,
-	SLOTS,
+	OUTER_WALL,
+	STOREYS,
 	homeRooms,
 	placeRooms,
 	planOrder,
@@ -34,7 +32,7 @@ const ids = (rooms: { museum: Museum }[]) => rooms.map((r) => r.museum.id);
 
 const fullHall = (): Hall =>
 	homeRooms(
-		[museum('getty', 'auto'), museum('whitney', 'auto'), museum('lacma', 'auto'), museum('met', 'manual'), museum('moma', 'manual'), museum('guggenheim', 'auto'), museum('brooklyn', 'pending')],
+		[museum('getty', 'auto'), museum('whitney', 'auto'), museum('lacma', 'auto'), museum('met', 'manual'), museum('moma', 'manual'), museum('guggenheim', 'auto'), museum('brooklyn', 'pending'), museum('ashmolean', 'auto')],
 		[...pieces('getty', 9), ...pieces('whitney', 9), ...pieces('lacma', 9)],
 		new Set(),
 	);
@@ -82,6 +80,7 @@ describe('placeRooms', () => {
 			['met', 'shop'],
 			['moma', 'shop'],
 			['guggenheim', 'shop'],
+			['ashmolean', 'shop'],
 		]);
 	});
 
@@ -102,7 +101,7 @@ describe('placeRooms', () => {
 		const hall = fullHall();
 		hall.open.reverse();
 		hall.open = hall.open.filter((r) => r.museum.id !== 'met');
-		expect(ids(planOrder(placeRooms(hall)))).toEqual(['getty', 'whitney', 'lacma', 'moma', 'guggenheim']);
+		expect(ids(planOrder(placeRooms(hall)))).toEqual(['getty', 'whitney', 'lacma', 'moma', 'guggenheim', 'ashmolean']);
 	});
 
 	it('places every open shop in the real data exactly once', () => {
@@ -116,13 +115,15 @@ describe('placeRooms', () => {
 	});
 });
 
-describe('floor plan geometry', () => {
+describe.each(STOREYS.map((s, i) => [i, s] as const))('floor plan geometry, storey %i', (_, storey) => {
 	const inside = (b: Box, outer: Box) => b.x >= outer.x && b.y >= outer.y && b.x + b.w <= outer.x + outer.w && b.y + b.h <= outer.y + outer.h;
-	const shell: Box = { x: 0, y: 0, w: SHELL.w, h: SHELL.h };
+	const shell: Box = { x: 0, y: 0, w: storey.w, h: storey.h };
+	const interior: Box = { x: OUTER_WALL, y: OUTER_WALL, w: storey.w - 2 * OUTER_WALL, h: storey.h - 2 * OUTER_WALL };
 	const overlap = (a0: number, a1: number, b0: number, b1: number) => Math.max(0, Math.min(a1, b1) - Math.max(a0, b0));
+	const meet = (a: Box, b: Box) => Math.min(overlap(a.x, a.x + a.w, b.x, b.x + b.w), overlap(a.y, a.y + a.h, b.y, b.y + b.h));
 
 	it('draws rooms at DESIGN.md sizes inside the shell', () => {
-		for (const slot of SLOTS) {
+		for (const slot of storey.slots) {
 			if (slot.size === 'L') expect([slot.w, slot.h]).toEqual([518, 318]);
 			if (slot.size === 'M') expect([slot.w, slot.h]).toEqual([452, 318]);
 			if (slot.size === 'S') {
@@ -130,18 +131,14 @@ describe('floor plan geometry', () => {
 				expect(slot.w).toBeGreaterThanOrEqual(218);
 				expect(slot.w).toBeLessThanOrEqual(274);
 			}
-			const margin = SHELL.wall - INNER_WALL;
-			expect(inside(slot, { x: margin, y: margin, w: SHELL.w - 2 * margin, h: SHELL.h - 2 * margin })).toBe(true);
+			const margin = OUTER_WALL - INNER_WALL;
+			expect(inside(slot, { x: margin, y: margin, w: storey.w - 2 * margin, h: storey.h - 2 * margin })).toBe(true);
 		}
 	});
 
 	it('meets rooms only along a shared wall', () => {
-		for (const [i, a] of SLOTS.entries()) {
-			for (const b of SLOTS.slice(i + 1)) {
-				const x = overlap(a.x, a.x + a.w, b.x, b.x + b.w);
-				const y = overlap(a.y, a.y + a.h, b.y, b.y + b.h);
-				expect(Math.min(x, y), `${a.holds} and ${b.holds}`).toBeLessThanOrEqual(INNER_WALL);
-			}
+		for (const [i, a] of storey.slots.entries()) {
+			for (const b of storey.slots.slice(i + 1)) expect(meet(a, b), `${a.holds} and ${b.holds}`).toBeLessThanOrEqual(INNER_WALL);
 		}
 	});
 
@@ -152,10 +149,24 @@ describe('floor plan geometry', () => {
 			{ x: s.x, y: s.y, w: s.w, h: INNER_WALL },
 			{ x: s.x, y: s.y + s.h - INNER_WALL, w: s.w, h: INNER_WALL },
 		];
-		for (const door of DOORS) {
-			expect(SLOTS.some((s) => bands(s).some((band) => inside(door, band))), JSON.stringify(door)).toBe(true);
+		for (const door of storey.doors) {
+			expect(storey.slots.some((s) => bands(s).some((band) => inside(door, band))), JSON.stringify(door)).toBe(true);
 		}
-		expect(inside(ENTRANCE, { x: 0, y: SHELL.h - SHELL.wall, w: SHELL.w, h: SHELL.wall })).toBe(true);
-		expect(inside(ENTRANCE, shell)).toBe(true);
+		if (storey.entrance) expect(inside(storey.entrance, { ...shell, y: storey.h - OUTER_WALL, h: OUTER_WALL })).toBe(true);
+	});
+
+	it('stands the stairs and the labels in the hall, clear of the rooms and each other', () => {
+		const drawn = [storey.stairs, ...storey.labels.map((l) => l.box)];
+		for (const [i, b] of drawn.entries()) {
+			expect(inside(b, interior)).toBe(true);
+			for (const other of [...storey.slots, ...drawn.slice(i + 1)]) expect(meet(b, other), JSON.stringify(b)).toBe(0);
+		}
+	});
+});
+
+describe('storeys', () => {
+	it('has one entrance, and the stairs of every storey in line', () => {
+		expect(STOREYS.filter((s) => s.entrance)).toEqual([STOREYS[0]]);
+		for (const s of STOREYS) expect(s.stairs).toEqual(STOREYS[0].stairs);
 	});
 });

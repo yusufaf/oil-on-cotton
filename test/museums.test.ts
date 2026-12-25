@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { ciede2000, hexToLab, round1, wallDeltaE, wallFromMunsell } from '../src/lib/colour';
 import { museumSchema, relativeLuminance, ridgwaySchema, theName } from '../src/lib/museums';
 import { SLOTS } from '../src/lib/plan';
+import { HOME_PRICES } from '../src/lib/room';
 import { READERS } from '../ingest/catalog';
 
 const museums = museumSchema.array().parse(parse(readFileSync('data/museums.yaml', 'utf8')));
@@ -48,6 +49,10 @@ describe('museums.yaml', () => {
 
 	it('pins a country only where the reader can check it: Shopify', () => {
 		for (const m of museums.filter((m) => m.country)) expect(m.platform, m.id).toBe('shopify');
+	});
+
+	it('has a price note for every pinned country', () => {
+		for (const m of museums.filter((m) => m.country)) expect(HOME_PRICES[m.country!], m.id).toBeDefined();
 	});
 
 	it('quotes the deciding clause for every excluded or noncommercial verdict', () => {

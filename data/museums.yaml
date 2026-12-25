@@ -176,7 +176,7 @@
   platform: shopify
   currency: GBP
   country: GB
-  automation: pending
+  automation: auto
   affiliate: never
   apparelCollections: [clothing, scarves, socks, ties-cufflinks, accessories]
   terms:

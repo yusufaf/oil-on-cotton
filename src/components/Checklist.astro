@@ -19,9 +19,10 @@ interface Props {
 	shop: string;
 	rows: Row[];
 	groups: { id: string; label: string; count: number }[];
+	prices?: string;
 }
 
-const { shop, rows, groups } = Astro.props;
+const { shop, rows, groups, prices } = Astro.props;
 const sorts = [
 	['asc', 'Price, low to high'],
 	['desc', 'Price, high to low'],
@@ -97,7 +98,7 @@ const sorts = [
 	</ul>
 	<p class="note">
 		Names and prices as listed by {theName(shop)}. Sizes and stock change between checks, and the shop has the final word on
-		both.
+		both.{prices && ` ${prices}`}
 	</p>
 </section>
 
