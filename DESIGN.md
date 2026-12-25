@@ -214,6 +214,7 @@ Everything is square (`rounded.none`). Label stock is cut board; walls are walls
   - **Optional fields.** Artist and kind are optional, and a blank artist cell stays blank, never filled with a dash. Kids' sizes read "T-shirt (kids)".
   - **Sizes line.** Under the piece name, in meta size: sizes in stock, then the sold-out ones ("S, M, L · 2XL sold out"). One-size and sold-out pieces have no sizes line.
   - **Unavailable items.** A sold-out item shows "Sold out" in the price column.
+  - **Currency.** A price is shown in the shop's own currency (`currency` in `data/museums.yaml`) and never converted. A shop abroad is read as a shopper in its own country sees it, tax included.
   - **Sales.** Only a single price with a higher compare-at price counts as a sale. The price column shows the price with "was $65" beneath it, and the sizes line opens with "On sale as of 26 October". The sale marks drop after 14 days without a fresh check. That is 14, not 7, because the crawl is weekly and data PRs merge days later. The site rebuilds daily so the expiry applies.
 - **hang-label.** A museum tombstone in a fixed order:
   1. artist name (600), or "Unknown maker" when the record names no maker

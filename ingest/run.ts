@@ -13,7 +13,7 @@ import { catalogSchema, hostsSchema, type CatalogItem } from '../src/lib/catalog
 import { readCuration } from '../src/lib/curation.ts';
 import { museumSchema } from '../src/lib/museums.ts';
 import { readRemovals, removedHandles, removedIds, removedMuseums, visible } from '../src/lib/removals.ts';
-import { crawlMuseum, goneReport, hostsFile, leftSince, readerFor, type Gone } from './catalog.ts';
+import { checkMarket, crawlMuseum, getProduct, goneReport, hostsFile, leftSince, pinned, readerFor, type Gone } from './catalog.ts';
 import { Crawler } from './crawler.ts';
 
 const CATALOG = 'data/catalog.json';
@@ -51,7 +51,12 @@ for (const id of values.museum ?? []) {
 const museums = museumSchema
 	.array()
 	.parse(parse(readFileSync('data/museums.yaml', 'utf8')))
-	.filter((m) => m.automation === 'auto')
+	// A smoke run may also name a shop that isn't crawled yet, once its terms allow it.
+	.filter(
+		(m) =>
+			m.automation === 'auto' ||
+			(values.smoke && m.automation === 'pending' && values.museum?.includes(m.id) && /^listed/.test(m.terms.verdict)),
+	)
 	.filter((m) => !excluded.has(m.id))
 	.filter((m) => !values.museum || values.museum.includes(m.id));
 
@@ -61,8 +66,13 @@ const crawler = new Crawler({
 });
 
 if (values.smoke) {
-	// A handful of requests per shop to see whether this network is throttled.
+	// A handful of requests per shop to see whether this network is throttled, and whose prices it gets.
 	let failed = false;
+	for (const id of values.museum ?? []) {
+		if (museums.some((m) => m.id === id)) continue;
+		failed = true;
+		console.error(`  ${id}: not a shop the crawler may read`);
+	}
 	for (const museum of museums) {
 		const origin = new URL(museum.storeUrl).origin;
 		if (museum.apparelCollections.length === 0) {
@@ -71,8 +81,16 @@ if (values.smoke) {
 		}
 		for (const collection of museum.apparelCollections.slice(0, 1)) {
 			try {
-				const page = await crawler.get(readerFor(museum).listingUrl(origin, collection));
-				if (page.status !== 200) failed = true;
+				const reader = readerFor(museum);
+				const listing = await crawler.get(pinned(reader.listingUrl(origin, collection), museum));
+				if (listing.status !== 200) throw new Error(`listing answered ${listing.status}`);
+				const handle = reader.parseListing(listing.body, listing.url).handles[0];
+				if (!handle) throw new Error('listing has no products');
+				const page = await getProduct(crawler, reader, handle, museum);
+				if (page.status !== 200) throw new Error(`${handle} answered ${page.status}`);
+				const product = reader.parseProduct(page.body, reader.handleOf(new URL(page.url)));
+				console.error(`  ${museum.id}: ${handle} ${product.variants[0].price} ${product.currency} for ${product.country ?? 'any country'}`);
+				checkMarket(product, museum);
 			} catch (error) {
 				failed = true;
 				console.error(`  ${museum.id}: ${error instanceof Error ? error.message : error}`);

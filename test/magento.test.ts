@@ -106,6 +106,7 @@ describe('parseProductPage', () => {
 		expect(parseProductPage(fixture('met-product-simple'), 'celestial-beaded-scarf-80054250')).toEqual({
 			id: 165355,
 			name: 'Celestial Beaded Scarf',
+			currency: 'USD',
 			variants: [{ id: 165355, options: [], price: 17500, compareAt: undefined, available: true }],
 		});
 	});
@@ -174,6 +175,15 @@ describe('parseProductPage', () => {
 			.replace(/<h1[\s\S]*?<\/h1>/, '')
 			.replace('"name": "Celestial Beaded Scarf", ', '');
 		expect(parseProductPage(ogOnly, 'x').name).toBe('Celestial Beaded Scarf');
+	});
+
+	it('reads the currency its prices are in', () => {
+		const html = fixture('met-product-sized');
+		expect(parseProductPage(html, 'x').currency).toBe('USD');
+		const tag = '<meta itemprop="priceCurrency" content="USD"/>';
+		expect(html).toContain(tag);
+		expect(parseProductPage(html.replace(tag, tag.replace('USD', 'GBP')), 'x').currency).toBe('GBP');
+		expect(parseProductPage(html.replace(tag, ''), 'x').currency).toBeUndefined();
 	});
 
 	it('refuses a category page as a product', () => {

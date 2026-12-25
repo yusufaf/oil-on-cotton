@@ -24,6 +24,9 @@ export function isShopPage(url: URL): boolean {
 	if (segments.length > 0 && TOP_ROUTES.test(segments[0])) return false;
 	const last = segments.at(-1) ?? '';
 	if (DATA_EXTENSION.test(last) || (last.includes('.') && !/\.html$/i.test(last))) return false;
-	// A page number is the only parameter a page fetch needs; others select JSON views or sections.
-	return [...url.searchParams].every(([key, value]) => PAGE_PARAMS.has(key) && /^\d+$/.test(value));
+	// A page number and Shopify's country are the only parameters a page fetch needs; others select
+	// JSON views or sections.
+	return [...url.searchParams].every(
+		([key, value]) => (PAGE_PARAMS.has(key) && /^\d+$/.test(value)) || (key === 'country' && /^[A-Z]{2}$/.test(value)),
+	);
 }

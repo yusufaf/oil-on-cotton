@@ -10,6 +10,7 @@ const museum = {
 	id: 'whitney',
 	storeUrl: 'https://shop.example',
 	platform: 'shopify',
+	currency: 'USD',
 	apparelCollections: ['apparel'],
 } as Museum;
 
@@ -317,11 +318,84 @@ describe('a page that keeps failing', () => {
 	});
 });
 
+describe('whose prices a page shows', () => {
+	const ukShop = { ...museum, currency: 'GBP', country: 'GB' } as Museum;
+	// The fixture tee as a UK shop shows it to a shopper in `country`: a US visitor's price has no VAT.
+	const ukTee = (id: number, country: string) =>
+		product(id)
+			.replace('"active":"USD"', '"active":"GBP"')
+			.replace('Shopify.country = "US"', `Shopify.country = "${country}"`)
+			.replaceAll('"price":3500', country === 'GB' ? '"price":3000' : '"price":2500');
+	const byCountry = (id: number) => (r: Request) =>
+		new Response(ukTee(id, new URL(r.url).searchParams.get('country') ?? 'US'));
+
+	it("asks for the pinned country's prices on every page, and stores the plain link", async () => {
+		const { crawler } = await fakeCrawler(site(['tee-1'], { '/products/tee-1': byCountry(1) }));
+		const { items, host } = await crawlMuseum(crawler, ukShop, [], undefined, { now: NOW });
+		expect(host.status).toBe('ok');
+		expect(items[0]).toMatchObject({ price: { min: 3000, max: 3000 }, url: 'https://shop.example/products/tee-1' });
+		const pages = crawler.requests.map((r) => new URL(r.url)).filter((u) => u.pathname !== '/robots.txt');
+		expect(pages.map((u) => u.search)).toEqual(['?country=GB', '?country=GB']);
+	});
+
+	it('leaves the links of a shop with no pinned country alone', async () => {
+		const { crawler } = await fakeCrawler(site(['tee-1'], { '/products/tee-1': product(1) }));
+		await crawlMuseum(crawler, museum, [], undefined, { now: NOW });
+		expect(crawler.requests.every((r) => new URL(r.url).search === '')).toBe(true);
+	});
+
+	it.each([
+		['the wrong currency', museum, ukTee(5, 'US'), 'prices are in GBP, not USD'],
+		['no stated currency', museum, product(5).replace(/Shopify\.currency = .*/, ''), 'prices are in no stated currency, not USD'],
+		['the right currency for the wrong country', ukShop, ukTee(5, 'US'), 'prices are for US, not GB'],
+	])('stops the whole shop at a page with %s, keeping last week', async (_, m, html, error) => {
+		const { crawler } = await fakeCrawler(site(['tee-5', 'tee-1'], { '/products/tee-5': html, '/products/tee-1': html }));
+		const first = await crawlMuseum(crawler, m, [], undefined, { now: NOW });
+		expect(first.host).toMatchObject({ status: 'error', error, items: 0 });
+		expect(first.host.lastSuccess).toBeUndefined();
+		const previous = five();
+		const again = await crawlMuseum(crawler, m, previous, crawledAt(LAST_WEEK), { now: NOW });
+		expect(again.host).toMatchObject({ status: 'error', error, lastSuccess: LAST_WEEK });
+		expect(again.items).toBe(previous);
+		expect(again.gone).toEqual([]);
+	});
+
+	it('does not stop a shop at a page with no currency that is not clothing', async () => {
+		const card = product(2, 'Gift Card').replace(/Shopify\.currency = .*/, '');
+		const { crawler } = await fakeCrawler(site(['card', 'tee-1'], { '/products/card': card, '/products/tee-1': product(1) }));
+		const { items, host } = await crawlMuseum(crawler, museum, [], undefined, { now: NOW });
+		expect(host).toMatchObject({ status: 'ok', skipped: { card: NOW } });
+		expect(items.map((i) => i.id)).toEqual(['whitney:1']);
+	});
+
+	it('asks again when a renamed product redirects without the country', async () => {
+		const { crawler } = await fakeCrawler(
+			site(['old-tee'], { '/products/old-tee': redirect('new-tee'), '/products/new-tee': byCountry(1) }),
+		);
+		const { items, host } = await crawlMuseum(crawler, ukShop, [], undefined, { now: NOW });
+		expect(host.status).toBe('ok');
+		expect(items[0]).toMatchObject({ handle: 'new-tee', price: { min: 3000, max: 3000 } });
+	});
+
+	it('reads a shop that answers under a locale path', async () => {
+		const { crawler } = await fakeCrawler(
+			site([], {
+				'/collections/apparel': '<a href="/en-gb/products/tee-1">tee</a>',
+				'/products/tee-1': redirect('../en-gb/products/tee-1'),
+				'/en-gb/products/tee-1': byCountry(1),
+			}),
+		);
+		const { items } = await crawlMuseum(crawler, ukShop, [], undefined, { now: NOW });
+		expect(items[0]).toMatchObject({ handle: 'tee-1', url: 'https://shop.example/products/tee-1' });
+	});
+});
+
 describe('crawlMuseum on Magento', () => {
 	const metMuseum = {
 		id: 'met',
 		storeUrl: 'https://store.example',
 		platform: 'magento',
+		currency: 'USD',
 		apparelCollections: ['clothing-accessories/all-clothing-accessories'],
 	} as Museum;
 	const CATEGORY = '/clothing-accessories/all-clothing-accessories';

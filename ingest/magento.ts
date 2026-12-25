@@ -183,6 +183,11 @@ function simpleVariant(html: string, id: number, provider: Json | undefined, ava
 	return { id, options: [], price, compareAt: regular > price ? regular : undefined, available };
 }
 
+function currencyOf(html: string): string | undefined {
+	const meta = tags(html, 'meta').find(({ tag }) => attribute(tag, 'itemprop') === 'priceCurrency')?.tag;
+	return meta && attribute(meta, 'content');
+}
+
 export function parseProductPage(html: string, _handle: string): ProductPage {
 	const body = tags(html, 'body')[0]?.tag;
 	// A retired product can redirect to its category or the home page; neither is a product.
@@ -201,7 +206,7 @@ export function parseProductPage(html: string, _handle: string): ProductPage {
 	const name = productName(html, provider);
 	const available = pageAvailable(html, provider);
 	const variants = config ? configurableVariants(config, available) : [];
-	return { id, name, variants: variants.length > 0 ? variants : [simpleVariant(html, id, provider, available)] };
+	return { id, name, variants: variants.length > 0 ? variants : [simpleVariant(html, id, provider, available)], currency: currencyOf(html) };
 }
 
 export const magento: Reader = {

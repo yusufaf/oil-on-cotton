@@ -1,6 +1,8 @@
 // What every shop's page reader gives the crawl: a listing's product handles, and one product's facts.
 
 export class ParseError extends Error {}
+// The shop is showing another market's prices: every page would be wrong, so the shop's crawl stops.
+export class MarketError extends Error {}
 
 export interface Variant {
 	id: number;
@@ -16,6 +18,9 @@ export interface ProductPage {
 	productType?: string;
 	tags?: string[];
 	variants: Variant[];
+	// The market the page's prices are for, as the page states it.
+	currency?: string;
+	country?: string;
 }
 
 export interface Listing {

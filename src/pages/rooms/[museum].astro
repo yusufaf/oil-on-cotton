@@ -56,12 +56,12 @@ const host = (await getCollection('hosts')).find((e) => e.id === museum.id)?.dat
 if (!host?.lastSuccess) throw new Error(`data/hosts.json has no successful crawl for ${museum.id}`);
 
 const names = new Map(artists.map((a) => [a.id, a.name]));
-const facts = roomFacts(items, artists);
+const facts = roomFacts(items, artists, museum.currency);
 const ledeText = fillLede(museum.id, lede, facts);
 const keys = sortKeys(items);
 const rows: Row[] = items
 	.map((item) => {
-		const price = priceText(item, now);
+		const price = priceText(item, now, museum.currency);
 		return {
 			id: item.id,
 			name: item.name,
@@ -94,7 +94,7 @@ const storeHost = new URL(museum.storeUrl).hostname.replace(/^www\./, '');
 			</div>
 			<p class="paint">Wall: {museum.wall.name}<br />after Ridgway, 1912</p>
 		</section>
-		{hangs.length > 0 && <Hang shop={museum.shop} hangs={hangs} now={now} />}
+		{hangs.length > 0 && <Hang shop={museum.shop} hangs={hangs} now={now} currency={museum.currency} />}
 		<Checklist shop={museum.shop} rows={rows} groups={groupCounts(items)} />
 	</main>
 </Base>

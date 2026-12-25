@@ -2,6 +2,10 @@ import { z } from 'astro/zod';
 
 export const automation = z.enum(['auto', 'manual', 'pending', 'excluded']);
 
+export const currencies = z.enum(['USD', 'GBP', 'EUR']);
+
+export type Currency = z.infer<typeof currencies>;
+
 export const termsVerdict = z.enum(['listed', 'listed-noncommercial', 'excluded', 'unread']);
 
 export const museumSchema = z.object({
@@ -10,6 +14,14 @@ export const museumSchema = z.object({
 	museum: z.string(),
 	storeUrl: z.url(),
 	platform: z.enum(['shopify', 'magento', 'other']),
+	// The currency its prices are listed in. The crawl stops at a page in any other.
+	currency: currencies,
+	// The shopper's country to read prices for (Shopify's country link parameter). A shop abroad can
+	// answer a US visitor in its own currency with the tax taken off, so its country is pinned.
+	country: z
+		.string()
+		.regex(/^[A-Z]{2}$/)
+		.optional(),
 	automation,
 	affiliate: z.enum(['none', 'never']),
 	apparelCollections: z.array(z.string()).default([]),
