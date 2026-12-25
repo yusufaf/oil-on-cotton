@@ -84,6 +84,16 @@ describe('data/curation.yaml', () => {
 		}
 	});
 
+	it('names the artist or the work in every piece, since a shop can drop a tag at any time', () => {
+		for (const work of works.filter((w) => w.artist)) {
+			for (const piece of work.pieces) {
+				const item = catalog.find((i) => i.id === piece.id) ?? fixture.find((i) => i.id === piece.id);
+				if (!item) continue; // removed, and so never shown
+				expect(matchArtists({ ...item, tags: [] }, artists), `${work.id}: ${item.name}`).toContain(work.artist);
+			}
+		}
+	});
+
 	it('lists pieces the matcher gives to no artist when the work names none, so the Artist cell stays blank', () => {
 		for (const work of works.filter((w) => !w.artist)) {
 			for (const piece of work.pieces) {

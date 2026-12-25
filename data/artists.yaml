@@ -52,6 +52,10 @@
   name: Gustave Caillebotte
   wikidata: Q295144
   aliases: [Caillebotte]
+  works:
+    - title: Young Man at His Window
+      museum: getty
+      url: https://www.getty.edu/art/collection/object/10A2Y1
 
 - id: alexander-calder
   name: Alexander Calder
@@ -202,6 +206,14 @@
   name: Odilon Redon
   wikidata: Q154349
   aliases: [Redon]
+  works:
+    - title: Head within an Aureole
+      museum: getty
+      url: https://www.getty.edu/art/collection/object/109MB9
+    # The Getty's record calls it The Battle of the Bones; the shop leaves off the article.
+    - title: Battle of the Bones
+      museum: getty
+      url: https://www.getty.edu/art/collection/object/114VF4
 
 - id: deborah-remington
   name: Deborah Remington
