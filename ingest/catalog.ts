@@ -54,7 +54,7 @@ export function toItem(
 	if (!garment || page.variants.length === 0) return undefined;
 	const prices = page.variants.map((v) => v.price);
 	const compareAt = Math.max(0, ...page.variants.map((v) => v.compareAt ?? 0));
-	const sizes = sizesOf(page.variants, CHILDRENS.test(page.name));
+	const sizes = sizesOf(page.variants, CHILDRENS.test(page.name), garment === 'socks');
 	return catalogItemSchema.parse({
 		id: `${museum}:${page.id}`,
 		museum,
@@ -64,7 +64,8 @@ export function toItem(
 		garment,
 		price: { min: Math.min(...prices), max: Math.max(...prices), compareAt: compareAt || undefined },
 		sizes,
-		available: sizes.some((s) => s.available),
+		// From the variants, not the sizes read: a size nobody recognised can still be in stock.
+		available: page.variants.some((v) => v.available === true),
 		productType: page.productType,
 		tags: page.tags,
 		firstSeen: previous?.firstSeen ?? now,

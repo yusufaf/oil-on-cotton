@@ -6,7 +6,7 @@ export const KINDS: [Garment | undefined, RegExp][] = [
 	...GARMENT_NOUNS,
 	[
 		undefined,
-		/\b(key ?chain|keyring|pin|patch|magnet|ornament|tote|bag|pouch|backpack|mug|book|card|puzzle|toy|plush|crown|umbrella|wallet|earring|necklace|bracelet|brooch|sunglasses|set|pack|clip|bar|kit)(e?s)?\b/gi,
+		/\b(key ?chain|keyring|pin|patch|magnet|ornament|tote|bag|pouch|backpack|mug|book|candle|card|puzzle|toy|plush|crown|umbrella|wallet|earring|necklace|bracelet|brooch|sunglasses|set|pack|clip|bar|kit)(e?s)?\b/gi,
 	],
 ];
 

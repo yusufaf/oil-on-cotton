@@ -39,13 +39,18 @@ const ALIASES: Record<string, string> = {
 };
 
 const PREFIX = /^(men'?s|women'?s|ladies'?|youth|kids?|toddler)\s+(.+)$/i;
-const CHILD = /^(\d{1,2}T|\d{1,2}\s*-\s*\d{1,2}\s*(?:m|mo|months)|\d{1,2}\s*(?:m|mo|months|y|yrs|years))$/i;
+const CHILD = /^(\d{1,2}T|\d{1,2}\s*-\s*\d{1,2}\s*(?:m|mo|months|y|yrs|years)|\d{1,2}\s*(?:m|mo|months|y|yrs|years))$/i;
+// A dress or shoe size, or a span of them, that says whose numbering it uses: "UK 10", "EU 36-40".
+const REGIONAL = /^(UK|EU|US)\s*(\d{1,2}(?:\.5)?)(?:\s*-\s*(\d{1,2}(?:\.5)?))?$/i;
+// Socks are sold by a span of shoe sizes, often with no numbering named: "3.5-6.5".
+const SHOE_SPAN = /^(\d{1,2}(?:\.5)?)\s*-\s*(\d{1,2}(?:\.5)?)$/;
 
 // Bare numbers ("2", "10") are children's sizes only on children's clothing; elsewhere they
-// could be sock or shoe sizes, so callers say which.
-export function normalizeSize(value: string, kids = false): string | undefined {
+// could be sock or shoe sizes, so callers say which. A bare span is read only on socks.
+export function normalizeSize(value: string, kids = false, socks = false): string | undefined {
 	const cleaned = value
 		.trim()
+		.replace(/\s*[-–—]\s*(?=\d)/g, '-')
 		.replace(/^size\s+/i, '')
 		.replace(/^(adult|unisex)\s+/i, '');
 	const key = cleaned.toLowerCase().replace(/\./g, '').replace(/\s+/g, ' ');
@@ -60,7 +65,13 @@ export function normalizeSize(value: string, kids = false): string | undefined {
 		const inner = ALIASES[rest];
 		if (inner) return `${prefixed[1][0].toUpperCase()}${prefixed[1].slice(1).toLowerCase()} ${inner}`;
 	}
-	if (CHILD.test(cleaned)) return cleaned.replace(/\s+/g, ' ').toUpperCase().replace(/MONTHS$/, 'months');
+	if (CHILD.test(cleaned)) {
+		return cleaned.replace(/\s+/g, ' ').toUpperCase().replace(/(MONTHS|YEARS|YRS)$/, (unit) => (unit === 'YRS' ? 'years' : unit.toLowerCase()));
+	}
+	const regional = cleaned.match(REGIONAL);
+	if (regional) return `${regional[1].toUpperCase()} ${regional[2]}${regional[3] ? `-${regional[3]}` : ''}`;
+	const span = socks ? cleaned.match(SHOE_SPAN) : null;
+	if (span) return `${span[1]}-${span[2]}`;
 	return undefined;
 }
 
@@ -68,7 +79,7 @@ export function normalizeSize(value: string, kids = false): string | undefined {
 function childAge(label: string): number | undefined {
 	const months = label.match(/(\d+)\s*(M|MO|months)$/i);
 	if (months) return Number(months[1]) / 12;
-	const years = label.match(/^(\d+)\s*(T|Y|YRS|YEARS)$/i);
+	const years = label.match(/^(\d+)(?:\s*-\s*\d+)?\s*(T|Y|YRS|YEARS)$/i);
 	if (years) return Number(years[1]);
 	const kids = label.match(/^Kids (\d+)$/);
 	return kids ? Number(kids[1]) + 0.5 : undefined;
@@ -77,6 +88,8 @@ function childAge(label: string): number | undefined {
 function rank(label: string): number {
 	const age = childAge(label);
 	if (age !== undefined) return ORDER.length * 2 + age;
+	const numbered = label.match(/^(?:(?:UK|EU|US) )?(\d+(?:\.5)?)(?:-|$)/);
+	if (numbered) return ORDER.length * 5 + Number(numbered[1]);
 	const plain = ORDER.indexOf(label.split('/')[0]);
 	// A combined size sits just after its first part: S, S/M, M.
 	if (plain !== -1) return plain + (label.includes('/') ? 0.5 : 0);
@@ -86,10 +99,10 @@ function rank(label: string): number {
 
 // One entry per size, available when any variant in that size is. Variants that differ only
 // by colour or style collapse into "One size".
-export function sizesOf(variants: Variant[], kids = false): { label: string; available: boolean }[] {
+export function sizesOf(variants: Variant[], kids = false, socks = false): { label: string; available: boolean }[] {
 	const sizes = new Map<string, boolean>();
 	for (const variant of variants) {
-		const label = variant.options.map((o) => normalizeSize(o, kids)).find((s) => s !== undefined);
+		const label = variant.options.map((o) => normalizeSize(o, kids, socks)).find((s) => s !== undefined);
 		if (label) sizes.set(label, (sizes.get(label) ?? false) || variant.available === true);
 	}
 	if (sizes.size === 0) return [{ label: 'One size', available: variants.some((v) => v.available === true) }];

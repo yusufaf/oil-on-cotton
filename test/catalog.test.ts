@@ -581,6 +581,19 @@ describe('children’s sizing', () => {
 	});
 });
 
+describe('stock', () => {
+	it('is in stock when only an unrecognised size is', async () => {
+		const html = productHtml
+			.replaceAll('SMALL', 'Mystery')
+			.replaceAll('XXL', 'M')
+			.replace(/("name":"M \\?\/ BLACK","availability":"https:\/\/schema.org\/)InStock/, '$1OutOfStock');
+		const { crawler } = await fakeCrawler(site(['t'], { '/products/t': html }));
+		const { items } = await crawlMuseum(crawler, museum, [], undefined, { now: NOW });
+		expect(items[0].sizes).toEqual([{ label: 'M', available: false }]);
+		expect(items[0].available).toBe(true);
+	});
+});
+
 describe('catalog schema', () => {
 	it('rejects descriptions and images', () => {
 		expect(() => catalogItemSchema.parse({ ...item('a', 1), description: 'x' })).toThrow();

@@ -9,6 +9,7 @@ export const garments = [
 	'sweater',
 	'jacket',
 	'dress',
+	'trousers',
 	'hat',
 	'scarf',
 	'socks',
