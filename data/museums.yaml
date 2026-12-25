@@ -165,10 +165,8 @@
     clause: "This license does not include any commercial use of this site or its contents; any collection or use of product listings, descriptions, or prices"
   wall: { name: Bottle Green, hex: "#3A5847", source: munsell-hamly-1949, munsell: "3.5G 3.4/3.0", deltaE: 0.3 }
 
-# The museum's site terms also say "You may not copy, adapt or otherwise incorporate into, or store in any other
-# website, electronic retrieval system, publication or other work, any of the content of this website". They define
-# that website as ashmolean.org and send shop users to the shop's own terms, which have no clause on copying,
-# crawling or linking, so the bar is read as not covering the shop.
+# The clause is in the museum's site terms. The shop's own terms have no such bar, but the shop sits on the museum's
+# domain, so the clause is read as covering it.
 - id: ashmolean
   shop: Ashmolean Museum Shop
   museum: Ashmolean Museum
@@ -176,13 +174,13 @@
   platform: shopify
   currency: GBP
   country: GB
-  automation: pending
+  automation: excluded
   affiliate: never
   apparelCollections: [clothing, scarves, socks, ties-cufflinks, accessories]
   terms:
     mainUrl: https://www.ashmolean.org/terms
     shopUrl: https://shop.ashmolean.org/pages/terms-conditions
     reviewedAt: "2026-12-24"
-    verdict: listed-noncommercial
-    clause: "All unauthorised forms of commercial use are forbidden."
+    verdict: excluded
+    clause: "You may not copy, adapt or otherwise incorporate into, or store in any other website, electronic retrieval system, publication or other work, any of the content of this website"
   wall: { name: Blackish Slate, hex: "#3E3E3E", source: munsell-hamly-1949, munsell: "N2.6/", deltaE: 0 }
