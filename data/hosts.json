@@ -256,6 +256,16 @@
 			"alexander-calder-chess-set-by-cahiers-dart": "2026-11-23T21:16:37.535Z"
 		}
 	},
+	"louisiana": {
+		"lastAttempt": "2026-12-25T23:03:32.726Z",
+		"lastSuccess": "2026-12-25T23:03:32.726Z",
+		"status": "ok",
+		"requests": 64,
+		"items": 29,
+		"skipped": {
+			"rikke-falkow-noglesnor-lang-natural": "2026-12-25T23:03:32.726Z"
+		}
+	},
 	"met": {
 		"lastAttempt": "2026-12-15T06:34:05.430Z",
 		"lastSuccess": "2026-12-15T06:34:05.430Z",
