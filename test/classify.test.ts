@@ -68,6 +68,8 @@ describe('garmentOf', () => {
 		['Louisiana stockings – the four seasons', 'socks'],
 		['Needlepoint Christmas Stockings', undefined],
 		['Christmas Stocking', undefined],
+		['Christmas Tree Stockings', undefined],
+		['Velvet Stockings for Christmas', undefined],
 		['Socks - Smarty Pants', 'socks'],
 		['Quilted Gilet', 'jacket'],
 		['Silk Waistcoat', 'jacket'],
@@ -170,6 +172,9 @@ it('reads a size written after a colour in the same option', () => {
 	expect(normalizeSize('FALL 42-45')).toBeUndefined();
 	expect(normalizeSize('BLACK/ECRU')).toBeUndefined();
 	expect(normalizeSize('Royal Blue / Red')).toBeUndefined();
+	expect(normalizeSize("Women's S / Men's M")).toBeUndefined();
+	expect(normalizeSize('S / M / L')).toBeUndefined();
+	expect(normalizeSize('5 / 6', true)).toBeUndefined();
 });
 
 it('reads a bare span of shoe sizes only on socks', () => {

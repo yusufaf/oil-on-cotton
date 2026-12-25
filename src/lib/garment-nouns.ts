@@ -24,7 +24,7 @@ export const GARMENT_NOUNS: [Garment, RegExp][] = [
 	['hat', /\b(hat|cap|beanie|beret|visor)s?\b/gi],
 	['scarf', /\b(scarf|scarves|bandana|shawl|neckerchief|kerchief)s?\b/gi],
 	// Not the ones hung up at Christmas.
-	['socks', /\b(socks?|(?<!(christmas|holiday) )stockings)\b/gi],
+	['socks', /\b(socks?|(?<!\b(christmas|xmas|holiday)\b.*)stockings(?!.*\b(christmas|xmas|holiday)\b))\b/gi],
 	// Not hair ties, and not tie-dye.
 	['tie', /(?<!hair )\b(tie|necktie|bow tie)s?\b(?![- ]?dye)/gi],
 	['gloves', /(?<!(oven|garden|gardening) )\b(gloves?|mittens?)\b/gi],

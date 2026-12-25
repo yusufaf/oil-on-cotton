@@ -21,4 +21,4 @@
   lede: Prices for the {count} pieces here run from {min} to {max}. This is the only room with onesies for babies.
 
 - id: louisiana
-  lede: Berets hang beside scarves and T-shirts among the {count} pieces here. Prices run from {min} to {max}.
+  lede: No other room is priced in euros. The {count} pieces here cost {min} to {max}.
