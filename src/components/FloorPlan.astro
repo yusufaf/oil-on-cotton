@@ -1,7 +1,7 @@
 ---
 import { href } from '../lib/paths';
 import {
-	STOREYS,
+	byStorey,
 	placeRooms,
 	planOrder,
 	roomMeta,
@@ -15,7 +15,7 @@ interface Props {
 }
 
 const placed = placeRooms(Astro.props.hall);
-const storeys = STOREYS.map((storey) => ({ ...storey, placed: placed.filter((p) => storey.slots.includes(p.slot)) }));
+const storeys = byStorey(placed);
 const box = (b: Box) => `--x: ${b.x}px; --y: ${b.y}px; --w: ${b.w}px; --h: ${b.h}px`;
 const paint = (room: HomeRoom) => `; --wall: ${room.museum.wall.hex}; --text: var(--${room.museum.wall.text})`;
 const size = (s: string) => `size-${s.toLowerCase()}`;
@@ -25,8 +25,8 @@ const size = (s: string) => `size-${s.toLowerCase()}`;
 	{
 		storeys.map((storey) => (
 			<Fragment>
-				{storey.caption && <h2 class="caption">{storey.caption}</h2>}
-				<div class="plan" style={`--sw: ${storey.w}px; --sh: ${storey.h}px`}>
+				{storey.caption && <h2 class:list={['caption', { vacant: storey.vacant }]} aria-hidden={storey.vacant ? 'true' : undefined}>{storey.caption}</h2>}
+				<div class:list={['plan', { vacant: storey.vacant }]} style={`--sw: ${storey.w}px; --sh: ${storey.h}px`}>
 					<div class="shell" aria-hidden="true" />
 					{storey.placed.map((p) => {
 						if (p.kind === 'room')
@@ -126,6 +126,11 @@ const size = (s: string) => `size-${s.toLowerCase()}`;
 		display: none;
 	}
 
+	/* Nor does a storey whose every shop was taken down. */
+	.vacant {
+		display: none;
+	}
+
 	/* One doorway per wall, on one axis; the first falls inside the entrance gap. */
 	.cell::before {
 		content: '';
@@ -214,7 +219,12 @@ const size = (s: string) => `size-${s.toLowerCase()}`;
 	/* The drawn plan, once the section itself is as wide as the shell (the ground floor in src/lib/plan.ts).
 	   A container query reads the width left after the gutters and any scrollbar. */
 	@container (min-width: 1100px) {
-		.plan {
+		.caption.vacant {
+			display: block;
+		}
+
+		.plan,
+		.plan.vacant {
 			display: block;
 			width: var(--sw);
 			height: var(--sh);

@@ -8,6 +8,7 @@ import {
 	OUTER_WALL,
 	STOREYS,
 	homeRooms,
+	byStorey,
 	placeRooms,
 	planOrder,
 	roomMeta,
@@ -165,6 +166,23 @@ describe.each(STOREYS.map((s, i) => [i, s] as const))('floor plan geometry, stor
 });
 
 describe('storeys', () => {
+	it('puts shops in the United States downstairs and the rest upstairs', () => {
+		const museums = museumSchema.array().parse(parse(readFileSync('data/museums.yaml', 'utf8')));
+		for (const [i, storey] of STOREYS.entries()) {
+			for (const { holds } of storey.slots) {
+				const abroad = (museums.find((m) => m.id === holds)!.country ?? 'US') !== 'US';
+				expect(abroad, holds).toBe(i > 0);
+			}
+		}
+	});
+
+	it('marks a storey vacant once its every shop is taken down', () => {
+		const hall = fullHall();
+		expect(byStorey(placeRooms(hall)).map((s) => s.vacant)).toEqual([false, false]);
+		hall.open = hall.open.filter((r) => r.museum.id !== 'ashmolean' && r.museum.id !== 'lacma');
+		expect(byStorey(placeRooms(hall)).map((s) => s.vacant)).toEqual([false, true]);
+	});
+
 	it('has one entrance, and the stairs of every storey in line', () => {
 		expect(STOREYS.filter((s) => s.entrance)).toEqual([STOREYS[0]]);
 		for (const s of STOREYS) expect(s.stairs).toEqual(STOREYS[0].stairs);

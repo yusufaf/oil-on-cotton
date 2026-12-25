@@ -130,3 +130,16 @@ export function placeRooms(hall: Hall): Placed[] {
 export function planOrder(placed: Placed[]): HomeRoom[] {
 	return placed.flatMap((p) => (p.kind === 'room' || p.kind === 'shop' ? [p.room] : []));
 }
+
+export interface PlacedStorey extends Storey {
+	placed: Placed[];
+	// Every shop on it was taken down.
+	vacant: boolean;
+}
+
+export function byStorey(placed: Placed[]): PlacedStorey[] {
+	return STOREYS.map((storey) => {
+		const own = placed.filter((p) => storey.slots.includes(p.slot));
+		return { ...storey, placed: own, vacant: own.every((p) => p.kind === 'empty') };
+	});
+}

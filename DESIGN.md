@@ -186,7 +186,7 @@ Pairing A won against B (Brygada 1918 + Familjen Grotesk) and C (Sofia Sans Extr
 - **Hang.** The artwork is at most 640px wide. The label is 256px wide, vertically centred on the artwork, with a 104px gap. Real labels are small next to the work, so the painting needs wall around it. Under 900px the label sits under the artwork, still 256px wide. Several works stack with a 104px gap.
 - **Floor plan:**
   - **Fixed layout, not data-driven.** Rooms come in three size classes: L (518 × 318), M (452 × 318) and S (about 240 × 232). Counts are shown as text.
-  - **Storeys.** Shops in the United States are on the ground floor and shops elsewhere are upstairs, on a smaller plan drawn below it under its own caption. The stairs are plain treads, in line on both storeys. On phones each storey is its own corridor.
+  - **Storeys.** Shops in the United States are on the ground floor and shops elsewhere are upstairs, on a smaller plan drawn below it under its own caption. The stairs are plain treads, in line on both storeys. On phones each storey is its own corridor, and a storey whose every shop was taken down is not drawn.
   - **Shell.** The outer wall is 14px poché and the inner walls are 6px.
   - **Doorways.** A doorway is a gap in the wall. **No door-swing arcs**; they read as clip art.
   - **Shops under terms review.** A shop under terms review is not drawn.
