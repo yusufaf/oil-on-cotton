@@ -50,6 +50,7 @@ const SHOE_SPAN = /^(\d{1,2}(?:\.5)?)\s*-\s*(\d{1,2}(?:\.5)?)$/;
 export function normalizeSize(value: string, kids = false, socks = false): string | undefined {
 	const cleaned = value
 		.trim()
+		.replace(/\s*[-–—]\s*(?=\d)/g, '-')
 		.replace(/^size\s+/i, '')
 		.replace(/^(adult|unisex)\s+/i, '');
 	const key = cleaned.toLowerCase().replace(/\./g, '').replace(/\s+/g, ' ');
@@ -65,7 +66,7 @@ export function normalizeSize(value: string, kids = false, socks = false): strin
 		if (inner) return `${prefixed[1][0].toUpperCase()}${prefixed[1].slice(1).toLowerCase()} ${inner}`;
 	}
 	if (CHILD.test(cleaned)) {
-		return cleaned.replace(/\s+/g, ' ').toUpperCase().replace(/(MONTHS|YEARS)$/, (unit) => unit.toLowerCase());
+		return cleaned.replace(/\s+/g, ' ').toUpperCase().replace(/(MONTHS|YEARS|YRS)$/, (unit) => (unit === 'YRS' ? 'years' : unit.toLowerCase()));
 	}
 	const regional = cleaned.match(REGIONAL);
 	if (regional) return `${regional[1].toUpperCase()} ${regional[2]}${regional[3] ? `-${regional[3]}` : ''}`;
