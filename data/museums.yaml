@@ -184,3 +184,22 @@
     verdict: excluded
     clause: "You may not copy, adapt or otherwise incorporate into, or store in any other website, electronic retrieval system, publication or other work, any of the content of this website"
   wall: { name: Blackish Slate, hex: "#3E3E3E", source: munsell-hamly-1949, munsell: "N2.6/", deltaE: 0 }
+
+# Neither set of terms limits copying, crawling or linking. The shop has no English page for Denmark, so its prices are
+# read for Germany, which gives English names and euros.
+- id: louisiana
+  shop: Louisiana Design Shop
+  museum: Louisiana Museum of Modern Art
+  storeUrl: https://butik.louisiana.dk
+  platform: shopify
+  currency: EUR
+  country: DE
+  automation: auto
+  affiliate: none
+  apparelCollections: [clothing]
+  terms:
+    mainUrl: https://louisiana.dk/en/terms-conditions-privacy/
+    shopUrl: https://butik.louisiana.dk/en-int/policies/terms-of-service
+    reviewedAt: "2026-12-25"
+    verdict: listed
+  wall: { name: Dusky Greenish Blue, hex: "#224878", source: munsell-hamly-1949, munsell: "5PB 3.0/7.0", deltaE: 0.2 }

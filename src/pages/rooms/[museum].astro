@@ -14,6 +14,7 @@ import {
 	groupCounts,
 	groupOf,
 	kindLabel,
+	PRICE_NOTES,
 	priceText,
 	roomFacts,
 	roomMuseums,
@@ -95,7 +96,7 @@ const storeHost = new URL(museum.storeUrl).hostname.replace(/^www\./, '');
 			<p class="paint">Wall: {museum.wall.name}<br />after Ridgway, 1912</p>
 		</section>
 		{hangs.length > 0 && <Hang shop={museum.shop} hangs={hangs} now={now} currency={museum.currency} />}
-		<Checklist shop={museum.shop} rows={rows} groups={groupCounts(items)} />
+		<Checklist shop={museum.shop} rows={rows} groups={groupCounts(items)} prices={museum.country && PRICE_NOTES[museum.country]} />
 	</main>
 </Base>
 

@@ -35,6 +35,12 @@ describe('data/rooms.yaml', () => {
 		}
 	});
 
+	it('calls the Louisiana the only room priced in euros only while it is', () => {
+		const euros = museums.filter((m) => ['auto', 'manual'].includes(m.automation) && m.currency === 'EUR').map((m) => m.id);
+		expect(rooms.find((r) => r.id === 'louisiana')?.lede).toMatch(/^No other room is priced in euros\./);
+		expect(euros).toEqual(['louisiana']);
+	});
+
 	it('follows the copy rules', () => {
 		for (const room of rooms) {
 			expect(room.lede, room.id).not.toMatch(/[—!]/);

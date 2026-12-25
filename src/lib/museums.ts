@@ -17,7 +17,8 @@ export const museumSchema = z.object({
 	// The currency its prices are listed in. The crawl stops at a page in any other.
 	currency: currencies,
 	// The shopper's country to read prices for (Shopify's country link parameter). A shop abroad can
-	// answer a US visitor in its own currency with the tax taken off, so its country is pinned.
+	// answer a US visitor in its own currency with the tax taken off, so one is pinned:
+	// normally its own, or another when only that one gets English names.
 	country: z
 		.string()
 		.regex(/^[A-Z]{2}$/)
