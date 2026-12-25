@@ -6985,6 +6985,716 @@
 		"checkedAt": "2026-12-15T06:34:05.430Z"
 	},
 	{
+		"id": "louisiana:10009925681493",
+		"museum": "louisiana",
+		"handle": "eallace-and-sewell-halstorklaede-100-lambswool",
+		"url": "https://butik.louisiana.dk/products/eallace-and-sewell-halstorklaede-100-lambswool",
+		"name": "Scarf 100% lambswool",
+		"garment": "scarf",
+		"price": {
+			"min": 8395,
+			"max": 8395
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:10087146717525",
+		"museum": "louisiana",
+		"handle": "flora-danica-torklaede-70-x-70cm",
+		"url": "https://butik.louisiana.dk/products/flora-danica-torklaede-70-x-70cm",
+		"name": "Scarf 70 x 70 cm",
+		"garment": "scarf",
+		"price": {
+			"min": 11495,
+			"max": 11495
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Mode",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:10155396333909",
+		"museum": "louisiana",
+		"handle": "day-et-anorak-day-re-no-rain",
+		"url": "https://butik.louisiana.dk/products/day-et-anorak-day-re-no-rain",
+		"name": "Anorak Day RE-No Rain",
+		"garment": "jacket",
+		"price": {
+			"min": 11495,
+			"max": 11495
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:10189259145557",
+		"museum": "louisiana",
+		"handle": "norgaard-paa-stroeget-t-shirt-101-wool",
+		"url": "https://butik.louisiana.dk/products/norgaard-paa-stroeget-t-shirt-101-wool",
+		"name": "T-shirt 101 Wool",
+		"garment": "tee",
+		"price": {
+			"min": 7195,
+			"max": 7195
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:10223047082325",
+		"museum": "louisiana",
+		"handle": "epice-torklaede-80-x-190-cm",
+		"url": "https://butik.louisiana.dk/products/epice-torklaede-80-x-190-cm",
+		"name": "Wool Scarf 80 x 190 cm",
+		"garment": "scarf",
+		"price": {
+			"min": 14395,
+			"max": 14395
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11222667821397",
+		"museum": "louisiana",
+		"handle": "wallace-and-sewell-halstorklaede-lammeuld-20x180cm",
+		"url": "https://butik.louisiana.dk/products/wallace-and-sewell-halstorklaede-lammeuld-20x180cm",
+		"name": "Scarf - Angus - 100% merino lambswool",
+		"garment": "scarf",
+		"price": {
+			"min": 8395,
+			"max": 8395
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11298125578581",
+		"museum": "louisiana",
+		"handle": "sissel-edelbo-pyjamas-nuit",
+		"url": "https://butik.louisiana.dk/products/sissel-edelbo-pyjamas-nuit",
+		"name": "Pyjamas – Nuit",
+		"garment": "sleepwear",
+		"price": {
+			"min": 10095,
+			"max": 10095
+		},
+		"sizes": [
+			{
+				"label": "S/M",
+				"available": true
+			},
+			{
+				"label": "M/L",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Meeting",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11502749614421",
+		"museum": "louisiana",
+		"handle": "louisiana-design-t-shirt-louisiana",
+		"url": "https://butik.louisiana.dk/products/louisiana-design-t-shirt-louisiana",
+		"name": "Louisiana T-shirt",
+		"garment": "tee",
+		"price": {
+			"min": 4295,
+			"max": 4295
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": true
+			},
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11521236730197",
+		"museum": "louisiana",
+		"handle": "toerklaede-andrea-triangle-beta-studios",
+		"url": "https://butik.louisiana.dk/products/toerklaede-andrea-triangle-beta-studios",
+		"name": "Scarf - Andrea Triangle",
+		"garment": "scarf",
+		"price": {
+			"min": 17195,
+			"max": 17195
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11536304439637",
+		"museum": "louisiana",
+		"handle": "louisiana-design-t-shirt-louisiana-arkitektur",
+		"url": "https://butik.louisiana.dk/products/louisiana-design-t-shirt-louisiana-arkitektur",
+		"name": "Louisiana T-shirt - Architecture",
+		"garment": "tee",
+		"price": {
+			"min": 4295,
+			"max": 4295
+		},
+		"sizes": [
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": false
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": false
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11555442098517",
+		"museum": "louisiana",
+		"handle": "louisiana-design-t-shirt-louisiana-brun",
+		"url": "https://butik.louisiana.dk/products/louisiana-design-t-shirt-louisiana-brun",
+		"name": "Louisiana T-shirt – brown",
+		"garment": "tee",
+		"price": {
+			"min": 4295,
+			"max": 4295
+		},
+		"sizes": [
+			{
+				"label": "XS",
+				"available": true
+			},
+			{
+				"label": "S",
+				"available": true
+			},
+			{
+				"label": "M",
+				"available": true
+			},
+			{
+				"label": "L",
+				"available": true
+			},
+			{
+				"label": "XL",
+				"available": true
+			},
+			{
+				"label": "2XL",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11573977284949",
+		"museum": "louisiana",
+		"handle": "colorful-standard-hue-merino-wool-hat",
+		"url": "https://butik.louisiana.dk/products/colorful-standard-hue-merino-wool-hat",
+		"name": "Beanie - Merino wool hat",
+		"garment": "hat",
+		"price": {
+			"min": 4695,
+			"max": 4695
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11618793619797",
+		"museum": "louisiana",
+		"handle": "le-beret-alpehue-tovarvet",
+		"url": "https://butik.louisiana.dk/products/le-beret-alpehue-tovarvet",
+		"name": "Two-tone beret",
+		"garment": "hat",
+		"price": {
+			"min": 4595,
+			"max": 4595
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Mode",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11628760564053",
+		"museum": "louisiana",
+		"handle": "louisiana-design-kasket-tracey-emin",
+		"url": "https://butik.louisiana.dk/products/louisiana-design-kasket-tracey-emin",
+		"name": "Tracey Emin cap",
+		"garment": "hat",
+		"price": {
+			"min": 5795,
+			"max": 5795
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11800279810389",
+		"museum": "louisiana",
+		"handle": "multitudes-torklaede-atena",
+		"url": "https://butik.louisiana.dk/products/multitudes-torklaede-atena",
+		"name": "Scarf - Atena",
+		"garment": "scarf",
+		"price": {
+			"min": 9095,
+			"max": 9095
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11800279843157",
+		"museum": "louisiana",
+		"handle": "multitudes-torklaede-afrodite",
+		"url": "https://butik.louisiana.dk/products/multitudes-torklaede-afrodite",
+		"name": "Scarf - Aphrodite",
+		"garment": "scarf",
+		"price": {
+			"min": 9095,
+			"max": 9095
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": false
+			}
+		],
+		"available": false,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:11800279875925",
+		"museum": "louisiana",
+		"handle": "multitudes-torklaede-selene",
+		"url": "https://butik.louisiana.dk/products/multitudes-torklaede-selene",
+		"name": "Scarf - Selene",
+		"garment": "scarf",
+		"price": {
+			"min": 9095,
+			"max": 9095
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:4831740461136",
+		"museum": "louisiana",
+		"handle": "louisiana-stromper-forar-louisiana-design-butik",
+		"url": "https://butik.louisiana.dk/products/louisiana-stromper-forar-louisiana-design-butik",
+		"name": "Louisiana stockings – the four seasons",
+		"garment": "socks",
+		"price": {
+			"min": 1095,
+			"max": 1095
+		},
+		"sizes": [
+			{
+				"label": "36-39",
+				"available": true
+			},
+			{
+				"label": "39-42",
+				"available": true
+			},
+			{
+				"label": "42-45",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:4866467463248",
+		"museum": "louisiana",
+		"handle": "le-beret-alpehue-camel",
+		"url": "https://butik.louisiana.dk/products/le-beret-alpehue-camel",
+		"name": "Beret in wool",
+		"garment": "hat",
+		"price": {
+			"min": 2895,
+			"max": 2895
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:6625109639248",
+		"museum": "louisiana",
+		"handle": "colorful-standard-beanie-i-marino-wool",
+		"url": "https://butik.louisiana.dk/products/colorful-standard-beanie-i-marino-wool",
+		"name": "Beanie in Merino wool",
+		"garment": "hat",
+		"price": {
+			"min": 3595,
+			"max": 3595
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:6625113735248",
+		"museum": "louisiana",
+		"handle": "colorful-standard-halstoerklaede-i-merino-uld",
+		"url": "https://butik.louisiana.dk/products/colorful-standard-halstoerklaede-i-merino-uld",
+		"name": "Scarf in Merino wool",
+		"garment": "scarf",
+		"price": {
+			"min": 6895,
+			"max": 6895
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:8765276455253",
+		"museum": "louisiana",
+		"handle": "flora-danica-four-square-daisy-silketorklaede",
+		"url": "https://butik.louisiana.dk/products/flora-danica-four-square-daisy-silketorklaede",
+		"name": "Four Square Daisy silk scarf 90 x 90 cm",
+		"garment": "scarf",
+		"price": {
+			"min": 12895,
+			"max": 12895
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:8940269535573",
+		"museum": "louisiana",
+		"handle": "mads-norgaard-101-t-shirt-broadway-flere-farver",
+		"url": "https://butik.louisiana.dk/products/mads-norgaard-101-t-shirt-broadway-flere-farver",
+		"name": "101 t-shirt broadway - multiple colors",
+		"garment": "tee",
+		"price": {
+			"min": 5095,
+			"max": 5095
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:8940324913493",
+		"museum": "louisiana",
+		"handle": "mads-norgaard-paa-stroeget-101-t-shirt-fine-stripe-flere-farver",
+		"url": "https://butik.louisiana.dk/products/mads-norgaard-paa-stroeget-101-t-shirt-fine-stripe-flere-farver",
+		"name": "101 t-shirt fine stripe – more colours",
+		"garment": "tee",
+		"price": {
+			"min": 5095,
+			"max": 5095
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:8940543017301",
+		"museum": "louisiana",
+		"handle": "mads-norgaard-101-t-shirt-solid-colour-flere-farver",
+		"url": "https://butik.louisiana.dk/products/mads-norgaard-101-t-shirt-solid-colour-flere-farver",
+		"name": "101 t-shirt solid color – more colours",
+		"garment": "tee",
+		"price": {
+			"min": 5095,
+			"max": 5095
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:8953015992661",
+		"museum": "louisiana",
+		"handle": "flora-danica-silketorklaeder-flere-styles",
+		"url": "https://butik.louisiana.dk/products/flora-danica-silketorklaeder-flere-styles",
+		"name": "Flower field silk scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 7195,
+			"max": 7195
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:9561505759573",
+		"museum": "louisiana",
+		"handle": "flora-danica-silke-torklaede-90-x-90-cm",
+		"url": "https://butik.louisiana.dk/products/flora-danica-silke-torklaede-90-x-90-cm",
+		"name": "Flora Danica silk scarf 90 x 90 cm",
+		"garment": "scarf",
+		"price": {
+			"min": 12895,
+			"max": 12895
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:9874705154389",
+		"museum": "louisiana",
+		"handle": "tapis-noir-torklaede-toile-scarf-1",
+		"url": "https://butik.louisiana.dk/products/tapis-noir-torklaede-toile-scarf-1",
+		"name": "Scarf – Toile Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 5695,
+			"max": 5695
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
+		"id": "louisiana:9875548373333",
+		"museum": "louisiana",
+		"handle": "tapis-noir-torklaede-classical-white-flower-scarf",
+		"url": "https://butik.louisiana.dk/products/tapis-noir-torklaede-classical-white-flower-scarf",
+		"name": "Scarf – Classical White Flower Scarf",
+		"garment": "scarf",
+		"price": {
+			"min": 17195,
+			"max": 17195
+		},
+		"sizes": [
+			{
+				"label": "One size",
+				"available": true
+			}
+		],
+		"available": true,
+		"productType": "Fashion",
+		"firstSeen": "2026-12-25T23:03:32.726Z",
+		"checkedAt": "2026-12-25T23:03:32.726Z"
+	},
+	{
 		"id": "met:11224",
 		"museum": "met",
 		"handle": "louis-c-tiffany-irises-oblong-silk-scarf-80007692",
