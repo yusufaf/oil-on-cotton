@@ -111,6 +111,10 @@ jobs:
 
       - uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         if: env.CRAWL == 'true'
+        # The pre-commit hook runs the tests, and a failure there would lose the crawl. The PR's
+        # build check runs the same tests.
+        env:
+          HUSKY: '0'
         with:
           token: ${{ steps.app-token.outputs.token }}
           branch: data/catalog
