@@ -103,8 +103,12 @@ if (values.smoke) {
 					console.error(
 						`  ${museum.id}: ${handle} ${product.variants[0].price} ${product.currency} for ${product.country ?? 'any country'}; ${stock}`,
 					);
-					checkMarket(product, museum);
-					if (product.variants.length > 1) break;
+					// As in a crawl, only clothing's prices count.
+					if (garmentOf(product.name)) checkMarket(product, museum);
+					if (product.variants.length > 1) {
+						if (product.variants.some((v) => v.available === undefined)) throw new Error(`${handle}: stock is unreadable`);
+						break;
+					}
 				}
 			} catch (error) {
 				failed = true;

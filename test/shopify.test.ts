@@ -60,6 +60,22 @@ describe('parseProductPage', () => {
 		expect(page.variants.map((v) => v.available)).toEqual([undefined, undefined, undefined, true, undefined]);
 	});
 
+	it("ignores another product's size menu", () => {
+		const other = '<kit-variant-picker data-variant-id="99"><select><option value="2XL">2XL - Sold Out</option></select></kit-variant-picker>';
+		const html = fixture('product-size-menu').replace('<body>', `<body>${other}`);
+		const page = parseProductPage(html, 'villa-vase-relaxed-t-shirt');
+		expect(page.variants.map((v) => v.available)).toEqual([false, false, false, true, true]);
+	});
+
+	it('reads a disabled size as sold out, and leaves a label it does not know unread', () => {
+		const html = fixture('product-size-menu')
+			.replace('data-option-value-id="1">L - Sold Out', 'data-option-value-id="1" disabled>L')
+			.replace('M - Sold Out', 'M (Sold Out)')
+			.replace('>2XL<', '>2XL - Notify me<');
+		const page = parseProductPage(html, 'villa-vase-relaxed-t-shirt');
+		expect(page.variants.map((v) => v.available)).toEqual([false, false, false, true, undefined]);
+	});
+
 	it('never returns descriptions or images', () => {
 		const page = parseProductPage(fixture('product-section-json'), 'getty-crew-neck-sweatshirt');
 		expect(JSON.stringify(page)).not.toMatch(/description|image/);

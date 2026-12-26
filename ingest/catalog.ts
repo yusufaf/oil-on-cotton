@@ -252,7 +252,10 @@ export async function crawlMuseum(
 				if (item) checkMarket(product, museum);
 				if (item && product.variants.length > 1) {
 					stock.pieces++;
-					if (product.variants.some((v) => v.available === undefined)) stock.unreadable++;
+					if (product.variants.some((v) => v.available === undefined)) {
+						stock.unreadable++;
+						console.error(`  stock partly unreadable ${museum.id}/${finalHandle}`);
+					}
 				}
 			} catch (error) {
 				// Throttling or another market's prices end the shop's crawl; anything else wrong with one
