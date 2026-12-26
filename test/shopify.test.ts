@@ -39,6 +39,43 @@ describe('parseProductPage', () => {
 		]);
 	});
 
+	it('reads stock from the size menu when the JSON holds only the selected size', () => {
+		const page = parseProductPage(fixture('product-size-menu'), 'villa-vase-relaxed-t-shirt');
+		expect(page.variants.map((v) => [v.options, v.available])).toEqual([
+			[['L'], false],
+			[['M'], false],
+			[['S'], false],
+			[['XL'], true],
+			[['2XL'], true],
+		]);
+		expect(page.variants[3].compareAt).toBe(3500);
+	});
+
+	it('leaves stock unknown when a second menu makes it depend on the choice in the first', () => {
+		const html = fixture('product-size-menu').replace(
+			'</kit-variant-picker>',
+			'<select data-option-name="Colour"><option value="Red">Red</option></select></kit-variant-picker>',
+		);
+		const page = parseProductPage(html, 'villa-vase-relaxed-t-shirt');
+		expect(page.variants.map((v) => v.available)).toEqual([undefined, undefined, undefined, true, undefined]);
+	});
+
+	it("ignores another product's size menu", () => {
+		const other = '<kit-variant-picker data-variant-id="99"><select><option value="2XL">2XL - Sold Out</option></select></kit-variant-picker>';
+		const html = fixture('product-size-menu').replace('<body>', `<body>${other}`);
+		const page = parseProductPage(html, 'villa-vase-relaxed-t-shirt');
+		expect(page.variants.map((v) => v.available)).toEqual([false, false, false, true, true]);
+	});
+
+	it('reads a disabled size as sold out, and leaves a label it does not know unread', () => {
+		const html = fixture('product-size-menu')
+			.replace('data-option-value-id="1">L - Sold Out', 'data-option-value-id="1" disabled>L')
+			.replace('M - Sold Out', 'M (Sold Out)')
+			.replace('>2XL<', '>2XL - Notify me<');
+		const page = parseProductPage(html, 'villa-vase-relaxed-t-shirt');
+		expect(page.variants.map((v) => v.available)).toEqual([false, false, false, true, undefined]);
+	});
+
 	it('never returns descriptions or images', () => {
 		const page = parseProductPage(fixture('product-section-json'), 'getty-crew-neck-sweatshirt');
 		expect(JSON.stringify(page)).not.toMatch(/description|image/);

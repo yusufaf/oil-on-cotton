@@ -1,7 +1,7 @@
 // Parsers for public Shopify storefront HTML. They read facts only; descriptions and
 // images may be present in the parsed JSON but are never copied out of these functions.
 
-import { attribute, scripts, tryDecode, tryUrl } from './html.ts';
+import { attribute, decodeEntities, scripts, tryDecode, tryUrl } from './html.ts';
 import { ParseError, type Listing, type ProductPage, type Reader, type Variant } from './reader.ts';
 
 export { ParseError };
@@ -109,6 +109,28 @@ function ldAvailability(offers: LdOffer[]): Map<number, boolean> {
 	return byVariant;
 }
 
+// Flex 7 puts only the selected variant in its JSON, and marks the others in the size menu:
+// <option value="L">L - Sold Out</option>. With two menus, what one marks sold out depends on the
+// choice in the other, so only a lone menu is read. Other products' pickers are ignored, and a label
+// worded any other way leaves its stock unknown.
+function menuAvailability(html: string, ids: Set<number>): Map<string, boolean> {
+	const byTitle = new Map<string, boolean>();
+	const picker =
+		[...html.matchAll(/<kit-variant-picker\b[^>]*>[\s\S]*?<\/kit-variant-picker>/gi)]
+			.map(([element]) => element)
+			.find((element) => ids.has(Number(attribute(element.slice(0, element.indexOf('>') + 1), 'data-variant-id')))) ?? '';
+	const menus = [...picker.matchAll(/<select\b[\s\S]*?<\/select>/gi)];
+	if (menus.length !== 1) return byTitle;
+	for (const [, attrs, text] of menus[0][0].matchAll(/<option\b([^>]*)>([^<]*)/gi)) {
+		const value = attribute(`<option${attrs}>`, 'value');
+		if (!value) continue;
+		const label = decodeEntities(text).replace(/\s+/g, ' ').trim();
+		if (/\sdisabled\b/i.test(attrs) || /\b(sold out|unavailable)\b/i.test(label)) byTitle.set(value, false);
+		else if (label === value.replace(/\s+/g, ' ').trim()) byTitle.set(value, true);
+	}
+	return byTitle;
+}
+
 // Shopify writes these on every storefront page, for the market the visitor was placed in.
 function market(html: string): Pick<ProductPage, 'currency' | 'country'> {
 	return {
@@ -124,6 +146,7 @@ export function parseProductPage(html: string, handle: string): ProductPage {
 	const themeById = new Map(theme?.variants.map((v) => [v.id, v]));
 	const ld = ldProduct(html);
 	const ldAvailable = ldAvailability(ld?.offers ?? []);
+	const menuAvailable = menuAvailability(html, ids);
 
 	const ogTitle = [...html.matchAll(/<meta\b[^>]*>/gi)]
 		.map(([tag]) => tag)
@@ -142,7 +165,7 @@ export function parseProductPage(html: string, handle: string): ProductPage {
 			options: options.length > 0 ? options : (mv.public_title ?? '').split(' / ').filter(Boolean),
 			price: mv.price,
 			compareAt: compareAt && compareAt > mv.price ? compareAt : undefined,
-			available: tv?.available ?? ldAvailable.get(mv.id),
+			available: tv?.available ?? ldAvailable.get(mv.id) ?? menuAvailable.get(mv.public_title ?? ''),
 		};
 	});
 

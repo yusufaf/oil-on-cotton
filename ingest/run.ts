@@ -14,6 +14,7 @@ import { readCuration } from '../src/lib/curation.ts';
 import { museumSchema } from '../src/lib/museums.ts';
 import { readRemovals, removedHandles, removedIds, removedMuseums, visible } from '../src/lib/removals.ts';
 import { checkMarket, crawlMuseum, getProduct, goneReport, hostsFile, leftSince, pinned, readerFor, type Gone } from './catalog.ts';
+import { garmentOf } from './classify.ts';
 import { Crawler } from './crawler.ts';
 
 const CATALOG = 'data/catalog.json';
@@ -66,7 +67,10 @@ const crawler = new Crawler({
 });
 
 if (values.smoke) {
-	// A handful of requests per shop to see whether this network is throttled, and whose prices it gets.
+	// A handful of requests per shop to see whether this network is throttled, whose prices it gets, and
+	// whether a piece's stock can be read size by size.
+	const SMOKE_PRODUCTS = 5;
+	const SIZED = new Set<string | undefined>(['tee', 'sweatshirt', 'hoodie', 'sweater', 'shirt', 'jacket', 'trousers']);
 	let failed = false;
 	for (const id of values.museum ?? []) {
 		if (museums.some((m) => m.id === id)) continue;
@@ -84,13 +88,28 @@ if (values.smoke) {
 				const reader = readerFor(museum);
 				const listing = await crawler.get(pinned(reader.listingUrl(origin, collection), museum));
 				if (listing.status !== 200) throw new Error(`listing answered ${listing.status}`);
-				const handle = reader.parseListing(listing.body, listing.url).handles[0];
-				if (!handle) throw new Error('listing has no products');
-				const page = await getProduct(crawler, reader, handle, museum);
-				if (page.status !== 200) throw new Error(`${handle} answered ${page.status}`);
-				const product = reader.parseProduct(page.body, reader.handleOf(new URL(page.url)));
-				console.error(`  ${museum.id}: ${handle} ${product.variants[0].price} ${product.currency} for ${product.country ?? 'any country'}`);
-				checkMarket(product, museum);
+				const listed = reader.parseListing(listing.body, listing.url).handles;
+				const sized = listed.filter((h) => SIZED.has(garmentOf(h.replaceAll('-', ' '))));
+				const handles = [...new Set([...sized, ...listed])].slice(0, SMOKE_PRODUCTS);
+				if (handles.length === 0) throw new Error('listing has no products');
+				// Up to the first piece with several variants, the kind whose stock a new theme can hide.
+				for (const handle of handles) {
+					const page = await getProduct(crawler, reader, handle, museum);
+					if (page.status !== 200) throw new Error(`${handle} answered ${page.status}`);
+					const product = reader.parseProduct(page.body, reader.handleOf(new URL(page.url)));
+					const stock = product.variants
+						.map((v) => `${v.options.join('/') || 'only'} ${v.available === undefined ? 'unknown' : v.available ? 'in' : 'out'}`)
+						.join(', ');
+					console.error(
+						`  ${museum.id}: ${handle} ${product.variants[0].price} ${product.currency} for ${product.country ?? 'any country'}; ${stock}`,
+					);
+					// As in a crawl, only clothing's prices count.
+					if (garmentOf(product.name)) checkMarket(product, museum);
+					if (product.variants.length > 1) {
+						if (product.variants.some((v) => v.available === undefined)) throw new Error(`${handle}: stock is unreadable`);
+						break;
+					}
+				}
 			} catch (error) {
 				failed = true;
 				console.error(`  ${museum.id}: ${error instanceof Error ? error.message : error}`);

@@ -12,6 +12,10 @@ import { sizesOf } from './sizes.ts';
 const MAX_COLLECTION_PAGES = 40;
 // A crawl that finds fewer than this share of last week's items is treated as broken.
 const MIN_COUNT_RATIO = 0.8;
+// A shop's new theme can hide the stock of every size but the selected one, which would read as sold
+// out. A crawl that can't tell on over half of the pieces sold in several variants is broken; under
+// this many such pieces, it could be chance.
+const MIN_STOCK_SAMPLE = 3;
 // Shopify sitemaps stamp every product with the sitemap's build time, so they cannot say what
 // changed. Catalog pieces are reread every run; pages found not to be clothing wait this long.
 const RECHECK_SKIPPED_MS = 28 * 24 * 60 * 60 * 1000;
@@ -210,6 +214,7 @@ export async function crawlMuseum(
 			oldSkipped[handle] !== undefined &&
 			Date.parse(options.now) - Date.parse(oldSkipped[handle]) < RECHECK_SKIPPED_MS;
 		let fetched = 0;
+		const stock = { pieces: 0, unreadable: 0 };
 
 		for (const handle of handles) {
 			if (removedHandles.has(handle)) continue;
@@ -245,6 +250,13 @@ export async function crawlMuseum(
 				item = toItem(museum.id, finalHandle, url, product, old, options.now);
 				// Only clothing's prices are kept, so a gift card with no currency can't stop the shop.
 				if (item) checkMarket(product, museum);
+				if (item && product.variants.length > 1) {
+					stock.pieces++;
+					if (product.variants.some((v) => v.available === undefined)) {
+						stock.unreadable++;
+						console.error(`  stock partly unreadable ${museum.id}/${finalHandle}`);
+					}
+				}
 			} catch (error) {
 				// Throttling or another market's prices end the shop's crawl; anything else wrong with one
 				// page only affects that page.
@@ -269,6 +281,9 @@ export async function crawlMuseum(
 			}
 		}
 
+		if (stock.pieces >= MIN_STOCK_SAMPLE && stock.unreadable > stock.pieces / 2) {
+			throw new Error(`stock is unreadable on ${stock.unreadable} of ${stock.pieces} pieces with sizes`);
+		}
 		if (previous.length > 0 && items.length < previous.length * MIN_COUNT_RATIO) {
 			for (const g of gone) console.error(`  would drop ${museum.id}/${g.handle}: ${g.reason}`);
 			return {
