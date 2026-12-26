@@ -9,6 +9,7 @@ export interface Variant {
 	options: string[];
 	price: number;
 	compareAt?: number;
+	// Undefined when the page doesn't say.
 	available?: boolean;
 }
 

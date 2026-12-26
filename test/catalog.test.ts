@@ -69,6 +69,18 @@ const shop = (tee5: string | number | ((r: Request) => Response)) =>
 const redirect = (to: string) => () => new Response(null, { status: 301, headers: { location: `/products/${to}` } });
 
 describe('crawlMuseum', () => {
+	it('fails a shop whose pages stop saying which sizes are in stock, keeping last week', async () => {
+		// Only the first size's offer is left, as when a theme starts to render just the selected one.
+		const oneOffer = (html: string) => html.replace(/(\?variant=47706869367074"\}),[\s\S]*?\],/, '$1],');
+		const pages = Object.fromEntries([1, 2, 3, 4, 5].map((n) => [`/products/tee-${n}`, oneOffer(product(n))]));
+		const { crawler } = await fakeCrawler(site(Object.keys(pages).map((p) => p.split('/')[2]), pages));
+		const previous = five();
+		const { items, host, gone } = await crawlMuseum(crawler, museum, previous, crawledAt(LAST_WEEK), { now: NOW });
+		expect(host).toMatchObject({ status: 'error', error: 'stock is unreadable on 5 of 5 pieces with sizes', lastSuccess: LAST_WEEK });
+		expect(items).toEqual(previous);
+		expect(gone).toEqual([]);
+	});
+
 	it('fails a shop whose platform has no reader, keeping last week', async () => {
 		const { crawler } = await fakeCrawler(site([]));
 		const previous = five();
