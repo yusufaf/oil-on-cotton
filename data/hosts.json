@@ -1,9 +1,9 @@
 {
 	"getty": {
-		"lastAttempt": "2026-12-26T00:47:18.651Z",
-		"lastSuccess": "2026-12-26T00:47:18.651Z",
+		"lastAttempt": "2026-12-28T19:58:46.331Z",
+		"lastSuccess": "2026-12-28T19:58:46.331Z",
 		"status": "ok",
-		"requests": 280,
+		"requests": 97,
 		"items": 90,
 		"skipped": {
 			"9357401050587": "2026-12-26T00:47:18.651Z",
@@ -184,10 +184,10 @@
 		}
 	},
 	"guggenheim": {
-		"lastAttempt": "2026-12-26T00:47:18.651Z",
-		"lastSuccess": "2026-12-26T00:47:18.651Z",
+		"lastAttempt": "2026-12-28T19:58:46.331Z",
+		"lastSuccess": "2026-12-28T19:58:46.331Z",
 		"status": "ok",
-		"requests": 153,
+		"requests": 98,
 		"items": 91,
 		"skipped": {
 			"art-icons-drawstring-bag": "2026-12-26T00:47:18.651Z",
@@ -248,30 +248,28 @@
 		}
 	},
 	"lacma": {
-		"lastAttempt": "2026-12-26T00:47:18.651Z",
-		"lastSuccess": "2026-12-26T00:47:18.651Z",
+		"lastAttempt": "2026-12-28T19:58:46.331Z",
+		"lastSuccess": "2026-12-28T19:58:46.331Z",
 		"status": "ok",
-		"requests": 31,
+		"requests": 30,
 		"items": 27,
-		"skipped": {
-			"alexander-calder-chess-set-by-cahiers-dart": "2026-12-26T00:47:18.651Z"
-		}
+		"skipped": {}
 	},
 	"louisiana": {
-		"lastAttempt": "2026-12-26T00:47:18.651Z",
-		"lastSuccess": "2026-12-26T00:47:18.651Z",
+		"lastAttempt": "2026-12-28T19:58:46.331Z",
+		"lastSuccess": "2026-12-28T19:58:46.331Z",
 		"status": "ok",
-		"requests": 64,
+		"requests": 62,
 		"items": 29,
 		"skipped": {
 			"rikke-falkow-noglesnor-lang-natural": "2026-12-26T00:47:18.651Z"
 		}
 	},
 	"met": {
-		"lastAttempt": "2026-12-26T00:47:18.651Z",
-		"lastSuccess": "2026-12-26T00:47:18.651Z",
+		"lastAttempt": "2026-12-28T19:58:46.331Z",
+		"lastSuccess": "2026-12-28T19:58:46.331Z",
 		"status": "ok",
-		"requests": 200,
+		"requests": 117,
 		"items": 112,
 		"skipped": {
 			"alto-saxophone-pin-80061325": "2026-12-26T00:47:18.651Z",
@@ -360,10 +358,10 @@
 		}
 	},
 	"whitney": {
-		"lastAttempt": "2026-12-26T00:47:18.651Z",
-		"lastSuccess": "2026-12-26T00:47:18.651Z",
+		"lastAttempt": "2026-12-28T19:58:46.331Z",
+		"lastSuccess": "2026-12-28T19:58:46.331Z",
 		"status": "ok",
-		"requests": 165,
+		"requests": 98,
 		"items": 93,
 		"skipped": {
 			"artista-emergente-enamel-pin": "2026-12-26T00:47:18.651Z",
